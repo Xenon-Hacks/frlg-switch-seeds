@@ -1,6 +1,6 @@
 # FireRed and LeafGreen title-screen seeds for Nintendo Switch 1 & 2
 
-Every title-screen seed for the English Switch releases of **Pokémon FireRed and LeafGreen**: all 65,536 seeds in each game. Most can be reached in several ways, 7 to 8 on average.
+Every title-screen seed for the English Switch releases of **Pokémon FireRed and LeafGreen**: all 65,536 seeds in each game. Most can be reached in several ways, 11 on average.
 
 ## What decides the seed
 
@@ -11,7 +11,7 @@ Every title-screen seed for the English Switch releases of **Pokémon FireRed an
 
 ## Files
 
-`leafgreen/` and `firered/` hold 151 tables, 106,326 rows in all, named `<game>-title<NN>-<tap|held>.csv`.
+`leafgreen/` and `firered/` hold 151 tables, 107,670 rows in all, named `<game>-title<NN>-<tap|held>.csv`.
 
 - **title NN** is which showing of the title screen it is. If you press nothing, the intro and the title screen repeat. 01 is the first time it comes up, and the one most people want.
 - **tap / held** is how the button is pressed.
@@ -24,14 +24,14 @@ Each file has two header rows, then one row per frame:
 | Seed Time (1/16) GBA Frames | when to press, in the unit Ten Lines uses |
 | the other 14 columns | the seed for each Sound / Button Mode / button. An empty cell means that setting has no entry for that frame |
 
-`second-button-ways.csv` covers the last seeds, fewer than one in a hundred, that need a second, exactly timed B press: 350 in FireRed and 258 in LeafGreen. It lists up to five ways for each. They are hard to do by hand.
+`second-button-ways.csv` covers the last seeds, fewer than one in a hundred, that need a second, exactly timed B press: 190 in FireRed and 158 in LeafGreen. It lists up to five ways for each. They are hard to do by hand.
 
 `ten-lines-bin/` holds the first title screen again in the binary form Ten Lines uses for its Switch lists. Later title screens are left out there, because their times are too big for the 2 bytes that form has for them. Use the CSV files for those.
 
 ## How complete they are
 
 - **1st title screen:** complete. Every frame, setting and button, tapped and held.
-- **2nd to 11th:** nearly complete. Holding L is not in there yet, and the last frames of the 10th are missing. The columns for tapped A and L are empty: on the first title screen, a tap gives the same seed with A, START and L on every frame, so use the START column.
+- **2nd to 11th:** complete, except for ten single cells that are empty. For tapped A and L, these tables repeat the START column: on the first title screen a tap gives the same seed with A, START and L on every frame, and four later tables, checked in full, showed the same.
 - **12th to 40th:** only a few rows each, for seeds that are hard to reach any other way.
 
 The title screen keeps coming back, so there is no end to the ways. These lists stop where the wait gets too long to be useful.
