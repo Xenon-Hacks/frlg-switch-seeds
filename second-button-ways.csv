@@ -1,0 +1,2353 @@
+game,seed,sound,button_mode,button,tap_or_held,title_screen,frame,seed_time,second_button
+FireRed,00BC,mono,LR,START,held,7,28379,447923,B down exactly 4 frames after the press
+FireRed,00BC,stereo,Help,A,held,1,3135,45853,B down exactly 4 frames after the press
+FireRed,01E6,mono,Help,START,held,6,25467,401543,B down exactly 4 frames after the press
+FireRed,01E6,stereo,Help,START,held,6,25467,401543,B down exactly 4 frames after the press
+FireRed,01E6,stereo,L=A,A,held,1,3701,54868,B down exactly 4 frames after the press
+FireRed,059D,mono,Help,A,held,1,2677,38559,B down exactly 4 frames after the press
+FireRed,059D,mono,Help,START,held,3,11778,183513,B down exactly at frame 10114
+FireRed,059D,mono,Help,START,held,3,11778,183513,B down exactly at frame 10119
+FireRed,059D,mono,LR,START,held,2,8346,128851,B down exactly at frame 5789
+FireRed,059D,stereo,LR,START,held,2,8346,128851,B down exactly at frame 5789
+FireRed,05C6,mono,Help,START,held,1,2419,34449,B down exactly at frame 1464
+FireRed,05C6,mono,Help,START,held,1,2418,34434,B down exactly at frame 1469
+FireRed,05C6,mono,LR,A,held,1,3949,58818,B down exactly at frame 1382
+FireRed,05C6,mono,LR,START,held,1,3949,58818,B down exactly at frame 1469
+FireRed,05C6,stereo,Help,START,held,1,2418,34434,B down exactly at frame 1469
+FireRed,0666,mono,Help,START,held,6,25768,406337,B down exactly 4 frames after the press
+FireRed,0666,mono,L=A,START,held,5,19994,314372,B down exactly 4 frames after the press
+FireRed,0666,stereo,Help,START,held,6,25768,406337,B down exactly 4 frames after the press
+FireRed,0666,stereo,Help,START,held,8,32529,514022,B down exactly 4 frames after the press
+FireRed,0666,stereo,Help,START,held,1,2401,34163,B down exactly at frame 1400
+FireRed,06EB,stereo,Help,START,held,2,6785,103988,B down exactly at frame 5788
+FireRed,06EB,stereo,Help,START,held,2,6785,103988,B down exactly at frame 5789
+FireRed,06EB,stereo,Help,START,held,2,6785,103988,B down exactly at frame 5794
+FireRed,06EB,stereo,LR,START,held,1,1652,22233,B down exactly at frame 1463
+FireRed,06EB,stereo,LR,START,held,1,1652,22233,B down exactly at frame 1464
+FireRed,091A,mono,Help,START,held,1,1940,26820,B down exactly 4 frames after the press
+FireRed,091A,stereo,LR,A,held,1,2282,32267,B down exactly at frame 1400
+FireRed,0976,mono,LR,START,held,2,5790,88141,B down exactly at frame 5788
+FireRed,0976,stereo,Help,START,held,1,2617,37603,B down exactly 4 frames after the press
+FireRed,0976,stereo,Help,START,held,1,2618,37619,B down exactly at frame 1469
+FireRed,0976,stereo,LR,START,held,2,5790,88141,B down exactly at frame 5788
+FireRed,0976,stereo,LR,START,held,2,7395,113704,B down exactly at frame 5788
+FireRed,0A69,mono,L=A,START,held,3,11498,179054,B down exactly 4 frames after the press
+FireRed,0A69,mono,LR,A,held,1,1799,24575,B down exactly at frame 1463
+FireRed,0A69,mono,LR,START,held,3,10969,170628,B down exactly at frame 10119
+FireRed,0A69,stereo,L=A,A,held,1,2826,40932,B down exactly at frame 1463
+FireRed,0A69,stereo,LR,START,held,3,10969,170628,B down exactly at frame 10119
+FireRed,0B6E,stereo,Help,A,held,1,3645,53976,B down exactly at frame 1402
+FireRed,0B6E,stereo,Help,A,held,1,1510,19972,B down exactly at frame 1463
+FireRed,0B9A,mono,Help,START,held,1,2866,41569,B down exactly at frame 1382
+FireRed,0B9A,mono,L=A,START,held,1,2866,41569,B down exactly at frame 1382
+FireRed,0B9A,mono,L=A,START,held,1,2866,41569,B down exactly at frame 1402
+FireRed,0B9A,mono,LR,A,held,1,2866,41569,B down exactly at frame 1382
+FireRed,0B9A,mono,LR,A,held,1,2866,41569,B down exactly at frame 1402
+FireRed,0CC2,mono,Help,START,held,6,23601,371822,B down exactly 4 frames after the press
+FireRed,0CC2,stereo,Help,A,held,1,3666,54311,B down exactly at frame 1382
+FireRed,0CC2,stereo,Help,START,held,1,3666,54311,B down exactly at frame 1402
+FireRed,0CC2,stereo,L=A,START,held,2,8009,123483,B down exactly at frame 5789
+FireRed,0D11,mono,Help,START,held,9,38650,611513,B down exactly 4 frames after the press
+FireRed,0D11,mono,L=A,START,held,3,11914,185680,B down exactly 4 frames after the press
+FireRed,0D11,mono,L=A,START,held,3,11966,186508,B down exactly at frame 10113
+FireRed,0D11,stereo,Help,START,held,3,12351,192640,B down exactly 4 frames after the press
+FireRed,0D11,stereo,Help,START,held,6,25319,399185,B down exactly 4 frames after the press
+FireRed,0D12,mono,Help,START,held,8,32978,521173,B down exactly 4 frames after the press
+FireRed,0D12,mono,Help,START,held,3,12388,193229,B down exactly at frame 10114
+FireRed,0D12,mono,LR,START,held,4,16265,254979,B down exactly 4 frames after the press
+FireRed,0D12,stereo,Help,START,held,8,32978,521173,B down exactly 4 frames after the press
+FireRed,1117,mono,L=A,START,held,2,6108,93205,B down exactly at frame 5789
+FireRed,11F7,mono,Help,START,held,4,16087,252144,B down exactly 4 frames after the press
+FireRed,11F7,stereo,Help,START,held,1,2669,38431,B down exactly 4 frames after the press
+FireRed,1209,mono,L=A,START,held,4,16460,258085,B down exactly 4 frames after the press
+FireRed,1209,mono,L=A,START,held,3,11320,176219,B down exactly at frame 10119
+FireRed,1209,stereo,Help,START,held,2,8283,127847,B down exactly 4 frames after the press
+FireRed,1209,stereo,LR,START,held,1,3086,45073,B down exactly at frame 1463
+FireRed,1209,stereo,LR,START,held,1,3086,45073,B down exactly at frame 1464
+FireRed,1212,mono,LR,A,held,1,2861,41489,B down exactly at frame 1400
+FireRed,1220,mono,LR,START,held,9,36501,577285,B down exactly 4 frames after the press
+FireRed,127C,stereo,Help,A,held,1,3806,56541,B held from just before the title screen
+FireRed,127C,stereo,L=A,START,held,7,29032,458324,B down exactly 4 frames after the press
+FireRed,127C,stereo,L=A,START,held,9,38479,608789,B down exactly 4 frames after the press
+FireRed,127C,stereo,LR,START,held,4,15175,237619,B down exactly 4 frames after the press
+FireRed,1303,mono,LR,START,held,2,6524,99831,B down exactly at frame 5788
+FireRed,1303,mono,LR,START,held,2,6524,99831,B down exactly at frame 5789
+FireRed,1325,mono,Help,START,held,1,3537,52256,B down exactly at frame 1402
+FireRed,1325,stereo,LR,START,held,2,6524,99831,B down exactly at frame 5788
+FireRed,136D,mono,L=A,START,held,3,10897,169481,B down exactly 4 frames after the press
+FireRed,136D,stereo,Help,START,held,4,15727,246410,B down exactly 4 frames after the press
+FireRed,136D,stereo,L=A,START,held,1,3537,52256,B down exactly 4 frames after the press
+FireRed,136D,stereo,L=A,START,held,5,19432,305421,B down exactly 4 frames after the press
+FireRed,1370,mono,Help,START,held,8,33446,528627,B down exactly 4 frames after the press
+FireRed,137B,mono,L=A,START,held,3,10326,160387,B down exactly at frame 10119
+FireRed,137B,stereo,Help,START,held,5,19432,305421,B down exactly 4 frames after the press
+FireRed,137B,stereo,Help,START,held,5,20550,323228,B down exactly 4 frames after the press
+FireRed,137B,stereo,LR,START,held,5,21171,333119,B down exactly 4 frames after the press
+FireRed,137B,stereo,LR,START,held,8,33446,528627,B down exactly 4 frames after the press
+FireRed,145D,mono,Help,START,held,1,3033,44229,B down exactly at frame 1382
+FireRed,145D,mono,L=A,START,held,1,2966,43162,B down exactly at frame 1469
+FireRed,145D,mono,LR,A,held,1,3033,44229,B down exactly at frame 1382
+FireRed,145D,stereo,L=A,A,held,1,1617,21676,B down exactly at frame 1469
+FireRed,145D,stereo,L=A,START,held,1,2966,43162,B down exactly at frame 1469
+FireRed,14EE,mono,LR,START,held,3,10722,166694,B down exactly at frame 10119
+FireRed,14EE,mono,LR,START,held,1,2281,32252,B down exactly at frame 1469
+FireRed,14EE,stereo,Help,START,held,6,25013,394312,B down exactly 4 frames after the press
+FireRed,14EE,stereo,LR,START,held,3,10722,166694,B down exactly at frame 10119
+FireRed,14F7,mono,Help,A,held,1,2281,32252,B down exactly at frame 1469
+FireRed,14F7,mono,Help,START,held,4,15761,246952,B down exactly 4 frames after the press
+FireRed,14F7,stereo,Help,START,held,6,24838,391524,B down exactly 4 frames after the press
+FireRed,14F7,stereo,L=A,START,held,5,19596,308033,B down exactly 4 frames after the press
+FireRed,153A,mono,Help,START,held,6,25019,394407,B down exactly 4 frames after the press
+FireRed,153A,mono,L=A,START,held,2,8387,129504,B down exactly at frame 5789
+FireRed,153A,stereo,L=A,START,held,1,3197,46841,B down exactly at frame 1469
+FireRed,153A,stereo,LR,START,held,1,2307,32666,B down exactly at frame 1463
+FireRed,153A,stereo,LR,START,held,1,2307,32666,B down exactly at frame 1464
+FireRed,15FA,mono,Help,START,held,3,11268,175390,B down exactly 4 frames after the press
+FireRed,15FA,mono,Help,START,held,4,15696,245917,B down exactly 4 frames after the press
+FireRed,15FA,stereo,L=A,START,held,5,19264,302745,B down exactly 4 frames after the press
+FireRed,15FA,stereo,LR,START,held,5,19264,302745,B down exactly 4 frames after the press
+FireRed,162F,mono,L=A,START,held,1,2655,38208,B down exactly at frame 1463
+FireRed,162F,mono,LR,A,held,1,4093,61112,B down exactly at frame 1463
+FireRed,162F,mono,LR,A,held,1,4093,61112,B down exactly at frame 1464
+FireRed,162F,stereo,Help,A,held,1,2775,40120,B held from just before the title screen
+FireRed,162F,stereo,LR,A,held,1,4093,61112,B down exactly at frame 1463
+FireRed,1699,mono,LR,START,held,2,6120,93397,B down exactly at frame 5788
+FireRed,1699,mono,LR,START,held,2,6120,93397,B down exactly at frame 5789
+FireRed,1699,mono,LR,START,held,2,6120,93397,B down exactly at frame 5794
+FireRed,1699,stereo,LR,START,held,2,6120,93397,B down exactly at frame 5788
+FireRed,1699,stereo,LR,START,held,2,6120,93397,B down exactly at frame 5789
+FireRed,16C2,mono,Help,A,held,1,1884,25928,B down exactly at frame 1400
+FireRed,16C2,mono,Help,START,held,1,1884,25928,B down exactly at frame 1463
+FireRed,16C2,mono,Help,START,held,1,1884,25928,B down exactly at frame 1464
+FireRed,16C2,mono,Help,START,held,1,1884,25928,B held from just before the title screen
+FireRed,16C2,mono,LR,A,held,1,1884,25928,B down exactly at frame 1463
+FireRed,16F0,mono,LR,START,held,2,7711,118737,B down exactly 4 frames after the press
+FireRed,16F0,stereo,L=A,START,held,7,29399,464169,B down exactly 4 frames after the press
+FireRed,16F0,stereo,L=A,START,held,1,2387,33940,B down exactly at frame 1463
+FireRed,16F0,stereo,L=A,START,held,1,2387,33940,B down exactly at frame 1469
+FireRed,1841,stereo,LR,START,held,1,2176,30579,B down exactly at frame 1400
+FireRed,1A24,mono,Help,A,held,1,2365,33589,B held from just before the title screen
+FireRed,1A24,mono,LR,START,held,1,3904,58102,B down exactly at frame 1463
+FireRed,1A24,mono,LR,START,held,1,3904,58102,B down exactly at frame 1464
+FireRed,1A24,mono,LR,START,held,1,3904,58102,B down exactly at frame 1469
+FireRed,1A24,stereo,LR,START,held,2,7217,110869,B down exactly at frame 5789
+FireRed,1C1D,mono,L=A,A,held,1,4022,59981,B down exactly at frame 1463
+FireRed,1C1D,stereo,L=A,A,held,1,4022,59981,B down exactly at frame 1463
+FireRed,1C1D,stereo,LR,A,held,1,1705,23077,B down exactly at frame 1463
+FireRed,1CB6,mono,L=A,START,held,4,14787,231439,B down exactly 4 frames after the press
+FireRed,1CB6,mono,LR,START,held,5,21333,335699,B down exactly 4 frames after the press
+FireRed,1CB6,stereo,L=A,START,held,7,28630,451921,B down exactly 4 frames after the press
+FireRed,1CB6,stereo,LR,START,held,5,21333,335699,B down exactly 4 frames after the press
+FireRed,1CBD,mono,Help,START,held,6,24992,393977,B down exactly 4 frames after the press
+FireRed,1CBD,stereo,Help,START,held,2,6225,95069,B down exactly 4 frames after the press
+FireRed,1D20,stereo,L=A,START,held,2,6997,107365,B down exactly at frame 5794
+FireRed,1DEB,stereo,LR,START,held,6,24625,388132,B down exactly 4 frames after the press
+FireRed,1E01,mono,LR,START,held,2,7188,110407,B down exactly 4 frames after the press
+FireRed,1E01,mono,LR,START,held,2,7189,110423,B down exactly at frame 5794
+FireRed,1E01,stereo,L=A,START,held,3,11121,173049,B down exactly 4 frames after the press
+FireRed,1E42,mono,Help,A,held,1,3106,45392,B down exactly 4 frames after the press
+FireRed,1E42,mono,Help,START,held,2,6961,106791,B down exactly at frame 5788
+FireRed,1E42,mono,Help,START,held,2,6961,106791,B down exactly at frame 5789
+FireRed,1E42,mono,LR,START,held,1,2167,30436,B down exactly 4 frames after the press
+FireRed,1E42,stereo,Help,A,held,1,3106,45392,B down exactly at frame 1402
+FireRed,1F16,mono,L=A,START,held,2,6008,91613,B down exactly at frame 5794
+FireRed,1F16,stereo,Help,START,held,6,24709,389470,B down exactly 4 frames after the press
+FireRed,1F60,mono,Help,A,held,1,3148,46061,B down exactly at frame 1463
+FireRed,1F60,mono,Help,START,held,1,3911,58213,B down exactly at frame 1382
+FireRed,1F60,mono,LR,START,held,3,12273,191397,B down exactly at frame 10113
+FireRed,1F60,stereo,Help,START,held,4,16573,259885,B down exactly 4 frames after the press
+FireRed,1F60,stereo,L=A,START,held,2,7894,121652,B down exactly at frame 5788
+FireRed,1F76,mono,L=A,START,held,2,8233,127051,B down exactly at frame 5788
+FireRed,1FC9,mono,Help,START,held,2,6416,98111,B down exactly at frame 5789
+FireRed,1FC9,mono,Help,START,held,2,6417,98127,B down exactly at frame 5789
+FireRed,1FC9,mono,L=A,START,held,2,6417,98127,B down exactly at frame 5788
+FireRed,1FC9,mono,LR,START,held,2,6130,93556,B down exactly 4 frames after the press
+FireRed,1FC9,stereo,LR,START,held,2,6130,93556,B down exactly 4 frames after the press
+FireRed,2198,mono,LR,START,held,3,11267,175375,B down exactly at frame 10113
+FireRed,2198,mono,LR,START,held,3,11267,175375,B down exactly at frame 10114
+FireRed,2198,stereo,Help,A,held,1,3335,49039,B down exactly at frame 1463
+FireRed,21A4,mono,Help,A,held,1,2835,41075,B down exactly 4 frames after the press
+FireRed,21A4,mono,Help,START,held,1,2835,41075,B down exactly 4 frames after the press
+FireRed,21A4,stereo,Help,A,held,1,2835,41075,B down exactly 4 frames after the press
+FireRed,21A4,stereo,Help,START,held,1,2835,41075,B down exactly 4 frames after the press
+FireRed,21C2,mono,Help,A,held,1,4142,61892,B down exactly 4 frames after the press
+FireRed,21C2,mono,L=A,START,held,2,6260,95626,B down exactly 4 frames after the press
+FireRed,21C2,stereo,Help,A,held,1,4142,61892,B down exactly 4 frames after the press
+FireRed,21C2,stereo,L=A,START,held,3,10957,170437,B down exactly at frame 10113
+FireRed,21C2,stereo,LR,START,held,2,7937,122337,B down exactly at frame 5788
+FireRed,2228,mono,L=A,START,held,3,12687,197991,B down exactly at frame 10113
+FireRed,2228,mono,L=A,START,held,3,12687,197991,B down exactly at frame 10114
+FireRed,2228,stereo,L=A,A,held,1,3342,49150,B down exactly at frame 1382
+FireRed,2228,stereo,L=A,A,held,1,3342,49150,B down exactly at frame 1402
+FireRed,2228,stereo,LR,START,held,2,7974,122926,B down exactly at frame 5794
+FireRed,2281,mono,Help,A,held,1,1729,23460,B down exactly at frame 1469
+FireRed,2281,stereo,LR,START,held,6,24346,383688,B down exactly 4 frames after the press
+FireRed,2576,mono,L=A,A,held,1,2272,32108,B down exactly at frame 1464
+FireRed,2576,mono,L=A,A,held,1,2272,32108,B down exactly at frame 1469
+FireRed,2576,stereo,Help,START,held,1,3561,52639,B down exactly 4 frames after the press
+FireRed,2593,mono,L=A,START,held,2,7752,119390,B down exactly at frame 5788
+FireRed,2593,mono,L=A,START,held,2,7752,119390,B down exactly at frame 5789
+FireRed,2593,mono,L=A,START,held,2,7751,119374,B down exactly at frame 5794
+FireRed,2593,mono,L=A,START,held,2,7752,119390,B down exactly at frame 5794
+FireRed,2593,mono,L=A,START,held,2,8430,130189,B down exactly at frame 5794
+FireRed,27FF,mono,Help,START,held,1,3840,57082,B down exactly at frame 1469
+FireRed,27FF,mono,L=A,START,held,2,7249,111379,B down exactly 4 frames after the press
+FireRed,27FF,stereo,LR,START,held,1,2363,33558,B down exactly 4 frames after the press
+FireRed,2A59,mono,Help,A,held,1,3323,48848,B down exactly at frame 1463
+FireRed,2A59,mono,Help,A,held,1,3324,48864,B down exactly at frame 1469
+FireRed,2AEB,mono,L=A,A,held,1,2597,37285,B down exactly at frame 1469
+FireRed,2AEB,mono,L=A,START,held,7,29296,462528,B down exactly 4 frames after the press
+FireRed,2AF4,mono,L=A,START,held,8,34079,538709,B down exactly 4 frames after the press
+FireRed,2AF4,stereo,L=A,START,held,8,34079,538709,B down exactly 4 frames after the press
+FireRed,2B2B,stereo,Help,START,held,3,12574,196192,B down exactly 4 frames after the press
+FireRed,2B2B,stereo,LR,A,held,1,2405,34227,B down exactly at frame 1469
+FireRed,2B4F,mono,LR,START,held,2,7888,121556,B down exactly 4 frames after the press
+FireRed,2B4F,stereo,Help,START,held,3,10352,160801,B down exactly at frame 10114
+FireRed,2B4F,stereo,L=A,START,held,5,21029,330857,B down exactly 4 frames after the press
+FireRed,2B4F,stereo,LR,START,held,2,7888,121556,B down exactly 4 frames after the press
+FireRed,2C06,mono,L=A,START,held,2,7469,114883,B down exactly at frame 5788
+FireRed,2C06,mono,L=A,START,held,2,7469,114883,B down exactly at frame 5794
+FireRed,2C06,stereo,L=A,START,held,2,7469,114883,B down exactly at frame 5788
+FireRed,2C06,stereo,L=A,START,held,2,7469,114883,B down exactly at frame 5789
+FireRed,2C06,stereo,L=A,START,held,2,7469,114883,B down exactly at frame 5794
+FireRed,2DBD,mono,Help,START,held,3,10208,158507,B down exactly at frame 10113
+FireRed,2DBD,mono,Help,START,held,3,10209,158523,B down exactly at frame 10113
+FireRed,2DBD,mono,L=A,START,held,5,20088,315870,B down exactly 4 frames after the press
+FireRed,2DBD,mono,L=A,START,held,3,10208,158507,B down exactly at frame 10114
+FireRed,2DBD,stereo,L=A,START,held,5,20088,315870,B down exactly 4 frames after the press
+FireRed,2F25,mono,Help,START,held,9,38570,610239,B down exactly 4 frames after the press
+FireRed,2F25,stereo,Help,A,held,1,2264,31981,B down exactly at frame 1469
+FireRed,2F25,stereo,Help,START,held,9,38570,610239,B down exactly 4 frames after the press
+FireRed,2F25,stereo,LR,START,held,2,7822,120505,B down exactly 4 frames after the press
+FireRed,3244,mono,LR,START,held,4,16126,252765,B down exactly 4 frames after the press
+FireRed,3244,mono,LR,START,held,7,29616,467625,B down exactly 4 frames after the press
+FireRed,3244,stereo,Help,START,held,5,20539,323053,B down exactly 4 frames after the press
+FireRed,3244,stereo,Help,START,held,2,7779,119820,B down exactly at frame 5788
+FireRed,3244,stereo,L=A,START,held,4,16126,252765,B down exactly 4 frames after the press
+FireRed,3299,mono,L=A,START,held,5,19072,299687,B down exactly 4 frames after the press
+FireRed,3299,mono,LR,START,held,2,8328,128564,B down exactly at frame 5788
+FireRed,3299,stereo,LR,START,held,2,8328,128564,B down exactly at frame 5788
+FireRed,3322,mono,Help,A,held,1,2646,38065,B down exactly at frame 1402
+FireRed,3322,stereo,Help,A,held,1,2646,38065,B down exactly at frame 1402
+FireRed,3322,stereo,Help,A,held,1,3019,44006,B down exactly at frame 1464
+FireRed,3322,stereo,Help,START,held,7,29144,460107,B down exactly 4 frames after the press
+FireRed,3322,stereo,L=A,START,held,3,12602,196638,B down exactly at frame 10119
+FireRed,3353,mono,Help,A,held,1,2646,38065,B down exactly 4 frames after the press
+FireRed,3353,mono,L=A,START,held,2,8014,123563,B down exactly 4 frames after the press
+FireRed,3353,mono,L=A,START,held,4,15385,240963,B down exactly 4 frames after the press
+FireRed,3353,stereo,Help,A,held,1,2646,38065,B down exactly 4 frames after the press
+FireRed,3353,stereo,Help,START,held,3,11635,181236,B down exactly at frame 10113
+FireRed,341E,mono,L=A,A,held,1,4145,61940,B down exactly 4 frames after the press
+FireRed,341E,stereo,Help,START,held,1,3401,50090,B down exactly 4 frames after the press
+FireRed,3455,mono,Help,A,held,1,3006,43799,B down exactly 4 frames after the press
+FireRed,3455,stereo,Help,START,held,7,29797,470508,B down exactly 4 frames after the press
+FireRed,34AF,mono,Help,A,held,1,3140,45933,B down exactly at frame 1402
+FireRed,34AF,mono,L=A,A,held,1,3140,45933,B down exactly at frame 1464
+FireRed,34AF,mono,LR,START,held,1,3187,46682,B down exactly at frame 1382
+FireRed,34AF,mono,LR,START,held,1,3187,46682,B down exactly at frame 1402
+FireRed,34AF,stereo,Help,START,held,1,1901,26199,B down exactly at frame 1469
+FireRed,34B0,stereo,LR,START,held,4,17059,267626,B down exactly 4 frames after the press
+FireRed,3854,mono,Help,START,held,3,12560,195969,B down exactly at frame 10113
+FireRed,3854,stereo,Help,START,held,2,7242,111267,B down exactly at frame 5789
+FireRed,3854,stereo,LR,START,held,6,23909,376728,B down exactly 4 frames after the press
+FireRed,3873,mono,Help,A,held,1,2093,29257,B down exactly at frame 1469
+FireRed,3873,mono,L=A,START,held,4,15319,239912,B down exactly 4 frames after the press
+FireRed,3873,mono,LR,START,held,4,15319,239912,B down exactly 4 frames after the press
+FireRed,3873,stereo,Help,A,held,1,2038,28381,B down exactly 4 frames after the press
+FireRed,3873,stereo,L=A,START,held,4,15319,239912,B down exactly 4 frames after the press
+FireRed,387A,stereo,Help,START,held,4,15214,238240,B down exactly 4 frames after the press
+FireRed,3BB4,mono,Help,START,held,1,3824,56827,B down exactly at frame 1402
+FireRed,3BB4,mono,L=A,A,held,1,3824,56827,B down exactly at frame 1382
+FireRed,3BB4,mono,L=A,A,held,1,3824,56827,B down exactly at frame 1402
+FireRed,3BB4,stereo,Help,A,held,1,3302,48513,B down exactly at frame 1464
+FireRed,3BB4,stereo,Help,START,held,1,3824,56827,B down exactly at frame 1402
+FireRed,3C36,mono,L=A,START,held,2,8336,128692,B down exactly 4 frames after the press
+FireRed,3C36,mono,L=A,START,held,6,24175,380965,B down exactly 4 frames after the press
+FireRed,3C36,stereo,Help,A,held,1,3676,54470,B down exactly 4 frames after the press
+FireRed,3C36,stereo,L=A,START,held,1,3355,49357,B down exactly 4 frames after the press
+FireRed,3C36,stereo,L=A,START,held,2,8336,128692,B down exactly 4 frames after the press
+FireRed,3ECD,mono,Help,START,held,1,3365,49517,B down exactly at frame 1469
+FireRed,3ECD,stereo,Help,START,held,1,3365,49517,B down exactly at frame 1469
+FireRed,3EE7,mono,Help,A,held,1,2116,29624,B down exactly 4 frames after the press
+FireRed,3EE7,mono,Help,A,held,1,4005,59710,B down exactly at frame 1463
+FireRed,3EE7,mono,Help,A,held,1,4005,59710,B down exactly at frame 1464
+FireRed,3EE7,stereo,Help,A,held,1,4005,59710,B down exactly at frame 1463
+FireRed,3EE7,stereo,Help,A,held,1,4005,59710,B down exactly at frame 1464
+FireRed,3F47,stereo,Help,START,held,1,3559,52607,B down exactly at frame 1463
+FireRed,3F47,stereo,Help,START,held,1,3838,57050,B held from just before the title screen
+FireRed,3F47,stereo,L=A,START,held,7,27722,437459,B down exactly 4 frames after the press
+FireRed,3F47,stereo,LR,A,held,1,3837,57034,B down exactly at frame 1463
+FireRed,3F47,stereo,LR,START,held,1,3838,57050,B held from just before the title screen
+FireRed,3F6D,mono,Help,START,held,5,19722,310040,B down exactly 4 frames after the press
+FireRed,3F6D,stereo,Help,A,held,1,3470,51189,B down exactly at frame 1402
+FireRed,3F6D,stereo,LR,START,held,9,38275,605540,B down exactly 4 frames after the press
+FireRed,3FF3,mono,Help,A,held,1,2065,28811,B down exactly at frame 1463
+FireRed,3FF3,mono,L=A,START,held,6,25405,400555,B down exactly 4 frames after the press
+FireRed,41A5,mono,Help,START,held,2,5921,90227,B down exactly at frame 5794
+FireRed,41A5,stereo,Help,START,held,2,5921,90227,B down exactly at frame 5794
+FireRed,41A7,mono,LR,START,held,2,7696,118498,B down exactly 4 frames after the press
+FireRed,41A7,stereo,Help,START,held,1,1782,24304,B down exactly at frame 1463
+FireRed,41A7,stereo,L=A,START,held,3,11641,181331,B down exactly 4 frames after the press
+FireRed,41A7,stereo,LR,START,held,2,7696,118498,B down exactly 4 frames after the press
+FireRed,41B0,mono,LR,A,held,1,3957,58946,B down exactly 4 frames after the press
+FireRed,41B0,stereo,L=A,START,held,6,25503,402116,B down exactly 4 frames after the press
+FireRed,41B0,stereo,LR,A,held,1,3957,58946,B down exactly 4 frames after the press
+FireRed,41B0,stereo,LR,START,held,5,19981,314165,B down exactly 4 frames after the press
+FireRed,41BE,mono,Help,A,held,1,2021,28110,B held from just before the title screen
+FireRed,41BE,mono,LR,A,held,1,2020,28094,B down exactly at frame 1469
+FireRed,41BE,mono,LR,A,held,1,2021,28110,B held from just before the title screen
+FireRed,41BE,stereo,Help,START,held,1,2021,28110,B held from just before the title screen
+FireRed,41BE,stereo,LR,A,held,1,2020,28094,B down exactly at frame 1469
+FireRed,41C0,mono,LR,A,held,1,2021,28110,B down exactly at frame 1464
+FireRed,41C0,mono,LR,START,held,1,2694,38830,B down exactly at frame 1463
+FireRed,41C0,mono,LR,START,held,1,2021,28110,B held from just before the title screen
+FireRed,41C0,stereo,LR,A,held,1,2021,28110,B down exactly at frame 1463
+FireRed,41C0,stereo,LR,START,held,1,2694,38830,B down exactly at frame 1463
+FireRed,426F,mono,L=A,A,held,1,1517,20083,B down exactly at frame 1463
+FireRed,426F,mono,L=A,START,held,1,2171,30500,B down exactly at frame 1463
+FireRed,426F,stereo,L=A,START,held,3,10370,161088,B down exactly at frame 10113
+FireRed,426F,stereo,L=A,START,held,1,2171,30500,B down exactly at frame 1463
+FireRed,426F,stereo,L=A,START,held,1,2170,30484,B down exactly at frame 1469
+FireRed,43E6,mono,Help,START,held,3,10320,160291,B down exactly at frame 10113
+FireRed,43E6,mono,L=A,START,held,1,4013,59838,B down exactly at frame 1464
+FireRed,43E6,stereo,Help,START,held,3,10320,160291,B down exactly at frame 10113
+FireRed,43E6,stereo,Help,START,held,3,10321,160307,B down exactly at frame 10119
+FireRed,43E6,stereo,L=A,START,held,1,4013,59838,B down exactly at frame 1464
+FireRed,43F4,mono,Help,A,held,1,4013,59838,B held from just before the title screen
+FireRed,43F4,mono,Help,START,held,1,4013,59838,B down exactly at frame 1464
+FireRed,43F4,mono,LR,START,held,2,7734,119103,B down exactly 4 frames after the press
+FireRed,43F4,stereo,Help,A,held,1,4013,59838,B held from just before the title screen
+FireRed,43F4,stereo,Help,START,held,1,4013,59838,B down exactly at frame 1464
+FireRed,4673,stereo,L=A,START,held,2,8258,127449,B down exactly at frame 5788
+FireRed,4673,stereo,L=A,START,held,2,8259,127465,B down exactly at frame 5788
+FireRed,4673,stereo,LR,START,held,3,10597,164703,B down exactly at frame 10119
+FireRed,4688,mono,Help,START,held,2,8168,126016,B down exactly at frame 5788
+FireRed,4688,stereo,L=A,START,held,2,6749,103415,B down exactly 4 frames after the press
+FireRed,4690,mono,Help,START,held,1,2839,41139,B down exactly at frame 1469
+FireRed,4690,mono,LR,START,held,5,21074,331574,B down exactly 4 frames after the press
+FireRed,4690,stereo,Help,START,held,1,2839,41139,B down exactly at frame 1463
+FireRed,4690,stereo,Help,START,held,1,2839,41139,B down exactly at frame 1464
+FireRed,46B0,mono,Help,START,held,8,32217,509052,B down exactly 4 frames after the press
+FireRed,46B0,stereo,L=A,START,held,8,33674,532258,B down exactly 4 frames after the press
+FireRed,4828,stereo,LR,START,held,2,5834,88841,B down exactly at frame 5788
+FireRed,483A,stereo,LR,A,held,1,2461,35118,B down exactly at frame 1463
+FireRed,483A,stereo,LR,START,held,1,2579,36998,B down exactly at frame 1382
+FireRed,483A,stereo,LR,START,held,1,2580,37014,B down exactly at frame 1382
+FireRed,483A,stereo,LR,START,held,1,2579,36998,B down exactly at frame 1402
+FireRed,483A,stereo,LR,START,held,1,2580,37014,B down exactly at frame 1402
+FireRed,4B0F,mono,Help,START,held,3,12209,190378,B down exactly 4 frames after the press
+FireRed,4B0F,mono,L=A,A,held,1,3286,48258,B down exactly at frame 1382
+FireRed,4B0F,mono,L=A,A,held,1,3286,48258,B down exactly at frame 1402
+FireRed,4B0F,stereo,Help,START,held,2,7700,118562,B down exactly at frame 5789
+FireRed,4B0F,stereo,L=A,A,held,1,2198,30930,B down exactly at frame 1463
+FireRed,4B14,stereo,Help,A,held,1,2198,30930,B down exactly at frame 1463
+FireRed,4B14,stereo,L=A,START,held,5,19359,304259,B down exactly 4 frames after the press
+FireRed,4B14,stereo,L=A,START,held,3,10520,163477,B down exactly at frame 10113
+FireRed,4B14,stereo,L=A,START,held,3,10520,163477,B down exactly at frame 10114
+FireRed,4B14,stereo,L=A,START,held,3,10520,163477,B down exactly at frame 10119
+FireRed,4CE1,mono,LR,A,held,1,1825,24989,B down exactly at frame 1382
+FireRed,4CE1,mono,LR,A,held,1,1825,24989,B down exactly at frame 1402
+FireRed,4CE1,mono,LR,START,held,3,10145,157504,B down exactly at frame 10119
+FireRed,4CE1,stereo,LR,START,held,3,12156,189534,B down exactly at frame 10114
+FireRed,4CE1,stereo,LR,START,held,3,10145,157504,B down exactly at frame 10119
+FireRed,4E23,mono,L=A,START,held,1,1946,26916,B down exactly at frame 1463
+FireRed,4E23,stereo,LR,A,held,1,1534,20354,B down exactly at frame 1463
+FireRed,4E23,stereo,LR,A,held,1,1534,20354,B down exactly at frame 1464
+FireRed,4E24,stereo,Help,A,held,1,2671,38463,B down exactly at frame 1463
+FireRed,4E24,stereo,Help,A,held,1,2671,38463,B down exactly at frame 1464
+FireRed,4E24,stereo,Help,A,held,1,2671,38463,B down exactly at frame 1469
+FireRed,4E24,stereo,L=A,A,held,1,1534,20354,B down exactly at frame 1463
+FireRed,4E24,stereo,LR,A,held,1,3929,58500,B down exactly 4 frames after the press
+FireRed,4E3A,mono,LR,START,held,1,1908,26311,B down exactly at frame 1382
+FireRed,4E3A,mono,LR,START,held,1,1908,26311,B down exactly at frame 1402
+FireRed,4E3A,stereo,Help,START,held,1,1946,26916,B down exactly at frame 1464
+FireRed,4E3A,stereo,LR,START,held,1,1908,26311,B down exactly at frame 1382
+FireRed,4E3A,stereo,LR,START,held,1,1908,26311,B down exactly at frame 1402
+FireRed,4EEE,mono,Help,START,held,1,3747,55601,B down exactly at frame 1402
+FireRed,4EEE,mono,L=A,A,held,1,3747,55601,B down exactly at frame 1382
+FireRed,4EEE,mono,L=A,START,held,1,3747,55601,B down exactly at frame 1382
+FireRed,4EEE,mono,L=A,START,held,1,3747,55601,B down exactly at frame 1402
+FireRed,4EEE,stereo,L=A,A,held,1,3173,46459,B down exactly at frame 1469
+FireRed,4EF7,mono,Help,A,held,1,3747,55601,B down exactly at frame 1382
+FireRed,4EF7,stereo,Help,START,held,4,16320,255855,B down exactly 4 frames after the press
+FireRed,4EF7,stereo,LR,START,held,1,4106,61319,B down exactly at frame 1469
+FireRed,50BE,mono,Help,START,held,2,8171,126064,B down exactly 4 frames after the press
+FireRed,50BE,mono,L=A,START,held,2,7350,112987,B down exactly at frame 5794
+FireRed,50BE,stereo,Help,START,held,2,8171,126064,B down exactly 4 frames after the press
+FireRed,50BE,stereo,L=A,START,held,2,7350,112987,B down exactly at frame 5794
+FireRed,5280,mono,Help,START,held,1,1739,23619,B down exactly at frame 1464
+FireRed,5280,stereo,L=A,START,held,2,6131,93572,B down exactly 4 frames after the press
+FireRed,5280,stereo,L=A,START,held,7,27784,438446,B down exactly 4 frames after the press
+FireRed,5280,stereo,LR,A,held,1,2339,33175,B held from just before the title screen
+FireRed,5280,stereo,LR,START,held,7,28791,454485,B down exactly 4 frames after the press
+FireRed,5308,mono,Help,START,held,5,19775,310884,B down exactly 4 frames after the press
+FireRed,5308,mono,LR,START,held,5,20799,327194,B down exactly 4 frames after the press
+FireRed,5308,stereo,Help,START,held,5,19775,310884,B down exactly 4 frames after the press
+FireRed,5308,stereo,L=A,START,held,8,33028,521969,B down exactly 4 frames after the press
+FireRed,5311,stereo,LR,START,held,5,20799,327194,B down exactly 4 frames after the press
+FireRed,5352,mono,L=A,START,held,1,2014,27999,B down exactly 4 frames after the press
+FireRed,5352,mono,L=A,START,held,2,8417,129982,B down exactly 4 frames after the press
+FireRed,5352,mono,L=A,START,held,2,5848,89064,B down exactly at frame 5788
+FireRed,5352,stereo,L=A,START,held,1,2014,27999,B down exactly 4 frames after the press
+FireRed,5352,stereo,L=A,START,held,2,8417,129982,B down exactly 4 frames after the press
+FireRed,54D3,mono,L=A,A,held,1,2518,36026,B down exactly at frame 1463
+FireRed,54D3,mono,L=A,A,held,1,2518,36026,B down exactly at frame 1469
+FireRed,54D3,mono,LR,START,held,3,11541,179739,B down exactly 4 frames after the press
+FireRed,54D3,mono,LR,START,held,1,2518,36026,B down exactly at frame 1469
+FireRed,54D3,stereo,LR,START,held,3,11541,179739,B down exactly 4 frames after the press
+FireRed,5577,stereo,Help,START,held,2,7487,115169,B down exactly at frame 5788
+FireRed,5577,stereo,Help,START,held,2,7487,115169,B down exactly at frame 5794
+FireRed,5577,stereo,L=A,START,held,1,2968,43194,B down exactly 4 frames after the press
+FireRed,558E,mono,L=A,START,held,6,24057,379085,B down exactly 4 frames after the press
+FireRed,558E,mono,LR,START,held,4,16032,251268,B down exactly 4 frames after the press
+FireRed,558E,stereo,Help,A,held,1,1968,27266,B down exactly at frame 1402
+FireRed,558E,stereo,L=A,A,held,1,3991,59487,B down exactly at frame 1469
+FireRed,558E,stereo,L=A,START,held,6,24057,379085,B down exactly 4 frames after the press
+FireRed,5775,mono,Help,START,held,3,10863,168940,B down exactly 4 frames after the press
+FireRed,5775,mono,L=A,START,held,7,29780,470237,B down exactly 4 frames after the press
+FireRed,5775,stereo,Help,START,held,5,19464,305931,B down exactly 4 frames after the press
+FireRed,5775,stereo,L=A,START,held,7,29780,470237,B down exactly 4 frames after the press
+FireRed,58B0,mono,L=A,START,held,1,3935,58595,B down exactly at frame 1469
+FireRed,58B0,stereo,Help,A,held,1,1891,26040,B down exactly at frame 1400
+FireRed,58B0,stereo,LR,START,held,1,3397,50026,B down exactly at frame 1463
+FireRed,58B0,stereo,LR,START,held,1,3397,50026,B down exactly at frame 1464
+FireRed,58B0,stereo,LR,START,held,1,2367,33621,B down exactly at frame 1469
+FireRed,5A06,mono,Help,START,held,6,24662,388721,B down exactly 4 frames after the press
+FireRed,5A06,mono,LR,A,held,1,3080,44977,B down exactly 4 frames after the press
+FireRed,5A06,mono,LR,START,held,1,2156,30261,B down exactly at frame 1382
+FireRed,5A06,mono,LR,START,held,1,2156,30261,B down exactly at frame 1402
+FireRed,5A06,mono,LR,START,held,1,1992,27649,B down exactly at frame 1464
+FireRed,5AA4,mono,Help,START,held,3,11066,172173,B down exactly 4 frames after the press
+FireRed,5AA4,mono,L=A,A,held,1,3115,45535,B down exactly at frame 1382
+FireRed,5AA4,mono,L=A,A,held,1,3115,45535,B down exactly at frame 1402
+FireRed,5AA4,stereo,L=A,START,held,3,12282,191541,B down exactly 4 frames after the press
+FireRed,5B5F,mono,LR,START,held,1,3278,48131,B down exactly at frame 1382
+FireRed,5B5F,mono,LR,START,held,1,3278,48131,B down exactly at frame 1402
+FireRed,5B5F,stereo,LR,START,held,1,3278,48131,B down exactly at frame 1382
+FireRed,5B5F,stereo,LR,START,held,1,3278,48131,B down exactly at frame 1402
+FireRed,5B68,mono,Help,A,held,1,3278,48131,B down exactly at frame 1382
+FireRed,5B68,mono,LR,START,held,8,32444,512668,B down exactly 4 frames after the press
+FireRed,5B68,stereo,L=A,START,held,7,29047,458563,B down exactly 4 frames after the press
+FireRed,5B68,stereo,LR,START,held,6,23616,372061,B down exactly 4 frames after the press
+FireRed,5B68,stereo,LR,START,held,8,32444,512668,B down exactly 4 frames after the press
+FireRed,5C47,mono,LR,A,held,1,2894,42015,B down exactly at frame 1469
+FireRed,5C47,mono,LR,A,held,1,1739,23619,B held from just before the title screen
+FireRed,5C47,mono,LR,START,held,1,2895,42031,B held from just before the title screen
+FireRed,5C47,stereo,LR,A,held,1,2894,42015,B down exactly at frame 1469
+FireRed,5C47,stereo,LR,START,held,1,2895,42031,B held from just before the title screen
+FireRed,5C59,mono,Help,A,held,1,2895,42031,B held from just before the title screen
+FireRed,5C59,mono,Help,START,held,6,23552,371042,B down exactly 4 frames after the press
+FireRed,5C59,mono,LR,START,held,3,10342,160642,B down exactly at frame 10119
+FireRed,5C59,stereo,Help,A,held,1,2895,42031,B held from just before the title screen
+FireRed,5C59,stereo,L=A,START,held,6,25517,402339,B down exactly 4 frames after the press
+FireRed,5DAE,mono,Help,START,held,2,8381,129408,B down exactly 4 frames after the press
+FireRed,5DAE,mono,Help,START,held,7,27988,441695,B down exactly 4 frames after the press
+FireRed,5DAE,mono,Help,START,held,1,3877,57672,B down exactly at frame 1382
+FireRed,5DAE,stereo,Help,START,held,2,8381,129408,B down exactly 4 frames after the press
+FireRed,5E61,mono,Help,START,held,1,2790,40359,B down exactly at frame 1382
+FireRed,5E61,stereo,Help,A,held,1,1940,26820,B down exactly at frame 1469
+FireRed,5EA8,mono,Help,START,held,7,27705,437188,B down exactly 4 frames after the press
+FireRed,5EA8,mono,LR,START,held,1,2724,39307,B down exactly at frame 1382
+FireRed,5EA8,mono,LR,START,held,1,2724,39307,B down exactly at frame 1402
+FireRed,5EA8,stereo,L=A,START,held,9,36806,582143,B down exactly 4 frames after the press
+FireRed,5F46,mono,L=A,A,held,1,3063,44707,B down exactly 4 frames after the press
+FireRed,5F46,mono,L=A,START,held,3,11555,179962,B down exactly 4 frames after the press
+FireRed,5F46,mono,LR,A,held,1,3447,50823,B down exactly at frame 1382
+FireRed,5F46,mono,LR,A,held,1,3447,50823,B down exactly at frame 1402
+FireRed,5F46,stereo,L=A,A,held,1,2394,34051,B down exactly at frame 1469
+FireRed,5F59,stereo,L=A,START,held,1,2537,36329,B down exactly 4 frames after the press
+FireRed,5F81,mono,L=A,START,held,6,25468,401559,B down exactly 4 frames after the press
+FireRed,5F81,mono,LR,START,held,2,8305,128198,B down exactly at frame 5788
+FireRed,5F81,mono,LR,START,held,2,8305,128198,B down exactly at frame 5789
+FireRed,5F81,mono,LR,START,held,2,8305,128198,B down exactly at frame 5794
+FireRed,5F89,mono,Help,START,held,1,2307,32666,B down exactly at frame 1382
+FireRed,5F89,mono,L=A,START,held,1,2307,32666,B down exactly at frame 1382
+FireRed,5F89,mono,L=A,START,held,1,2307,32666,B down exactly at frame 1402
+FireRed,5F89,stereo,L=A,START,held,1,2307,32666,B down exactly at frame 1382
+FireRed,5F89,stereo,L=A,START,held,1,2307,32666,B down exactly at frame 1402
+FireRed,6007,mono,Help,START,held,2,7033,107938,B down exactly at frame 5788
+FireRed,6007,mono,Help,START,held,2,7033,107938,B down exactly at frame 5789
+FireRed,6007,mono,Help,START,held,2,7033,107938,B down exactly at frame 5794
+FireRed,6007,mono,L=A,START,held,3,11618,180965,B down exactly 4 frames after the press
+FireRed,6007,mono,LR,START,held,1,4101,61239,B down exactly at frame 1400
+FireRed,6073,mono,Help,START,held,1,3503,51715,B down exactly at frame 1400
+FireRed,6073,mono,L=A,START,held,1,3503,51715,B down exactly at frame 1400
+FireRed,6073,mono,L=A,START,held,1,3503,51715,B held from just before the title screen
+FireRed,62A2,mono,LR,START,held,1,2633,37858,B down exactly at frame 1463
+FireRed,62A2,mono,LR,START,held,1,2633,37858,B down exactly at frame 1469
+FireRed,62A2,stereo,L=A,START,held,2,7585,116730,B down exactly at frame 5794
+FireRed,62A2,stereo,LR,START,held,1,2633,37858,B down exactly at frame 1463
+FireRed,62A2,stereo,LR,START,held,1,2633,37858,B down exactly at frame 1469
+FireRed,62CE,mono,Help,START,held,1,2974,43289,B down exactly at frame 1402
+FireRed,62CE,mono,L=A,A,held,1,2974,43289,B down exactly at frame 1382
+FireRed,62CE,mono,L=A,A,held,1,2974,43289,B down exactly at frame 1402
+FireRed,62CE,stereo,Help,START,held,1,2974,43289,B down exactly at frame 1402
+FireRed,6527,mono,Help,START,held,3,12047,187798,B down exactly at frame 10113
+FireRed,6527,mono,LR,A,held,1,3227,47319,B down exactly at frame 1382
+FireRed,6527,mono,LR,A,held,1,3227,47319,B down exactly at frame 1402
+FireRed,6527,mono,LR,START,held,2,7549,116157,B down exactly at frame 5788
+FireRed,6527,stereo,Help,A,held,1,1744,23699,B down exactly at frame 1463
+FireRed,664C,mono,LR,START,held,1,2881,41808,B down exactly at frame 1464
+FireRed,664C,stereo,Help,START,held,9,37606,594885,B down exactly 4 frames after the press
+FireRed,664C,stereo,L=A,START,held,9,37154,587685,B down exactly 4 frames after the press
+FireRed,664C,stereo,L=A,START,held,9,37606,594885,B down exactly 4 frames after the press
+FireRed,664C,stereo,LR,START,held,1,2881,41808,B down exactly at frame 1464
+FireRed,6726,mono,Help,START,held,1,4143,61908,B down exactly 4 frames after the press
+FireRed,6726,mono,Help,START,held,1,3171,46427,B down exactly at frame 1382
+FireRed,6726,mono,L=A,START,held,1,3437,50664,B down exactly 4 frames after the press
+FireRed,6726,mono,LR,A,held,1,3171,46427,B down exactly at frame 1382
+FireRed,6726,mono,LR,A,held,1,3171,46427,B down exactly at frame 1402
+FireRed,6757,mono,Help,START,held,6,23856,375884,B down exactly 4 frames after the press
+FireRed,6757,mono,LR,A,held,1,3919,58340,B held from just before the title screen
+FireRed,6757,stereo,Help,START,held,6,23856,375884,B down exactly 4 frames after the press
+FireRed,6757,stereo,LR,A,held,1,3171,46427,B down exactly at frame 1400
+FireRed,67B1,mono,L=A,START,held,2,6142,93747,B down exactly at frame 5789
+FireRed,67B1,stereo,Help,START,held,7,29039,458435,B down exactly 4 frames after the press
+FireRed,67B1,stereo,L=A,START,held,7,28540,450487,B down exactly 4 frames after the press
+FireRed,67B1,stereo,L=A,START,held,2,6142,93747,B down exactly at frame 5789
+FireRed,67B1,stereo,LR,START,held,8,32754,517605,B down exactly 4 frames after the press
+FireRed,67B8,mono,Help,A,held,1,2445,34864,B down exactly at frame 1464
+FireRed,67B8,mono,LR,START,held,2,6142,93747,B down exactly at frame 5794
+FireRed,67B8,stereo,Help,A,held,1,2445,34864,B down exactly at frame 1464
+FireRed,67B8,stereo,Help,START,held,9,36584,578607,B down exactly 4 frames after the press
+FireRed,67B8,stereo,LR,START,held,2,6142,93747,B down exactly at frame 5794
+FireRed,67B9,stereo,Help,START,held,3,10982,170835,B down exactly at frame 10119
+FireRed,6880,mono,Help,START,held,3,12576,196223,B down exactly at frame 10114
+FireRed,6880,mono,Help,START,held,3,12576,196223,B down exactly at frame 10119
+FireRed,6880,mono,LR,START,held,3,12767,199266,B down exactly at frame 10113
+FireRed,6880,stereo,Help,A,held,1,3715,55091,B down exactly at frame 1402
+FireRed,6880,stereo,L=A,START,held,2,6729,103096,B down exactly at frame 5789
+FireRed,6918,mono,LR,A,held,1,4037,60220,B down exactly at frame 1400
+FireRed,6918,stereo,Help,A,held,1,1697,22950,B down exactly at frame 1464
+FireRed,6918,stereo,LR,A,held,1,4037,60220,B down exactly at frame 1400
+FireRed,6936,mono,L=A,A,held,1,3419,50377,B down exactly at frame 1382
+FireRed,6936,mono,L=A,A,held,1,3419,50377,B down exactly at frame 1402
+FireRed,6936,mono,L=A,START,held,3,12373,192990,B down exactly at frame 10119
+FireRed,6936,stereo,L=A,START,held,2,8367,129185,B down exactly at frame 5788
+FireRed,6936,stereo,LR,START,held,2,6764,103654,B down exactly 4 frames after the press
+FireRed,69F3,mono,LR,START,held,7,28495,449771,B down exactly 4 frames after the press
+FireRed,69F3,mono,LR,START,held,3,11964,186476,B down exactly at frame 10113
+FireRed,69F3,stereo,Help,START,held,1,3876,57656,B down exactly at frame 1469
+FireRed,69F3,stereo,L=A,START,held,7,28862,455616,B down exactly 4 frames after the press
+FireRed,6A2B,stereo,Help,START,held,5,20404,320903,B down exactly 4 frames after the press
+FireRed,6ABD,mono,Help,START,held,8,32822,518688,B down exactly 4 frames after the press
+FireRed,6ABD,mono,L=A,START,held,1,3444,50775,B down exactly 4 frames after the press
+FireRed,6ABD,mono,LR,START,held,7,29390,464026,B down exactly 4 frames after the press
+FireRed,6ABD,stereo,LR,START,held,7,29390,464026,B down exactly 4 frames after the press
+FireRed,6BD2,stereo,Help,A,held,1,2583,37062,B down exactly at frame 1464
+FireRed,6BD2,stereo,LR,A,held,1,3257,47797,B down exactly at frame 1382
+FireRed,6BD2,stereo,LR,A,held,1,3257,47797,B down exactly at frame 1402
+FireRed,6BD2,stereo,LR,START,held,1,4100,61223,B down exactly at frame 1463
+FireRed,6BD2,stereo,LR,START,held,1,4100,61223,B down exactly at frame 1464
+FireRed,6BD5,mono,Help,A,held,1,2584,37078,B held from just before the title screen
+FireRed,6BD5,mono,Help,START,held,1,2583,37062,B down exactly at frame 1463
+FireRed,6BD5,mono,LR,START,held,2,6845,104944,B down exactly at frame 5794
+FireRed,6BD5,stereo,Help,A,held,1,2584,37078,B held from just before the title screen
+FireRed,6BD5,stereo,L=A,A,held,1,2584,37078,B down exactly 4 frames after the press
+FireRed,6BFF,mono,LR,START,held,4,14864,232665,B down exactly 4 frames after the press
+FireRed,6BFF,stereo,L=A,START,held,8,34209,540779,B down exactly 4 frames after the press
+FireRed,6BFF,stereo,LR,START,held,4,14864,232665,B down exactly 4 frames after the press
+FireRed,6C00,mono,L=A,START,held,4,14864,232665,B down exactly 4 frames after the press
+FireRed,6C00,stereo,Help,START,held,2,6291,96120,B down exactly 4 frames after the press
+FireRed,6C4D,mono,LR,START,held,3,10647,165500,B down exactly 4 frames after the press
+FireRed,6C4D,stereo,Help,START,held,2,8256,127417,B down exactly 4 frames after the press
+FireRed,6C4D,stereo,Help,START,held,8,34118,539330,B down exactly 4 frames after the press
+FireRed,6C4D,stereo,L=A,START,held,9,37907,599679,B down exactly 4 frames after the press
+FireRed,6C4D,stereo,LR,START,held,3,10647,165500,B down exactly 4 frames after the press
+FireRed,6CD5,stereo,Help,START,held,1,1884,25928,B down exactly at frame 1469
+FireRed,6D06,mono,LR,START,held,5,20463,321842,B down exactly 4 frames after the press
+FireRed,6D06,mono,LR,START,held,3,11129,173177,B down exactly at frame 10114
+FireRed,6D06,mono,LR,START,held,3,11129,173177,B down exactly at frame 10119
+FireRed,6E72,mono,Help,START,held,1,1644,22106,B down exactly at frame 1463
+FireRed,6E72,stereo,Help,START,held,1,1644,22106,B down exactly at frame 1463
+FireRed,6E72,stereo,Help,START,held,1,1644,22106,B down exactly at frame 1464
+FireRed,6E72,stereo,Help,START,held,1,1644,22106,B down exactly at frame 1469
+FireRed,6E72,stereo,Help,START,held,2,6939,106441,B down exactly at frame 5788
+FireRed,6F5A,mono,Help,START,held,1,4138,61829,B down exactly at frame 1463
+FireRed,6F5A,mono,Help,START,held,1,4138,61829,B down exactly at frame 1464
+FireRed,6F5A,stereo,Help,START,held,1,4138,61829,B down exactly at frame 1464
+FireRed,6F5A,stereo,LR,A,held,1,2195,30882,B down exactly 4 frames after the press
+FireRed,6F5B,mono,Help,A,held,1,2689,38750,B down exactly at frame 1464
+FireRed,6F5B,mono,Help,START,held,1,2689,38750,B down exactly at frame 1463
+FireRed,6F5B,stereo,Help,START,held,1,2195,30882,B down exactly 4 frames after the press
+FireRed,6F5B,stereo,Help,START,held,1,2689,38750,B down exactly at frame 1463
+FireRed,6F5B,stereo,Help,START,held,1,2689,38750,B down exactly at frame 1469
+FireRed,6F6E,mono,Help,START,held,1,3852,57273,B down exactly at frame 1382
+FireRed,6F6E,mono,L=A,START,held,1,3852,57273,B down exactly at frame 1382
+FireRed,6F6E,mono,L=A,START,held,1,3852,57273,B down exactly at frame 1402
+FireRed,6F6E,stereo,L=A,A,held,1,2776,40136,B down exactly 4 frames after the press
+FireRed,6F6E,stereo,L=A,A,held,1,2951,42923,B down exactly at frame 1463
+FireRed,6FF4,mono,LR,START,held,1,2738,39530,B down exactly at frame 1382
+FireRed,6FF4,mono,LR,START,held,1,2738,39530,B down exactly at frame 1402
+FireRed,6FF4,stereo,Help,START,held,1,3586,53037,B down exactly at frame 1382
+FireRed,6FF4,stereo,L=A,START,held,1,3586,53037,B down exactly at frame 1382
+FireRed,6FF4,stereo,L=A,START,held,1,3586,53037,B down exactly at frame 1402
+FireRed,7183,mono,Help,START,held,6,24794,390824,B down exactly 4 frames after the press
+FireRed,7183,mono,Help,START,held,1,3226,47303,B down exactly at frame 1464
+FireRed,7183,mono,L=A,START,held,1,2591,37189,B down exactly at frame 1463
+FireRed,7183,mono,L=A,START,held,2,8330,128596,B down exactly at frame 5794
+FireRed,7183,stereo,L=A,START,held,2,8330,128596,B down exactly at frame 5794
+FireRed,73CE,mono,L=A,A,held,1,1762,23985,B down exactly at frame 1382
+FireRed,73CE,mono,L=A,A,held,1,1763,24001,B down exactly at frame 1382
+FireRed,73CE,mono,L=A,A,held,1,1762,23985,B down exactly at frame 1402
+FireRed,73CE,mono,L=A,A,held,1,1763,24001,B down exactly at frame 1402
+FireRed,73CE,stereo,L=A,A,held,1,3890,57879,B down exactly 4 frames after the press
+FireRed,745A,mono,L=A,START,held,8,32042,506265,B down exactly 4 frames after the press
+FireRed,745A,stereo,LR,A,held,1,2046,28509,B down exactly at frame 1382
+FireRed,745A,stereo,LR,A,held,1,2046,28509,B down exactly at frame 1402
+FireRed,74EA,mono,L=A,START,held,1,2238,31567,B down exactly 4 frames after the press
+FireRed,74EA,stereo,Help,A,held,1,2237,31551,B down exactly 4 frames after the press
+FireRed,74EA,stereo,Help,START,held,1,1850,25387,B down exactly at frame 1382
+FireRed,74EA,stereo,LR,A,held,1,1850,25387,B down exactly at frame 1382
+FireRed,74EA,stereo,LR,A,held,1,1850,25387,B down exactly at frame 1402
+FireRed,753A,mono,Help,START,held,3,11349,176681,B down exactly 4 frames after the press
+FireRed,753A,stereo,Help,START,held,8,34038,538056,B down exactly 4 frames after the press
+FireRed,753A,stereo,L=A,START,held,9,37774,597560,B down exactly 4 frames after the press
+FireRed,753A,stereo,LR,A,held,1,3213,47096,B down exactly at frame 1400
+FireRed,753A,stereo,LR,START,held,4,15180,237698,B down exactly 4 frames after the press
+FireRed,7543,stereo,Help,START,held,1,2231,31455,B down exactly at frame 1463
+FireRed,7543,stereo,Help,START,held,1,2231,31455,B down exactly at frame 1464
+FireRed,7543,stereo,Help,START,held,1,2231,31455,B down exactly at frame 1469
+FireRed,7543,stereo,L=A,START,held,1,1710,23157,B down exactly at frame 1463
+FireRed,7543,stereo,L=A,START,held,1,1711,23173,B down exactly at frame 1463
+FireRed,7574,mono,Help,A,held,1,2207,31073,B down exactly at frame 1400
+FireRed,7574,mono,L=A,START,held,9,38203,604393,B down exactly 4 frames after the press
+FireRed,7574,mono,L=A,START,held,1,2056,28668,B down exactly at frame 1382
+FireRed,7574,mono,L=A,START,held,1,2056,28668,B down exactly at frame 1402
+FireRed,7574,mono,LR,START,held,9,38169,603852,B down exactly 4 frames after the press
+FireRed,767C,mono,Help,A,held,1,3769,55951,B held from just before the title screen
+FireRed,767C,mono,Help,START,held,1,3769,55951,B held from just before the title screen
+FireRed,767C,mono,L=A,A,held,1,3769,55951,B down exactly at frame 1400
+FireRed,767C,mono,L=A,A,held,1,3769,55951,B held from just before the title screen
+FireRed,767C,mono,L=A,START,held,2,6677,102268,B down exactly 4 frames after the press
+FireRed,7868,mono,L=A,START,held,2,8386,129488,B down exactly at frame 5794
+FireRed,7868,mono,LR,A,held,1,2515,35979,B down exactly at frame 1400
+FireRed,7868,mono,LR,A,held,1,2258,31885,B down exactly at frame 1463
+FireRed,7868,mono,LR,START,held,3,11416,177748,B down exactly at frame 10113
+FireRed,7868,mono,LR,START,held,3,11416,177748,B down exactly at frame 10119
+FireRed,7881,mono,Help,A,held,1,2258,31885,B down exactly at frame 1463
+FireRed,7881,mono,Help,A,held,1,2258,31885,B down exactly at frame 1464
+FireRed,7881,mono,Help,A,held,1,2515,35979,B down exactly at frame 1464
+FireRed,7881,mono,Help,A,held,1,2514,35963,B down exactly at frame 1469
+FireRed,7881,stereo,Help,A,held,1,2258,31885,B down exactly at frame 1463
+FireRed,7B59,mono,Help,START,held,1,3402,50106,B down exactly at frame 1400
+FireRed,7B59,mono,LR,START,held,1,3401,50090,B down exactly at frame 1463
+FireRed,7B59,mono,LR,START,held,1,3402,50106,B down exactly at frame 1463
+FireRed,7B62,mono,Help,START,held,1,3401,50090,B down exactly at frame 1463
+FireRed,7B62,mono,Help,START,held,1,3402,50106,B down exactly at frame 1463
+FireRed,7B62,mono,L=A,A,held,1,3401,50090,B down exactly at frame 1463
+FireRed,7B62,mono,L=A,A,held,1,3402,50106,B down exactly at frame 1463
+FireRed,7B62,mono,L=A,START,held,1,3401,50090,B down exactly at frame 1464
+FireRed,7C6B,mono,L=A,START,held,2,7243,111283,B down exactly at frame 5788
+FireRed,7C6B,mono,LR,START,held,3,12237,190824,B down exactly 4 frames after the press
+FireRed,7C6B,stereo,Help,START,held,8,34378,543471,B down exactly 4 frames after the press
+FireRed,7C74,mono,Help,A,held,1,2364,33573,B down exactly at frame 1464
+FireRed,7C74,stereo,Help,START,held,9,37865,599010,B down exactly 4 frames after the press
+FireRed,7C74,stereo,LR,START,held,2,7780,119836,B down exactly at frame 5788
+FireRed,7C93,stereo,Help,START,held,1,2503,35787,B down exactly at frame 1382
+FireRed,7C93,stereo,Help,START,held,1,2504,35803,B down exactly at frame 1382
+FireRed,7C93,stereo,LR,A,held,1,2503,35787,B down exactly at frame 1382
+FireRed,7C93,stereo,LR,A,held,1,2504,35803,B down exactly at frame 1382
+FireRed,7C93,stereo,LR,A,held,1,2503,35787,B down exactly at frame 1402
+FireRed,7C99,mono,Help,START,held,3,11387,177286,B down exactly at frame 10114
+FireRed,7C99,mono,L=A,START,held,1,3762,55840,B down exactly 4 frames after the press
+FireRed,7C99,mono,LR,START,held,1,3762,55840,B down exactly 4 frames after the press
+FireRed,7C99,stereo,L=A,START,held,3,10202,158412,B down exactly at frame 10113
+FireRed,7C99,stereo,L=A,START,held,2,6645,101758,B down exactly at frame 5788
+FireRed,7D7D,mono,L=A,START,held,5,21163,332991,B down exactly 4 frames after the press
+FireRed,7D7D,stereo,Help,START,held,4,15026,235245,B down exactly 4 frames after the press
+FireRed,7D7D,stereo,Help,START,held,7,29527,466208,B down exactly 4 frames after the press
+FireRed,7D7D,stereo,L=A,START,held,2,8207,126637,B down exactly 4 frames after the press
+FireRed,7D7D,stereo,L=A,START,held,4,15026,235245,B down exactly 4 frames after the press
+FireRed,7E9A,mono,Help,A,held,1,3668,54343,B down exactly at frame 1382
+FireRed,7E9A,mono,Help,START,held,1,3668,54343,B down exactly at frame 1402
+FireRed,7E9A,mono,LR,START,held,3,11063,172125,B down exactly 4 frames after the press
+FireRed,7E9A,stereo,Help,START,held,3,12393,193309,B down exactly at frame 10119
+FireRed,7E9A,stereo,LR,A,held,1,1870,25705,B down exactly at frame 1400
+FireRed,7EAB,mono,Help,START,held,3,11348,176665,B down exactly at frame 10119
+FireRed,7EAB,mono,L=A,START,held,3,10134,157329,B down exactly at frame 10113
+FireRed,7EAB,mono,LR,START,held,9,37910,599726,B down exactly 4 frames after the press
+FireRed,7EAB,stereo,L=A,START,held,3,10134,157329,B down exactly at frame 10113
+FireRed,7EAB,stereo,LR,START,held,1,3000,43703,B down exactly 4 frames after the press
+FireRed,7F5C,mono,Help,A,held,1,3804,56509,B down exactly 4 frames after the press
+FireRed,7F5C,mono,LR,START,held,5,19927,313305,B down exactly 4 frames after the press
+FireRed,7F5C,stereo,Help,A,held,1,3804,56509,B down exactly 4 frames after the press
+FireRed,7F5C,stereo,LR,START,held,5,19927,313305,B down exactly 4 frames after the press
+FireRed,802A,mono,Help,START,held,1,2377,33781,B down exactly at frame 1469
+FireRed,802A,mono,L=A,START,held,3,12603,196653,B down exactly at frame 10119
+FireRed,802A,stereo,Help,START,held,1,2377,33781,B down exactly at frame 1469
+FireRed,802A,stereo,L=A,A,held,1,1518,20099,B down exactly at frame 1463
+FireRed,802A,stereo,L=A,A,held,1,1519,20115,B down exactly at frame 1469
+FireRed,80D4,mono,LR,START,held,1,2696,38861,B down exactly 4 frames after the press
+FireRed,80D4,mono,LR,START,held,3,10528,163604,B down exactly 4 frames after the press
+FireRed,80D4,stereo,LR,START,held,3,10528,163604,B down exactly 4 frames after the press
+FireRed,80DC,mono,Help,START,held,3,10528,163604,B down exactly 4 frames after the press
+FireRed,80DC,stereo,L=A,START,held,8,32900,519931,B down exactly 4 frames after the press
+FireRed,80DC,stereo,LR,START,held,8,32900,519931,B down exactly 4 frames after the press
+FireRed,80DC,stereo,LR,START,held,3,11049,171902,B down exactly at frame 10113
+FireRed,80DC,stereo,LR,START,held,3,11049,171902,B down exactly at frame 10114
+FireRed,81D4,mono,L=A,START,held,2,6889,105645,B down exactly at frame 5788
+FireRed,81D4,mono,L=A,START,held,2,6889,105645,B down exactly at frame 5789
+FireRed,81D4,stereo,Help,START,held,2,6676,102252,B down exactly at frame 5789
+FireRed,81D4,stereo,LR,START,held,7,28845,455345,B down exactly 4 frames after the press
+FireRed,81DA,mono,L=A,START,held,6,25406,400571,B down exactly 4 frames after the press
+FireRed,8238,stereo,LR,A,held,1,2786,40295,B held from just before the title screen
+FireRed,82BF,mono,Help,START,held,8,33189,524534,B down exactly 4 frames after the press
+FireRed,82FB,mono,Help,A,held,1,3705,54932,B down exactly at frame 1469
+FireRed,82FB,mono,Help,START,held,1,3196,46825,B down exactly 4 frames after the press
+FireRed,82FB,stereo,Help,START,held,1,3196,46825,B down exactly at frame 1382
+FireRed,82FB,stereo,Help,START,held,2,5841,88953,B down exactly at frame 5788
+FireRed,82FB,stereo,LR,START,held,2,6921,106154,B down exactly at frame 5788
+FireRed,83CB,mono,Help,A,held,1,3493,51555,B down exactly 4 frames after the press
+FireRed,83CB,mono,L=A,START,held,3,10339,160594,B down exactly at frame 10114
+FireRed,83CB,mono,LR,START,held,7,29016,458069,B down exactly 4 frames after the press
+FireRed,83CB,stereo,L=A,START,held,3,10339,160594,B down exactly at frame 10114
+FireRed,83E8,mono,LR,A,held,1,1676,22615,B down exactly at frame 1463
+FireRed,83E8,mono,LR,A,held,1,1856,25482,B down exactly at frame 1463
+FireRed,83E8,stereo,LR,A,held,1,1676,22615,B down exactly at frame 1463
+FireRed,843E,mono,Help,START,held,5,21296,335110,B down exactly 4 frames after the press
+FireRed,843E,stereo,Help,START,held,3,12398,193388,B down exactly 4 frames after the press
+FireRed,843E,stereo,Help,START,held,5,21296,335110,B down exactly 4 frames after the press
+FireRed,843E,stereo,L=A,START,held,1,3311,48657,B down exactly 4 frames after the press
+FireRed,843E,stereo,L=A,START,held,6,23591,371663,B down exactly 4 frames after the press
+FireRed,8546,mono,Help,START,held,1,4114,61446,B down exactly at frame 1402
+FireRed,8546,stereo,Help,A,held,1,3182,46602,B down exactly at frame 1463
+FireRed,8546,stereo,Help,A,held,1,3182,46602,B down exactly at frame 1464
+FireRed,8546,stereo,Help,A,held,1,3182,46602,B down exactly at frame 1469
+FireRed,8546,stereo,L=A,START,held,1,2926,42525,B down exactly at frame 1469
+FireRed,87C4,mono,Help,START,held,3,12461,194392,B down exactly at frame 10113
+FireRed,87C4,mono,Help,START,held,3,12461,194392,B down exactly at frame 10119
+FireRed,87C4,stereo,Help,START,held,3,11338,176505,B down exactly 4 frames after the press
+FireRed,87C4,stereo,Help,START,held,3,12461,194392,B down exactly at frame 10113
+FireRed,87C4,stereo,Help,START,held,3,12461,194392,B down exactly at frame 10119
+FireRed,88E0,mono,L=A,START,held,1,2503,35787,B down exactly at frame 1463
+FireRed,899D,mono,Help,A,held,1,2287,32347,B down exactly 4 frames after the press
+FireRed,899D,stereo,LR,START,held,3,10545,163875,B down exactly at frame 10113
+FireRed,89F1,stereo,Help,A,held,1,1812,24782,B held from just before the title screen
+FireRed,89F1,stereo,LR,A,held,1,1812,24782,B held from just before the title screen
+FireRed,89F1,stereo,LR,START,held,1,1577,21039,B down exactly at frame 1463
+FireRed,89F1,stereo,LR,START,held,1,1578,21055,B down exactly at frame 1463
+FireRed,89F1,stereo,LR,START,held,1,1577,21039,B down exactly at frame 1464
+FireRed,8A61,stereo,L=A,START,held,1,2941,42764,B down exactly at frame 1469
+FireRed,8A61,stereo,LR,START,held,2,5900,89893,B down exactly at frame 5789
+FireRed,8B47,mono,L=A,START,held,3,12318,192114,B down exactly 4 frames after the press
+FireRed,8B47,stereo,L=A,A,held,1,2081,29066,B down exactly at frame 1464
+FireRed,8B47,stereo,L=A,A,held,1,2081,29066,B down exactly at frame 1469
+FireRed,8B47,stereo,L=A,START,held,3,12318,192114,B down exactly 4 frames after the press
+FireRed,8B47,stereo,L=A,START,held,1,2081,29066,B down exactly at frame 1469
+FireRed,8B50,mono,Help,START,held,3,11755,183147,B down exactly at frame 10119
+FireRed,8B5B,mono,L=A,A,held,1,3111,45471,B down exactly at frame 1464
+FireRed,8B5B,mono,L=A,START,held,2,6072,92632,B down exactly 4 frames after the press
+FireRed,8B84,mono,L=A,START,held,7,29694,468868,B down exactly 4 frames after the press
+FireRed,8B84,stereo,Help,START,held,2,6071,92616,B down exactly at frame 5788
+FireRed,8B84,stereo,L=A,A,held,1,3111,45471,B down exactly at frame 1463
+FireRed,8B84,stereo,LR,START,held,3,11862,184851,B down exactly at frame 10119
+FireRed,8BBF,mono,Help,START,held,3,12454,194280,B down exactly at frame 10113
+FireRed,8BBF,stereo,Help,START,held,4,16783,263230,B down exactly 4 frames after the press
+FireRed,8BBF,stereo,Help,START,held,3,12454,194280,B down exactly at frame 10113
+FireRed,8BBF,stereo,LR,START,held,2,5865,89335,B down exactly at frame 5794
+FireRed,8BCD,mono,L=A,START,held,1,3663,54263,B down exactly at frame 1463
+FireRed,8BCD,mono,L=A,START,held,1,3663,54263,B down exactly at frame 1464
+FireRed,8BD6,mono,Help,START,held,2,7187,110391,B down exactly at frame 5789
+FireRed,8BD6,mono,Help,START,held,2,7187,110391,B down exactly at frame 5794
+FireRed,8C0C,mono,Help,START,held,6,24524,386523,B down exactly 4 frames after the press
+FireRed,8C0C,mono,Help,START,held,3,10887,169322,B down exactly at frame 10113
+FireRed,8C0C,stereo,L=A,START,held,1,2695,38845,B down exactly at frame 1463
+FireRed,8D3B,mono,Help,A,held,1,1861,25562,B down exactly at frame 1382
+FireRed,8D3B,mono,L=A,A,held,1,1861,25562,B down exactly at frame 1382
+FireRed,8D3B,mono,L=A,A,held,1,1861,25562,B down exactly at frame 1402
+FireRed,8D3B,stereo,L=A,A,held,1,1861,25562,B down exactly at frame 1382
+FireRed,8D3B,stereo,L=A,A,held,1,1861,25562,B down exactly at frame 1402
+FireRed,8DC2,mono,Help,START,held,1,2298,32522,B down exactly at frame 1402
+FireRed,8DC2,mono,L=A,START,held,1,2857,41426,B down exactly 4 frames after the press
+FireRed,8DC2,stereo,L=A,START,held,1,2857,41426,B down exactly 4 frames after the press
+FireRed,8DC2,stereo,LR,START,held,1,2609,37476,B down exactly at frame 1382
+FireRed,8DC2,stereo,LR,START,held,1,2609,37476,B down exactly at frame 1402
+FireRed,91BD,stereo,Help,A,held,1,1959,27123,B down exactly at frame 1382
+FireRed,91BD,stereo,Help,START,held,1,1959,27123,B down exactly at frame 1402
+FireRed,91BD,stereo,L=A,START,held,1,1959,27123,B down exactly at frame 1382
+FireRed,91BD,stereo,L=A,START,held,1,1959,27123,B down exactly at frame 1402
+FireRed,91BD,stereo,LR,START,held,1,1980,27457,B held from just before the title screen
+FireRed,928D,mono,Help,START,held,9,36485,577030,B down exactly 4 frames after the press
+FireRed,928D,mono,LR,A,held,1,2840,41155,B down exactly at frame 1463
+FireRed,928D,mono,LR,A,held,1,2840,41155,B down exactly at frame 1464
+FireRed,928D,mono,LR,A,held,1,2840,41155,B down exactly at frame 1469
+FireRed,929D,stereo,L=A,START,held,5,20227,318083,B down exactly 4 frames after the press
+FireRed,9316,stereo,Help,A,held,1,3801,56461,B down exactly at frame 1402
+FireRed,936E,mono,L=A,START,held,1,2983,43433,B down exactly at frame 1382
+FireRed,936E,mono,L=A,START,held,1,2983,43433,B down exactly at frame 1402
+FireRed,936E,mono,L=A,START,held,2,7729,119024,B down exactly at frame 5788
+FireRed,936E,mono,L=A,START,held,2,7729,119024,B down exactly at frame 5789
+FireRed,936E,mono,LR,A,held,1,3584,53005,B down exactly at frame 1463
+FireRed,93B6,mono,Help,A,held,1,2008,27903,B down exactly at frame 1402
+FireRed,93B6,mono,LR,START,held,1,2332,33064,B down exactly at frame 1382
+FireRed,93B6,mono,LR,START,held,1,2333,33080,B down exactly at frame 1382
+FireRed,93B6,mono,LR,START,held,1,2332,33064,B down exactly at frame 1402
+FireRed,93B6,stereo,Help,A,held,1,2008,27903,B down exactly at frame 1402
+FireRed,9433,mono,Help,START,held,1,2102,29401,B down exactly at frame 1382
+FireRed,9433,mono,L=A,A,held,1,2489,35564,B down exactly at frame 1463
+FireRed,9433,mono,L=A,START,held,1,2102,29401,B down exactly at frame 1382
+FireRed,9433,mono,L=A,START,held,1,2102,29401,B down exactly at frame 1402
+FireRed,9433,stereo,L=A,A,held,1,2489,35564,B down exactly at frame 1464
+FireRed,94E6,mono,L=A,START,held,1,4106,61319,B down exactly 4 frames after the press
+FireRed,94E6,mono,LR,A,held,1,3294,48386,B down exactly at frame 1382
+FireRed,94E6,mono,LR,A,held,1,3294,48386,B down exactly at frame 1402
+FireRed,94E6,stereo,L=A,START,held,7,28726,453450,B down exactly 4 frames after the press
+FireRed,94E6,stereo,LR,START,held,5,20348,320011,B down exactly 4 frames after the press
+FireRed,954C,mono,LR,START,held,2,8480,130985,B down exactly at frame 5788
+FireRed,954C,stereo,Help,A,held,1,2794,40422,B held from just before the title screen
+FireRed,954C,stereo,L=A,A,held,1,3179,46554,B down exactly 4 frames after the press
+FireRed,954C,stereo,LR,A,held,1,2794,40422,B held from just before the title screen
+FireRed,954C,stereo,LR,START,held,2,8480,130985,B down exactly at frame 5788
+FireRed,9603,mono,Help,START,held,8,32587,514945,B down exactly 4 frames after the press
+FireRed,9603,mono,Help,START,held,1,3838,57050,B down exactly at frame 1469
+FireRed,9603,mono,LR,START,held,7,28971,457352,B down exactly 4 frames after the press
+FireRed,9603,stereo,LR,START,held,3,11867,184931,B down exactly 4 frames after the press
+FireRed,961E,mono,L=A,A,held,1,2729,39387,B down exactly at frame 1463
+FireRed,961E,mono,L=A,A,held,1,2729,39387,B down exactly at frame 1464
+FireRed,961E,stereo,Help,START,held,3,10227,158810,B down exactly at frame 10114
+FireRed,961E,stereo,L=A,A,held,1,2729,39387,B down exactly at frame 1463
+FireRed,961E,stereo,L=A,START,held,3,10661,165723,B down exactly 4 frames after the press
+FireRed,9668,mono,LR,START,held,2,6722,102985,B down exactly at frame 5788
+FireRed,9668,stereo,LR,START,held,1,3944,58739,B down exactly at frame 1464
+FireRed,9668,stereo,LR,START,held,2,8084,124678,B down exactly at frame 5788
+FireRed,9668,stereo,LR,START,held,2,8084,124678,B down exactly at frame 5789
+FireRed,96D2,mono,Help,A,held,1,2679,38591,B down exactly at frame 1382
+FireRed,96D2,mono,Help,START,held,2,6512,99640,B down exactly at frame 5794
+FireRed,96D2,mono,LR,START,held,4,15390,241043,B down exactly 4 frames after the press
+FireRed,96D2,stereo,L=A,START,held,2,7082,108719,B down exactly 4 frames after the press
+FireRed,96D2,stereo,L=A,START,held,1,3035,44261,B down exactly at frame 1463
+FireRed,970A,mono,Help,A,held,1,2679,38591,B down exactly 4 frames after the press
+FireRed,970A,mono,Help,START,held,1,2679,38591,B down exactly 4 frames after the press
+FireRed,970A,mono,Help,START,held,1,3014,43926,B down exactly at frame 1469
+FireRed,970A,stereo,Help,START,held,1,2679,38591,B down exactly 4 frames after the press
+FireRed,970A,stereo,Help,START,held,2,6394,97761,B down exactly 4 frames after the press
+FireRed,98B8,mono,Help,A,held,1,3539,52288,B down exactly at frame 1402
+FireRed,98B8,mono,LR,START,held,4,15460,242158,B down exactly 4 frames after the press
+FireRed,98B8,stereo,Help,A,held,1,3539,52288,B down exactly at frame 1382
+FireRed,98B8,stereo,Help,START,held,1,2249,31742,B down exactly 4 frames after the press
+FireRed,98B8,stereo,LR,START,held,2,6860,105183,B down exactly at frame 5789
+FireRed,98D3,mono,L=A,START,held,1,3539,52288,B down exactly 4 frames after the press
+FireRed,98D3,mono,L=A,START,held,2,7286,111968,B down exactly at frame 5794
+FireRed,98D3,stereo,Help,START,held,4,16924,265475,B down exactly 4 frames after the press
+FireRed,98D3,stereo,L=A,START,held,2,7286,111968,B down exactly at frame 5794
+FireRed,98D3,stereo,LR,START,held,5,20977,330029,B down exactly 4 frames after the press
+FireRed,9901,mono,L=A,START,held,1,3569,52766,B down exactly at frame 1463
+FireRed,9901,mono,L=A,START,held,1,3569,52766,B down exactly at frame 1464
+FireRed,99B0,stereo,Help,A,held,1,3578,52909,B down exactly at frame 1464
+FireRed,99B0,stereo,Help,A,held,1,3940,58675,B down exactly at frame 1464
+FireRed,99B0,stereo,LR,START,held,1,2899,42095,B down exactly at frame 1464
+FireRed,99B0,stereo,LR,START,held,1,2899,42095,B down exactly at frame 1469
+FireRed,9A4F,mono,Help,START,held,1,3399,50058,B held from just before the title screen
+FireRed,9A4F,mono,L=A,A,held,1,3399,50058,B down exactly at frame 1400
+FireRed,9A4F,mono,L=A,A,held,1,3399,50058,B held from just before the title screen
+FireRed,9A4F,mono,LR,START,held,1,3399,50058,B held from just before the title screen
+FireRed,9A4F,stereo,LR,START,held,1,2284,32299,B down exactly 4 frames after the press
+FireRed,9A75,mono,Help,A,held,1,2713,39132,B down exactly at frame 1463
+FireRed,9A75,mono,Help,A,held,1,2713,39132,B down exactly at frame 1464
+FireRed,9A75,mono,LR,A,held,1,2906,42206,B down exactly 4 frames after the press
+FireRed,9A75,stereo,Help,A,held,1,2906,42206,B down exactly at frame 1382
+FireRed,9A75,stereo,Help,START,held,1,2906,42206,B down exactly at frame 1402
+FireRed,9B7F,mono,Help,A,held,1,1935,26741,B down exactly at frame 1469
+FireRed,9B7F,mono,Help,START,held,1,2686,38702,B down exactly at frame 1402
+FireRed,9B7F,mono,LR,A,held,1,2692,38798,B down exactly 4 frames after the press
+FireRed,9B7F,stereo,Help,START,held,1,2340,33191,B down exactly at frame 1382
+FireRed,9B7F,stereo,LR,START,held,1,3654,54120,B down exactly 4 frames after the press
+FireRed,9BAA,stereo,Help,A,held,1,1935,26741,B held from just before the title screen
+FireRed,9BAA,stereo,Help,START,held,1,1935,26741,B held from just before the title screen
+FireRed,9BAA,stereo,L=A,A,held,1,1935,26741,B down exactly at frame 1400
+FireRed,9BAA,stereo,L=A,A,held,1,1935,26741,B held from just before the title screen
+FireRed,9BAA,stereo,LR,START,held,1,1935,26741,B held from just before the title screen
+FireRed,9CCC,mono,Help,START,held,3,11860,184819,B down exactly 4 frames after the press
+FireRed,9CCC,stereo,Help,START,held,3,12572,196160,B down exactly 4 frames after the press
+FireRed,9D3F,mono,LR,START,held,5,21391,336623,B down exactly 4 frames after the press
+FireRed,9D3F,mono,LR,START,held,1,2891,41967,B down exactly at frame 1469
+FireRed,9D3F,stereo,Help,START,held,1,3647,54008,B down exactly 4 frames after the press
+FireRed,9D3F,stereo,L=A,START,held,1,2087,29162,B down exactly at frame 1463
+FireRed,9D3F,stereo,LR,START,held,1,2891,41967,B down exactly at frame 1469
+FireRed,9D40,mono,L=A,START,held,5,21391,336623,B down exactly 4 frames after the press
+FireRed,9D40,mono,L=A,START,held,1,2891,41967,B down exactly at frame 1469
+FireRed,9D40,mono,LR,START,held,2,6056,92377,B down exactly 4 frames after the press
+FireRed,9D40,stereo,Help,START,held,1,2891,41967,B down exactly at frame 1469
+FireRed,9D40,stereo,LR,START,held,1,2262,31949,B down exactly at frame 1469
+FireRed,9F08,mono,Help,START,held,3,11183,174037,B down exactly 4 frames after the press
+FireRed,9F08,mono,LR,A,held,1,2613,37539,B down exactly at frame 1463
+FireRed,9F08,stereo,Help,START,held,3,10788,167745,B down exactly at frame 10113
+FireRed,9F08,stereo,LR,A,held,1,2613,37539,B down exactly at frame 1463
+FireRed,9F08,stereo,LR,A,held,1,2613,37539,B down exactly at frame 1464
+FireRed,9F0D,mono,Help,A,held,1,2613,37539,B down exactly at frame 1463
+FireRed,9F0D,mono,Help,A,held,1,2613,37539,B down exactly at frame 1464
+FireRed,9F0D,mono,Help,START,held,1,2316,32809,B down exactly 4 frames after the press
+FireRed,9F0D,stereo,Help,A,held,1,2613,37539,B down exactly at frame 1463
+FireRed,9F0D,stereo,Help,A,held,1,2613,37539,B down exactly at frame 1464
+FireRed,9F87,mono,L=A,A,held,1,3265,47924,B down exactly at frame 1464
+FireRed,9F87,mono,LR,A,held,1,3151,46108,B held from just before the title screen
+FireRed,9F87,mono,LR,START,held,9,38294,605843,B down exactly 4 frames after the press
+FireRed,9F87,stereo,Help,START,held,2,7564,116396,B down exactly 4 frames after the press
+FireRed,9F87,stereo,LR,A,held,1,3151,46108,B held from just before the title screen
+FireRed,A0C6,stereo,Help,START,held,2,7481,115074,B down exactly at frame 5788
+FireRed,A0C6,stereo,L=A,START,held,1,3972,59185,B down exactly at frame 1382
+FireRed,A0C6,stereo,L=A,START,held,1,3972,59185,B down exactly at frame 1402
+FireRed,A0C6,stereo,LR,START,held,1,2361,33526,B down exactly 4 frames after the press
+FireRed,A1E3,mono,Help,START,held,1,4084,60969,B held from just before the title screen
+FireRed,A1E3,mono,LR,A,held,1,4083,60953,B down exactly at frame 1463
+FireRed,A1E3,stereo,Help,A,held,1,2706,39021,B down exactly at frame 1402
+FireRed,A1E3,stereo,Help,START,held,1,4084,60969,B held from just before the title screen
+FireRed,A1E3,stereo,LR,START,held,1,4084,60969,B held from just before the title screen
+FireRed,A3D7,mono,Help,START,held,1,3772,55999,B down exactly at frame 1402
+FireRed,A3D7,mono,L=A,A,held,1,3772,55999,B down exactly at frame 1382
+FireRed,A3D7,mono,L=A,A,held,1,3772,55999,B down exactly at frame 1402
+FireRed,A3D7,mono,L=A,START,held,2,8316,128373,B down exactly 4 frames after the press
+FireRed,A3D7,stereo,L=A,START,held,2,8316,128373,B down exactly 4 frames after the press
+FireRed,A482,mono,Help,START,held,7,28803,454676,B down exactly 4 frames after the press
+FireRed,A482,mono,Help,START,held,3,11286,175677,B down exactly at frame 10114
+FireRed,A482,stereo,Help,START,held,3,11286,175677,B down exactly at frame 10113
+FireRed,A482,stereo,LR,A,held,1,2537,36329,B down exactly at frame 1469
+FireRed,A482,stereo,LR,START,held,1,2537,36329,B down exactly at frame 1464
+FireRed,A67A,mono,Help,START,held,3,10777,167570,B down exactly at frame 10119
+FireRed,A67A,mono,Help,START,held,1,2350,33351,B down exactly at frame 1402
+FireRed,A67A,mono,LR,START,held,1,3158,46220,B down exactly at frame 1463
+FireRed,A67A,stereo,Help,A,held,1,4118,61510,B down exactly at frame 1464
+FireRed,A67A,stereo,Help,START,held,1,2350,33351,B down exactly at frame 1402
+FireRed,A808,stereo,Help,START,held,3,10482,162872,B down exactly 4 frames after the press
+FireRed,A81B,mono,LR,START,held,4,16851,264313,B down exactly 4 frames after the press
+FireRed,A81B,mono,LR,START,held,6,25277,398516,B down exactly 4 frames after the press
+FireRed,A81B,stereo,L=A,START,held,3,10585,164512,B down exactly at frame 10119
+FireRed,A81B,stereo,L=A,START,held,1,3751,55665,B down exactly at frame 1382
+FireRed,A81B,stereo,L=A,START,held,1,3751,55665,B down exactly at frame 1402
+FireRed,A86F,mono,Help,START,held,2,7099,108989,B down exactly at frame 5794
+FireRed,A86F,mono,L=A,A,held,1,3625,53658,B down exactly at frame 1463
+FireRed,A86F,mono,L=A,A,held,1,3625,53658,B down exactly at frame 1464
+FireRed,A86F,stereo,L=A,START,held,2,7167,110072,B down exactly at frame 5789
+FireRed,A86F,stereo,LR,START,held,6,23907,376696,B down exactly 4 frames after the press
+FireRed,A8D2,mono,Help,START,held,1,2777,40151,B down exactly at frame 1382
+FireRed,A8D2,mono,L=A,START,held,1,2777,40151,B down exactly at frame 1382
+FireRed,A8D2,mono,L=A,START,held,1,2777,40151,B down exactly at frame 1402
+FireRed,A8D2,mono,LR,START,held,7,29450,464981,B down exactly 4 frames after the press
+FireRed,A8D2,stereo,Help,START,held,1,1478,19462,B down exactly at frame 1469
+FireRed,A8E2,mono,LR,START,held,1,3420,50393,B down exactly at frame 1382
+FireRed,A8E2,mono,LR,START,held,1,3420,50393,B down exactly at frame 1402
+FireRed,A9C5,mono,Help,START,held,5,19294,303223,B down exactly 4 frames after the press
+FireRed,A9C5,stereo,L=A,START,held,2,5891,89749,B down exactly at frame 5794
+FireRed,A9C5,stereo,LR,A,held,1,3064,44723,B down exactly 4 frames after the press
+FireRed,A9C5,stereo,LR,START,held,3,10912,169720,B down exactly at frame 10119
+FireRed,AB62,mono,Help,A,held,1,2162,30356,B down exactly at frame 1469
+FireRed,AB62,mono,Help,START,held,3,12377,193054,B down exactly at frame 10114
+FireRed,AB62,stereo,Help,START,held,2,5933,90418,B down exactly at frame 5788
+FireRed,AB62,stereo,Help,START,held,2,5933,90418,B down exactly at frame 5789
+FireRed,AB62,stereo,LR,START,held,3,12004,187113,B down exactly at frame 10113
+FireRed,AD52,mono,LR,START,held,1,3779,56111,B down exactly at frame 1464
+FireRed,AD52,stereo,Help,START,held,1,1568,20895,B down exactly at frame 1463
+FireRed,AD52,stereo,L=A,START,held,1,3689,54677,B down exactly 4 frames after the press
+FireRed,AE4D,mono,L=A,START,held,2,7607,117081,B down exactly at frame 5788
+FireRed,AE4D,mono,LR,START,held,5,20479,322097,B down exactly 4 frames after the press
+FireRed,AE4D,stereo,LR,START,held,1,2536,36313,B down exactly 4 frames after the press
+FireRed,AE4D,stereo,LR,START,held,5,20479,322097,B down exactly 4 frames after the press
+FireRed,AECF,mono,Help,START,held,7,27867,439768,B down exactly 4 frames after the press
+FireRed,AECF,stereo,Help,A,held,1,3887,57831,B down exactly at frame 1382
+FireRed,AECF,stereo,Help,START,held,3,12266,191286,B down exactly 4 frames after the press
+FireRed,AECF,stereo,Help,START,held,7,27867,439768,B down exactly 4 frames after the press
+FireRed,AECF,stereo,L=A,START,held,4,16187,253737,B down exactly 4 frames after the press
+FireRed,AF76,mono,L=A,START,held,3,11654,181538,B down exactly 4 frames after the press
+FireRed,AF76,mono,L=A,START,held,7,27762,438096,B down exactly 4 frames after the press
+FireRed,AF76,mono,L=A,START,held,2,7494,115281,B down exactly at frame 5788
+FireRed,AF76,stereo,L=A,START,held,2,7494,115281,B down exactly at frame 5788
+FireRed,AF76,stereo,LR,START,held,2,6051,92298,B down exactly at frame 5788
+FireRed,B082,mono,Help,A,held,1,2445,34864,B down exactly at frame 1382
+FireRed,B082,mono,Help,START,held,2,6745,103351,B down exactly 4 frames after the press
+FireRed,B082,mono,L=A,START,held,4,16766,262959,B down exactly 4 frames after the press
+FireRed,B082,stereo,Help,A,held,1,2445,34864,B down exactly at frame 1382
+FireRed,B082,stereo,L=A,START,held,4,16766,262959,B down exactly 4 frames after the press
+FireRed,B0B3,mono,Help,START,held,1,4130,61701,B down exactly at frame 1402
+FireRed,B0B3,stereo,Help,START,held,1,3221,47223,B down exactly at frame 1463
+FireRed,B0B3,stereo,Help,START,held,1,3221,47223,B down exactly at frame 1464
+FireRed,B0B3,stereo,Help,START,held,1,3221,47223,B down exactly at frame 1469
+FireRed,B0B3,stereo,LR,A,held,1,3221,47223,B down exactly at frame 1464
+FireRed,B0D8,stereo,Help,START,held,1,3143,45981,B down exactly at frame 1402
+FireRed,B0D8,stereo,Help,START,held,1,4129,61685,B down exactly at frame 1469
+FireRed,B0D8,stereo,Help,START,held,1,4130,61701,B down exactly at frame 1469
+FireRed,B0D8,stereo,L=A,A,held,1,3143,45981,B down exactly at frame 1382
+FireRed,B0D8,stereo,L=A,A,held,1,3143,45981,B down exactly at frame 1402
+FireRed,B10B,mono,L=A,START,held,1,3248,47653,B down exactly at frame 1463
+FireRed,B10B,mono,LR,A,held,1,3249,47669,B down exactly at frame 1400
+FireRed,B10B,mono,LR,START,held,3,10933,170055,B down exactly at frame 10119
+FireRed,B10B,stereo,L=A,START,held,8,32022,505946,B down exactly 4 frames after the press
+FireRed,B10B,stereo,L=A,START,held,1,3248,47653,B down exactly at frame 1463
+FireRed,B173,mono,LR,A,held,1,3864,57464,B down exactly at frame 1382
+FireRed,B173,mono,LR,A,held,1,3864,57464,B down exactly at frame 1402
+FireRed,B173,stereo,Help,START,held,4,16899,265077,B down exactly 4 frames after the press
+FireRed,B173,stereo,L=A,START,held,3,12626,197020,B down exactly 4 frames after the press
+FireRed,B174,mono,Help,A,held,1,3864,57464,B down exactly at frame 1382
+FireRed,B174,mono,Help,START,held,1,3864,57464,B down exactly at frame 1402
+FireRed,B174,stereo,Help,A,held,1,3870,57560,B down exactly 4 frames after the press
+FireRed,B174,stereo,Help,A,held,1,3871,57576,B down exactly at frame 1469
+FireRed,B174,stereo,Help,START,held,2,6730,103112,B down exactly at frame 5788
+FireRed,B192,mono,Help,START,held,1,2498,35708,B down exactly at frame 1463
+FireRed,B192,mono,Help,START,held,1,2498,35708,B down exactly at frame 1464
+FireRed,B192,mono,Help,START,held,1,2498,35708,B down exactly at frame 1469
+FireRed,B192,stereo,Help,START,held,1,2498,35708,B down exactly at frame 1463
+FireRed,B192,stereo,Help,START,held,1,2498,35708,B down exactly at frame 1464
+FireRed,B291,mono,Help,A,held,1,3713,55059,B down exactly at frame 1402
+FireRed,B291,mono,L=A,START,held,5,19105,300213,B down exactly 4 frames after the press
+FireRed,B291,mono,L=A,START,held,5,19392,304784,B down exactly 4 frames after the press
+FireRed,B291,stereo,Help,A,held,1,4132,61733,B down exactly 4 frames after the press
+FireRed,B291,stereo,L=A,START,held,5,19105,300213,B down exactly 4 frames after the press
+FireRed,B2AF,mono,L=A,A,held,1,3157,46204,B down exactly at frame 1469
+FireRed,B2AF,stereo,Help,A,held,1,3713,55059,B down exactly at frame 1402
+FireRed,B2AF,stereo,Help,START,held,1,3314,48704,B down exactly at frame 1402
+FireRed,B2AF,stereo,L=A,A,held,1,3314,48704,B down exactly at frame 1382
+FireRed,B2AF,stereo,L=A,A,held,1,3314,48704,B down exactly at frame 1402
+FireRed,B536,mono,L=A,START,held,3,10473,162728,B down exactly 4 frames after the press
+FireRed,B536,mono,LR,START,held,1,2934,42652,B down exactly 4 frames after the press
+FireRed,B536,stereo,Help,START,held,1,2934,42652,B down exactly at frame 1382
+FireRed,B536,stereo,LR,START,held,1,2578,36982,B down exactly at frame 1464
+FireRed,B536,stereo,LR,START,held,1,2578,36982,B down exactly at frame 1469
+FireRed,B54D,mono,Help,START,held,3,10473,162728,B down exactly 4 frames after the press
+FireRed,B54D,mono,Help,START,held,8,33546,530220,B down exactly 4 frames after the press
+FireRed,B54D,mono,L=A,A,held,1,2934,42652,B down exactly 4 frames after the press
+FireRed,B54D,mono,LR,START,held,2,6636,101615,B down exactly at frame 5788
+FireRed,B54D,stereo,Help,START,held,3,10473,162728,B down exactly 4 frames after the press
+FireRed,B82A,stereo,LR,START,held,1,4158,62147,B down exactly at frame 1382
+FireRed,B82A,stereo,LR,START,held,1,4158,62147,B down exactly at frame 1402
+FireRed,B854,mono,LR,A,held,1,2987,43496,B down exactly at frame 1400
+FireRed,B854,stereo,L=A,START,held,2,6384,97601,B down exactly 4 frames after the press
+FireRed,BBCC,stereo,Help,START,held,9,37059,586172,B down exactly 4 frames after the press
+FireRed,BBCC,stereo,L=A,START,held,7,28021,442221,B down exactly 4 frames after the press
+FireRed,BC23,mono,L=A,START,held,9,36739,581076,B down exactly 4 frames after the press
+FireRed,BC23,stereo,Help,A,held,1,3345,49198,B held from just before the title screen
+FireRed,BC29,mono,Help,START,held,9,36739,581076,B down exactly 4 frames after the press
+FireRed,BC29,stereo,L=A,A,held,1,3345,49198,B down exactly 4 frames after the press
+FireRed,BC32,stereo,LR,START,held,6,25762,406241,B down exactly 4 frames after the press
+FireRed,BD16,mono,L=A,START,held,3,11095,172635,B down exactly 4 frames after the press
+FireRed,BD16,mono,L=A,START,held,7,28038,442492,B down exactly 4 frames after the press
+FireRed,BD16,mono,L=A,START,held,2,7415,114022,B down exactly at frame 5788
+FireRed,BD16,stereo,Help,A,held,1,3892,57910,B held from just before the title screen
+FireRed,BD16,stereo,L=A,A,held,1,3892,57910,B down exactly at frame 1469
+FireRed,BE1B,mono,Help,START,held,9,38198,604314,B down exactly 4 frames after the press
+FireRed,BE1B,mono,L=A,A,held,1,2973,43273,B down exactly 4 frames after the press
+FireRed,BE1B,stereo,L=A,A,held,1,2973,43273,B down exactly 4 frames after the press
+FireRed,BE1B,stereo,LR,START,held,3,10832,168446,B down exactly at frame 10114
+FireRed,BEAB,mono,Help,START,held,1,2125,29767,B down exactly 4 frames after the press
+FireRed,BEAB,mono,LR,START,held,1,2089,29193,B down exactly 4 frames after the press
+FireRed,BEAB,stereo,Help,A,held,1,2050,28572,B down exactly at frame 1382
+FireRed,BEAB,stereo,L=A,A,held,1,2050,28572,B down exactly at frame 1382
+FireRed,BEAB,stereo,L=A,A,held,1,2050,28572,B down exactly at frame 1402
+FireRed,C0C7,mono,Help,START,held,3,10211,158555,B down exactly at frame 10113
+FireRed,C0C7,mono,Help,START,held,3,10211,158555,B down exactly at frame 10114
+FireRed,C0C7,stereo,Help,START,held,9,37669,595888,B down exactly 4 frames after the press
+FireRed,C0C7,stereo,LR,A,held,1,3489,51492,B held from just before the title screen
+FireRed,C222,mono,LR,A,held,1,3008,43831,B down exactly at frame 1400
+FireRed,C222,stereo,Help,START,held,1,3920,58356,B down exactly at frame 1382
+FireRed,C222,stereo,L=A,A,held,1,4109,61367,B down exactly at frame 1400
+FireRed,C222,stereo,L=A,A,held,1,3008,43831,B down exactly at frame 1463
+FireRed,C222,stereo,L=A,A,held,1,3488,51476,B down exactly at frame 1464
+FireRed,C2E3,mono,LR,A,held,1,4157,62131,B down exactly at frame 1464
+FireRed,C2E3,stereo,Help,START,held,3,10606,164847,B down exactly 4 frames after the press
+FireRed,C422,mono,LR,START,held,3,11611,180854,B down exactly at frame 10114
+FireRed,C422,stereo,Help,START,held,5,20107,316172,B down exactly 4 frames after the press
+FireRed,C422,stereo,L=A,START,held,8,32451,512779,B down exactly 4 frames after the press
+FireRed,C422,stereo,L=A,START,held,1,2054,28636,B down exactly at frame 1400
+FireRed,C422,stereo,L=A,START,held,1,2054,28636,B held from just before the title screen
+FireRed,C61A,mono,LR,START,held,8,33830,534743,B down exactly 4 frames after the press
+FireRed,C61A,stereo,L=A,START,held,6,24610,387893,B down exactly 4 frames after the press
+FireRed,C61A,stereo,L=A,START,held,3,11665,181714,B down exactly at frame 10114
+FireRed,C61A,stereo,L=A,START,held,2,6049,92266,B down exactly at frame 5794
+FireRed,C66E,mono,LR,START,held,7,28458,449181,B down exactly 4 frames after the press
+FireRed,C66E,stereo,Help,START,held,1,1743,23683,B down exactly at frame 1400
+FireRed,C66E,stereo,Help,START,held,1,3924,58420,B down exactly at frame 1464
+FireRed,C66E,stereo,Help,START,held,1,3924,58420,B down exactly at frame 1469
+FireRed,C66E,stereo,LR,START,held,7,29405,464265,B down exactly 4 frames after the press
+FireRed,C6DE,mono,Help,A,held,1,1871,25721,B held from just before the title screen
+FireRed,C6DE,mono,Help,START,held,2,5813,88507,B down exactly at frame 5789
+FireRed,C6DE,mono,LR,A,held,1,1871,25721,B held from just before the title screen
+FireRed,C6DE,stereo,Help,START,held,2,5813,88507,B down exactly at frame 5789
+FireRed,C6DE,stereo,LR,A,held,1,1871,25721,B down exactly 4 frames after the press
+FireRed,C84C,mono,L=A,START,held,1,2372,33701,B down exactly 4 frames after the press
+FireRed,C84C,mono,L=A,START,held,9,36671,579993,B down exactly 4 frames after the press
+FireRed,C84C,stereo,L=A,START,held,9,36671,579993,B down exactly 4 frames after the press
+FireRed,C8E0,mono,LR,START,held,6,25333,399408,B down exactly 4 frames after the press
+FireRed,C8E0,stereo,Help,START,held,2,7208,110725,B down exactly 4 frames after the press
+FireRed,C8E0,stereo,Help,START,held,2,7209,110741,B down exactly at frame 5794
+FireRed,CC99,mono,Help,A,held,1,2663,38336,B down exactly at frame 1402
+FireRed,CC99,mono,Help,START,held,8,32032,506106,B down exactly 4 frames after the press
+FireRed,CC99,mono,LR,START,held,9,36509,577412,B down exactly 4 frames after the press
+FireRed,CC99,stereo,LR,A,held,1,2385,33908,B down exactly at frame 1400
+FireRed,CCDE,mono,L=A,START,held,3,12251,191047,B down exactly 4 frames after the press
+FireRed,CCDE,stereo,Help,A,held,1,3197,46841,B down exactly 4 frames after the press
+FireRed,CCDE,stereo,Help,START,held,1,3197,46841,B down exactly 4 frames after the press
+FireRed,CCDE,stereo,Help,START,held,3,11074,172301,B down exactly 4 frames after the press
+FireRed,CD9E,stereo,L=A,START,held,3,10797,167889,B down exactly at frame 10119
+FireRed,CDA4,mono,Help,A,held,1,1995,27696,B down exactly at frame 1382
+FireRed,CDA4,mono,Help,START,held,1,1995,27696,B down exactly at frame 1402
+FireRed,CDA4,stereo,Help,START,held,1,1995,27696,B down exactly at frame 1402
+FireRed,CDA4,stereo,L=A,A,held,1,1995,27696,B down exactly at frame 1382
+FireRed,CDA4,stereo,L=A,A,held,1,1995,27696,B down exactly at frame 1402
+FireRed,CE51,mono,L=A,START,held,2,6752,103463,B down exactly at frame 5794
+FireRed,CE51,mono,LR,START,held,3,12447,194169,B down exactly at frame 10113
+FireRed,CE51,stereo,L=A,START,held,2,6752,103463,B down exactly at frame 5794
+FireRed,CE51,stereo,LR,START,held,3,12447,194169,B down exactly at frame 10113
+FireRed,CF31,stereo,L=A,A,held,1,3056,44595,B down exactly at frame 1463
+FireRed,CF31,stereo,L=A,START,held,1,4103,61271,B down exactly at frame 1382
+FireRed,CF31,stereo,L=A,START,held,1,4103,61271,B down exactly at frame 1402
+FireRed,CF3F,mono,L=A,A,held,1,3112,45487,B down exactly at frame 1463
+FireRed,CF3F,mono,LR,START,held,3,11036,171695,B down exactly at frame 10113
+FireRed,CF3F,mono,LR,START,held,3,11036,171695,B down exactly at frame 10119
+FireRed,CF3F,stereo,Help,A,held,1,3056,44595,B down exactly at frame 1464
+FireRed,CF3F,stereo,Help,A,held,1,2638,37938,B held from just before the title screen
+FireRed,CF45,mono,L=A,START,held,1,3112,45487,B down exactly at frame 1464
+FireRed,CF45,mono,LR,START,held,1,3112,45487,B down exactly at frame 1464
+FireRed,D0A6,mono,Help,A,held,1,3430,50552,B down exactly at frame 1400
+FireRed,D0A6,mono,Help,START,held,4,14786,231423,B down exactly 4 frames after the press
+FireRed,D0A6,mono,Help,START,held,1,3430,50552,B held from just before the title screen
+FireRed,D0A6,mono,L=A,A,held,1,3284,48227,B down exactly 4 frames after the press
+FireRed,D0A6,stereo,Help,START,held,3,12503,195061,B down exactly at frame 10114
+FireRed,D0F7,mono,Help,START,held,8,34155,539919,B down exactly 4 frames after the press
+FireRed,D0F7,stereo,Help,START,held,6,24680,389008,B down exactly 4 frames after the press
+FireRed,D0F7,stereo,L=A,START,held,8,34155,539919,B down exactly 4 frames after the press
+FireRed,D0F7,stereo,LR,START,held,6,24680,389008,B down exactly 4 frames after the press
+FireRed,D24E,stereo,Help,START,held,1,1530,20290,B down exactly at frame 1464
+FireRed,D24E,stereo,L=A,A,held,1,3849,57226,B down exactly at frame 1400
+FireRed,D24E,stereo,L=A,A,held,1,3849,57226,B held from just before the title screen
+FireRed,D24E,stereo,LR,A,held,1,3849,57226,B down exactly 4 frames after the press
+FireRed,D24E,stereo,LR,START,held,1,2927,42541,B down exactly at frame 1469
+FireRed,D2BE,mono,Help,A,held,1,3790,56286,B down exactly 4 frames after the press
+FireRed,D2BE,mono,LR,A,held,1,1579,21071,B down exactly at frame 1463
+FireRed,D2BE,mono,LR,A,held,1,1578,21055,B down exactly at frame 1464
+FireRed,D2BE,mono,LR,A,held,1,1579,21071,B down exactly at frame 1464
+FireRed,D2BE,stereo,L=A,START,held,2,7723,118928,B down exactly at frame 5794
+FireRed,D2C9,stereo,Help,START,held,7,29507,465889,B down exactly 4 frames after the press
+FireRed,D2C9,stereo,L=A,A,held,1,3224,47271,B down exactly at frame 1400
+FireRed,D2C9,stereo,L=A,A,held,1,3224,47271,B held from just before the title screen
+FireRed,D487,mono,Help,START,held,1,3341,49134,B down exactly 4 frames after the press
+FireRed,D487,mono,L=A,START,held,1,4141,61876,B down exactly at frame 1382
+FireRed,D487,mono,L=A,START,held,1,4141,61876,B down exactly at frame 1402
+FireRed,D487,stereo,L=A,START,held,1,4141,61876,B down exactly at frame 1382
+FireRed,D487,stereo,L=A,START,held,1,3664,54279,B down exactly at frame 1464
+FireRed,D4FF,mono,Help,START,held,9,36340,574721,B down exactly 4 frames after the press
+FireRed,D4FF,mono,L=A,START,held,3,10416,161820,B down exactly at frame 10113
+FireRed,D4FF,mono,LR,START,held,2,8431,130205,B down exactly at frame 5794
+FireRed,D4FF,stereo,Help,START,held,8,33851,535077,B down exactly 4 frames after the press
+FireRed,D554,stereo,Help,A,held,1,2128,29815,B down exactly at frame 1402
+FireRed,D554,stereo,Help,A,held,1,2173,30531,B held from just before the title screen
+FireRed,D554,stereo,Help,START,held,1,2173,30531,B held from just before the title screen
+FireRed,D554,stereo,LR,A,held,1,2173,30531,B down exactly at frame 1463
+FireRed,D554,stereo,LR,A,held,1,2172,30515,B down exactly at frame 1469
+FireRed,D776,mono,Help,A,held,1,3032,44213,B down exactly at frame 1402
+FireRed,D776,mono,Help,START,held,2,7425,114182,B down exactly at frame 5794
+FireRed,D776,stereo,Help,START,held,2,7425,114182,B down exactly at frame 5794
+FireRed,D776,stereo,L=A,START,held,1,3032,44213,B down exactly at frame 1382
+FireRed,D776,stereo,L=A,START,held,1,3032,44213,B down exactly at frame 1402
+FireRed,D813,mono,Help,START,held,2,6482,99162,B down exactly at frame 5789
+FireRed,D813,mono,LR,START,held,4,15541,243448,B down exactly 4 frames after the press
+FireRed,D813,mono,LR,START,held,1,2815,40757,B down exactly at frame 1469
+FireRed,D87E,mono,L=A,A,held,1,1539,20433,B down exactly at frame 1464
+FireRed,D87E,mono,L=A,START,held,1,3605,53339,B down exactly at frame 1400
+FireRed,D87E,mono,L=A,START,held,1,3606,53355,B down exactly at frame 1400
+FireRed,D87E,mono,L=A,START,held,1,3605,53339,B held from just before the title screen
+FireRed,D87E,mono,LR,START,held,1,3605,53339,B down exactly 4 frames after the press
+FireRed,D8D1,stereo,L=A,START,held,4,16834,264042,B down exactly 4 frames after the press
+FireRed,D999,mono,L=A,START,held,2,7468,114867,B down exactly at frame 5788
+FireRed,D999,mono,L=A,START,held,2,7468,114867,B down exactly at frame 5789
+FireRed,D999,mono,L=A,START,held,2,7468,114867,B down exactly at frame 5794
+FireRed,D999,stereo,L=A,START,held,2,7468,114867,B down exactly at frame 5788
+FireRed,D999,stereo,LR,A,held,1,3937,58627,B down exactly at frame 1469
+FireRed,D9C7,mono,LR,START,held,5,21049,331176,B down exactly 4 frames after the press
+FireRed,D9C7,stereo,L=A,START,held,3,10173,157950,B down exactly at frame 10114
+FireRed,D9CB,mono,Help,A,held,1,3182,46602,B down exactly at frame 1402
+FireRed,D9CB,mono,L=A,START,held,1,3965,59073,B down exactly at frame 1382
+FireRed,D9CB,mono,LR,A,held,1,2145,30085,B down exactly at frame 1400
+FireRed,D9CB,stereo,Help,A,held,1,2452,34975,B down exactly at frame 1469
+FireRed,D9CB,stereo,L=A,START,held,1,2841,41171,B down exactly at frame 1469
+FireRed,D9D5,mono,Help,START,held,5,21049,331176,B down exactly 4 frames after the press
+FireRed,D9D5,stereo,LR,START,held,4,16450,257926,B down exactly 4 frames after the press
+FireRed,DAF5,mono,Help,START,held,2,7234,111140,B down exactly at frame 5788
+FireRed,DAF5,mono,Help,START,held,2,7233,111124,B down exactly at frame 5789
+FireRed,DAF5,stereo,Help,A,held,1,3746,55585,B held from just before the title screen
+FireRed,DAF5,stereo,Help,START,held,2,7233,111124,B down exactly at frame 5789
+FireRed,DAF5,stereo,LR,A,held,1,2264,31981,B down exactly 4 frames after the press
+FireRed,DEF1,mono,LR,START,held,1,3224,47271,B down exactly at frame 1463
+FireRed,DEF1,stereo,Help,START,held,1,3507,51778,B held from just before the title screen
+FireRed,DEF1,stereo,L=A,START,held,2,8450,130507,B down exactly at frame 5788
+FireRed,DEF1,stereo,LR,START,held,3,12440,194057,B down exactly 4 frames after the press
+FireRed,DEF1,stereo,LR,START,held,1,3507,51778,B held from just before the title screen
+FireRed,DF1A,mono,Help,START,held,9,38289,605763,B down exactly 4 frames after the press
+FireRed,DF1A,stereo,L=A,A,held,1,2795,40438,B down exactly 4 frames after the press
+FireRed,DF1A,stereo,L=A,START,held,1,2795,40438,B down exactly 4 frames after the press
+FireRed,DF1A,stereo,LR,START,held,6,25470,401590,B down exactly 4 frames after the press
+FireRed,DF1A,stereo,LR,START,held,1,2963,43114,B down exactly at frame 1469
+FireRed,DFA1,mono,L=A,START,held,1,3340,49119,B down exactly at frame 1464
+FireRed,DFA1,stereo,L=A,START,held,1,2152,30197,B down exactly at frame 1464
+FireRed,DFA1,stereo,LR,START,held,1,3634,53801,B down exactly at frame 1382
+FireRed,DFA1,stereo,LR,START,held,1,3634,53801,B down exactly at frame 1402
+FireRed,DFB0,mono,LR,A,held,1,1482,19526,B down exactly at frame 1463
+FireRed,DFB0,mono,LR,A,held,1,1483,19542,B down exactly at frame 1469
+FireRed,DFB0,stereo,Help,A,held,1,2152,30197,B held from just before the title screen
+FireRed,DFB0,stereo,LR,A,held,1,1483,19542,B down exactly at frame 1469
+FireRed,DFB0,stereo,LR,START,held,1,1482,19526,B down exactly at frame 1463
+FireRed,E0E3,mono,LR,START,held,1,3781,56143,B down exactly at frame 1382
+FireRed,E0E3,mono,LR,START,held,1,3781,56143,B down exactly at frame 1402
+FireRed,E0E3,stereo,Help,START,held,1,2773,40088,B down exactly at frame 1463
+FireRed,E0E4,mono,L=A,START,held,1,3781,56143,B down exactly at frame 1382
+FireRed,E0E4,mono,L=A,START,held,1,3781,56143,B down exactly at frame 1402
+FireRed,E0E4,stereo,Help,A,held,1,2774,40104,B held from just before the title screen
+FireRed,E0E4,stereo,L=A,A,held,1,2773,40088,B down exactly at frame 1463
+FireRed,E0E4,stereo,LR,A,held,1,2774,40104,B held from just before the title screen
+FireRed,E1B5,mono,L=A,START,held,3,10816,168191,B down exactly 4 frames after the press
+FireRed,E1B7,mono,Help,START,held,1,2834,41059,B down exactly 4 frames after the press
+FireRed,E1B7,mono,L=A,START,held,2,7939,122368,B down exactly at frame 5794
+FireRed,E1B7,stereo,Help,START,held,7,29295,462513,B down exactly 4 frames after the press
+FireRed,E1B7,stereo,L=A,START,held,3,11609,180822,B down exactly at frame 10113
+FireRed,E1B7,stereo,LR,A,held,1,3274,48067,B down exactly 4 frames after the press
+FireRed,E2AB,stereo,Help,A,held,1,3909,58181,B down exactly at frame 1464
+FireRed,E2AB,stereo,LR,START,held,6,25194,397195,B down exactly 4 frames after the press
+FireRed,E2C6,mono,L=A,START,held,3,10286,159750,B down exactly at frame 10113
+FireRed,E2C6,mono,L=A,START,held,3,10285,159734,B down exactly at frame 10114
+FireRed,E2C6,mono,L=A,START,held,3,10286,159750,B down exactly at frame 10114
+FireRed,E2C6,stereo,L=A,START,held,3,10286,159750,B down exactly at frame 10113
+FireRed,E2C6,stereo,LR,START,held,6,25228,397736,B down exactly 4 frames after the press
+FireRed,E540,stereo,Help,A,held,1,2659,38272,B down exactly 4 frames after the press
+FireRed,E540,stereo,L=A,START,held,5,19106,300229,B down exactly 4 frames after the press
+FireRed,E541,mono,LR,START,held,8,32628,515598,B down exactly 4 frames after the press
+FireRed,E541,stereo,Help,A,held,1,1910,26342,B down exactly at frame 1402
+FireRed,E583,mono,Help,START,held,1,1789,24415,B down exactly at frame 1402
+FireRed,E583,mono,L=A,A,held,1,1789,24415,B down exactly at frame 1382
+FireRed,E583,mono,L=A,A,held,1,1789,24415,B down exactly at frame 1402
+FireRed,E583,mono,L=A,START,held,1,1789,24415,B down exactly at frame 1382
+FireRed,E583,mono,L=A,START,held,1,1789,24415,B down exactly at frame 1402
+FireRed,E5CF,mono,Help,START,held,7,29793,470444,B down exactly 4 frames after the press
+FireRed,E5CF,mono,L=A,START,held,8,33774,533851,B down exactly 4 frames after the press
+FireRed,E5CF,mono,LR,A,held,1,3979,59296,B down exactly at frame 1400
+FireRed,E5CF,stereo,L=A,START,held,8,33774,533851,B down exactly 4 frames after the press
+FireRed,E5D2,mono,LR,A,held,1,3703,54900,B down exactly at frame 1463
+FireRed,E5D2,mono,LR,A,held,1,3704,54916,B down exactly at frame 1469
+FireRed,E5D2,mono,LR,START,held,2,6981,107110,B down exactly at frame 5788
+FireRed,E85D,mono,L=A,START,held,2,7748,119326,B down exactly 4 frames after the press
+FireRed,E85D,mono,L=A,START,held,3,10257,159288,B down exactly at frame 10113
+FireRed,E85D,mono,L=A,START,held,3,12752,199027,B down exactly at frame 10114
+FireRed,E85D,mono,LR,A,held,1,4080,60905,B held from just before the title screen
+FireRed,E85D,mono,LR,A,held,1,4081,60921,B held from just before the title screen
+FireRed,E8A3,mono,Help,START,held,1,3515,51906,B down exactly at frame 1382
+FireRed,E8A3,mono,LR,START,held,5,19647,308846,B down exactly 4 frames after the press
+FireRed,E8A3,stereo,LR,START,held,5,19647,308846,B down exactly 4 frames after the press
+FireRed,E8DB,mono,Help,A,held,1,3379,49740,B down exactly at frame 1469
+FireRed,E8DB,mono,L=A,START,held,3,12545,195730,B down exactly at frame 10114
+FireRed,E8DB,stereo,L=A,START,held,3,11910,185616,B down exactly at frame 10114
+FireRed,E8DB,stereo,LR,START,held,1,3515,51906,B down exactly at frame 1382
+FireRed,E8DB,stereo,LR,START,held,1,3515,51906,B down exactly at frame 1402
+FireRed,E9C7,mono,LR,START,held,1,2064,28795,B down exactly at frame 1382
+FireRed,E9C7,mono,LR,START,held,1,2064,28795,B down exactly at frame 1402
+FireRed,E9C7,stereo,L=A,A,held,1,3018,43990,B down exactly at frame 1463
+FireRed,E9C7,stereo,L=A,START,held,9,38646,611449,B down exactly 4 frames after the press
+FireRed,EA16,mono,LR,A,held,1,3456,50966,B down exactly at frame 1382
+FireRed,EA16,mono,LR,A,held,1,3456,50966,B down exactly at frame 1402
+FireRed,EA16,mono,LR,START,held,1,2051,28588,B down exactly at frame 1382
+FireRed,EA16,mono,LR,START,held,1,2051,28588,B down exactly at frame 1402
+FireRed,EA16,stereo,L=A,A,held,1,2065,28811,B down exactly at frame 1464
+FireRed,EBEE,mono,Help,START,held,3,11591,180535,B down exactly at frame 10114
+FireRed,EBEE,mono,Help,START,held,2,6076,92696,B down exactly at frame 5794
+FireRed,EBEE,mono,LR,START,held,4,15978,250408,B down exactly 4 frames after the press
+FireRed,EBEE,stereo,Help,START,held,3,11591,180535,B down exactly at frame 10114
+FireRed,ECAC,mono,Help,START,held,2,7439,114405,B down exactly at frame 5789
+FireRed,ECAC,mono,LR,START,held,3,10551,163971,B down exactly 4 frames after the press
+FireRed,ECAC,mono,LR,START,held,1,3082,45009,B down exactly at frame 1382
+FireRed,ECAC,mono,LR,START,held,1,3082,45009,B down exactly at frame 1402
+FireRed,ECAC,stereo,Help,A,held,1,3068,44786,B down exactly at frame 1463
+FireRed,ECCD,mono,Help,START,held,4,15447,241951,B down exactly 4 frames after the press
+FireRed,ECCD,stereo,Help,START,held,4,15447,241951,B down exactly 4 frames after the press
+FireRed,ECCD,stereo,Help,START,held,1,3082,45009,B down exactly at frame 1382
+FireRed,ECCD,stereo,L=A,START,held,1,3082,45009,B down exactly at frame 1382
+FireRed,ECCD,stereo,L=A,START,held,1,3082,45009,B down exactly at frame 1402
+FireRed,ECE8,mono,L=A,START,held,2,7668,118052,B down exactly 4 frames after the press
+FireRed,ECE8,mono,L=A,START,held,4,14895,233159,B down exactly 4 frames after the press
+FireRed,ECE8,mono,L=A,START,held,9,37014,585456,B down exactly 4 frames after the press
+FireRed,ECE8,stereo,L=A,START,held,8,33484,529232,B down exactly 4 frames after the press
+FireRed,ECE8,stereo,L=A,START,held,9,37014,585456,B down exactly 4 frames after the press
+FireRed,ED66,mono,LR,START,held,1,2693,38814,B held from just before the title screen
+FireRed,ED66,mono,LR,START,held,1,2694,38830,B held from just before the title screen
+FireRed,ED66,stereo,Help,START,held,1,2693,38814,B held from just before the title screen
+FireRed,ED66,stereo,Help,START,held,1,2694,38830,B held from just before the title screen
+FireRed,ED66,stereo,L=A,A,held,1,1782,24304,B down exactly 4 frames after the press
+FireRed,ED7E,mono,Help,A,held,1,2240,31599,B down exactly at frame 1382
+FireRed,ED7E,mono,L=A,A,held,1,2240,31599,B down exactly at frame 1382
+FireRed,ED7E,mono,L=A,A,held,1,2240,31599,B down exactly at frame 1402
+FireRed,ED7E,stereo,LR,START,held,1,2240,31599,B down exactly at frame 1382
+FireRed,ED7E,stereo,LR,START,held,1,2240,31599,B down exactly at frame 1402
+FireRed,ED80,mono,Help,START,held,1,2458,35071,B down exactly at frame 1402
+FireRed,ED80,mono,L=A,A,held,1,2458,35071,B down exactly at frame 1382
+FireRed,ED80,mono,L=A,A,held,1,2458,35071,B down exactly at frame 1402
+FireRed,ED80,mono,LR,START,held,1,2458,35071,B down exactly at frame 1382
+FireRed,ED80,mono,LR,START,held,1,2458,35071,B down exactly at frame 1402
+FireRed,ED84,mono,LR,A,held,1,2240,31599,B down exactly at frame 1382
+FireRed,ED84,mono,LR,A,held,1,2240,31599,B down exactly at frame 1402
+FireRed,ED84,stereo,LR,A,held,1,2240,31599,B down exactly at frame 1382
+FireRed,ED84,stereo,LR,A,held,1,2240,31599,B down exactly at frame 1402
+FireRed,ED84,stereo,LR,START,held,1,2240,31599,B down exactly at frame 1469
+FireRed,EE6D,mono,Help,START,held,6,25372,400030,B down exactly 4 frames after the press
+FireRed,EE6D,mono,L=A,START,held,7,29991,473598,B down exactly 4 frames after the press
+FireRed,EE6D,stereo,L=A,START,held,2,8108,125060,B down exactly 4 frames after the press
+FireRed,EE6D,stereo,LR,START,held,8,33159,524056,B down exactly 4 frames after the press
+FireRed,EE9F,mono,L=A,A,held,1,2330,33032,B down exactly 4 frames after the press
+FireRed,EE9F,mono,LR,START,held,2,7474,114962,B down exactly at frame 5789
+FireRed,EE9F,stereo,L=A,A,held,1,2330,33032,B down exactly 4 frames after the press
+FireRed,EE9F,stereo,L=A,START,held,7,28329,447127,B down exactly 4 frames after the press
+FireRed,EE9F,stereo,LR,START,held,2,7474,114962,B down exactly at frame 5788
+FireRed,EF30,stereo,Help,START,held,2,5992,91358,B down exactly at frame 5788
+FireRed,EF30,stereo,Help,START,held,2,5992,91358,B down exactly at frame 5789
+FireRed,EF30,stereo,L=A,A,held,1,3124,45678,B down exactly at frame 1463
+FireRed,EF30,stereo,L=A,A,held,1,3124,45678,B down exactly at frame 1464
+FireRed,F2CB,mono,LR,START,held,6,24593,387622,B down exactly 4 frames after the press
+FireRed,F2CB,mono,LR,START,held,3,11231,174801,B down exactly at frame 10113
+FireRed,F2CB,stereo,L=A,START,held,5,19137,300723,B down exactly 4 frames after the press
+FireRed,F2CB,stereo,LR,START,held,4,15492,242668,B down exactly 4 frames after the press
+FireRed,F4BE,stereo,Help,A,held,1,3337,49071,B down exactly at frame 1402
+FireRed,F4BE,stereo,Help,START,held,1,3337,49071,B down exactly at frame 1402
+FireRed,F4BE,stereo,Help,START,held,1,2481,35437,B down exactly at frame 1463
+FireRed,F4BE,stereo,Help,START,held,1,2481,35437,B down exactly at frame 1464
+FireRed,F4BE,stereo,L=A,START,held,2,6485,99210,B down exactly at frame 5788
+FireRed,F650,mono,L=A,START,held,3,12266,191286,B down exactly at frame 10119
+FireRed,F650,mono,L=A,START,held,1,1527,20242,B down exactly at frame 1463
+FireRed,F650,mono,L=A,START,held,1,1526,20226,B down exactly at frame 1469
+FireRed,F650,mono,L=A,START,held,1,1527,20242,B down exactly at frame 1469
+FireRed,F650,stereo,L=A,START,held,3,11084,172460,B down exactly at frame 10119
+FireRed,F7FB,stereo,Help,START,held,1,3208,47016,B held from just before the title screen
+FireRed,F7FB,stereo,L=A,A,held,1,3208,47016,B down exactly at frame 1400
+FireRed,F7FB,stereo,L=A,A,held,1,3208,47016,B held from just before the title screen
+FireRed,F7FB,stereo,LR,A,held,1,2079,29034,B down exactly at frame 1469
+FireRed,F7FB,stereo,LR,START,held,1,3208,47016,B held from just before the title screen
+FireRed,F869,stereo,LR,START,held,6,24352,383784,B down exactly 4 frames after the press
+FireRed,F869,stereo,LR,START,held,6,25263,398293,B down exactly 4 frames after the press
+FireRed,F871,mono,LR,START,held,1,2938,42716,B down exactly 4 frames after the press
+FireRed,F871,mono,LR,START,held,8,33585,530841,B down exactly 4 frames after the press
+FireRed,F871,mono,LR,START,held,1,2939,42732,B down exactly at frame 1464
+FireRed,F871,mono,LR,START,held,1,2939,42732,B down exactly at frame 1469
+FireRed,F872,mono,LR,START,held,2,5809,88443,B down exactly at frame 5788
+FireRed,F872,mono,LR,START,held,2,5809,88443,B down exactly at frame 5789
+FireRed,F872,stereo,L=A,START,held,6,25263,398293,B down exactly 4 frames after the press
+FireRed,F872,stereo,LR,START,held,2,5809,88443,B down exactly at frame 5788
+FireRed,F872,stereo,LR,START,held,2,7023,107779,B down exactly at frame 5794
+FireRed,F898,mono,Help,START,held,1,2693,38814,B down exactly at frame 1464
+FireRed,F898,mono,L=A,START,held,1,3358,49405,B down exactly at frame 1382
+FireRed,F898,mono,L=A,START,held,1,3358,49405,B down exactly at frame 1402
+FireRed,F898,stereo,Help,START,held,1,2938,42716,B down exactly 4 frames after the press
+FireRed,F898,stereo,Help,START,held,1,2938,42716,B down exactly at frame 1400
+FireRed,F9EA,mono,L=A,START,held,1,2226,31376,B down exactly at frame 1464
+FireRed,F9EA,mono,L=A,START,held,2,7811,120330,B down exactly at frame 5789
+FireRed,F9EA,stereo,L=A,START,held,1,2226,31376,B down exactly at frame 1464
+FireRed,FA2E,mono,LR,A,held,1,3567,52734,B down exactly at frame 1382
+FireRed,FA2E,mono,LR,A,held,1,3567,52734,B down exactly at frame 1402
+FireRed,FA2E,stereo,LR,START,held,1,3567,52734,B down exactly at frame 1382
+FireRed,FA2E,stereo,LR,START,held,1,3568,52750,B down exactly at frame 1382
+FireRed,FA2E,stereo,LR,START,held,1,3567,52734,B down exactly at frame 1402
+FireRed,FA6F,mono,Help,START,held,2,6724,103017,B down exactly at frame 5788
+FireRed,FA6F,mono,L=A,START,held,3,10261,159352,B down exactly at frame 10119
+FireRed,FA6F,stereo,Help,A,held,1,2132,29878,B down exactly at frame 1464
+FireRed,FA6F,stereo,LR,A,held,1,3348,49246,B down exactly at frame 1382
+FireRed,FA6F,stereo,LR,A,held,1,3348,49246,B down exactly at frame 1402
+FireRed,FBD7,mono,Help,A,held,1,3029,44165,B down exactly at frame 1400
+FireRed,FBD7,mono,Help,START,held,2,7377,113417,B down exactly at frame 5789
+FireRed,FBD7,mono,LR,START,held,1,3029,44165,B held from just before the title screen
+FireRed,FBD7,stereo,Help,START,held,1,1555,20688,B down exactly at frame 1469
+FireRed,FBD7,stereo,LR,START,held,2,5884,89638,B down exactly at frame 5794
+FireRed,FCB3,mono,Help,START,held,1,3305,48561,B down exactly at frame 1463
+FireRed,FCB3,mono,LR,START,held,8,33379,527560,B down exactly 4 frames after the press
+FireRed,FCB3,mono,LR,START,held,1,3200,46889,B down exactly at frame 1382
+FireRed,FCB3,mono,LR,START,held,1,3200,46889,B down exactly at frame 1402
+FireRed,FCB3,stereo,Help,START,held,3,10953,170373,B down exactly at frame 10114
+FireRed,FCE8,stereo,L=A,START,held,1,3306,48577,B down exactly at frame 1400
+FireRed,FCE8,stereo,L=A,START,held,1,2753,39769,B down exactly at frame 1463
+FireRed,FCE8,stereo,L=A,START,held,1,3306,48577,B held from just before the title screen
+FireRed,FCE8,stereo,LR,A,held,1,2754,39785,B down exactly at frame 1382
+FireRed,FCE8,stereo,LR,A,held,1,2754,39785,B down exactly at frame 1402
+FireRed,FD9A,mono,LR,A,held,1,2087,29162,B down exactly at frame 1382
+FireRed,FD9A,mono,LR,A,held,1,2087,29162,B down exactly at frame 1402
+FireRed,FD9A,stereo,L=A,A,held,1,3532,52177,B down exactly at frame 1464
+FireRed,FD9A,stereo,LR,A,held,1,2087,29162,B down exactly at frame 1382
+FireRed,FD9A,stereo,LR,A,held,1,2087,29162,B down exactly at frame 1402
+FireRed,FE02,mono,Help,START,held,3,10927,169959,B down exactly at frame 10114
+FireRed,FE02,mono,L=A,START,held,5,19959,313815,B down exactly 4 frames after the press
+FireRed,FE02,mono,LR,A,held,1,2935,42668,B down exactly at frame 1400
+FireRed,FE02,stereo,LR,START,held,9,37409,591747,B down exactly 4 frames after the press
+FireRed,FE02,stereo,LR,START,held,1,1952,27011,B down exactly at frame 1463
+FireRed,FE6E,mono,Help,A,held,1,2108,29496,B down exactly 4 frames after the press
+FireRed,FE6E,mono,Help,START,held,3,10537,163748,B down exactly 4 frames after the press
+FireRed,FE6E,mono,L=A,START,held,3,11648,181443,B down exactly at frame 10119
+FireRed,FE6E,stereo,Help,A,held,1,2664,38352,B down exactly 4 frames after the press
+FireRed,FF65,mono,L=A,START,held,3,11448,178257,B down exactly at frame 10119
+FireRed,FF65,mono,L=A,START,held,1,3228,47335,B down exactly at frame 1464
+FireRed,FF65,mono,LR,A,held,1,3474,51253,B down exactly at frame 1400
+FireRed,FF65,stereo,Help,START,held,1,4095,61144,B down exactly 4 frames after the press
+FireRed,FF65,stereo,L=A,A,held,1,2827,40948,B down exactly 4 frames after the press
+FireRed,FF86,mono,Help,A,held,1,2433,34672,B held from just before the title screen
+FireRed,FF86,mono,L=A,START,held,8,32216,509036,B down exactly 4 frames after the press
+FireRed,FF86,mono,LR,START,held,1,2425,34545,B down exactly at frame 1400
+FireRed,FF86,stereo,Help,A,held,1,2433,34672,B held from just before the title screen
+FireRed,FF86,stereo,LR,A,held,1,3474,51253,B down exactly at frame 1400
+LeafGreen,0424,mono,Help,START,held,7,28133,444005,B down exactly 4 frames after the press
+LeafGreen,0424,mono,LR,START,held,2,6398,97824,B down exactly 4 frames after the press
+LeafGreen,0424,mono,LR,START,held,2,6989,107237,B down exactly 4 frames after the press
+LeafGreen,0424,stereo,Help,START,held,7,28133,444005,B down exactly 4 frames after the press
+LeafGreen,0424,stereo,LR,START,held,8,32732,517255,B down exactly 4 frames after the press
+LeafGreen,0433,mono,Help,A,held,1,2690,38766,B down exactly at frame 1382
+LeafGreen,0433,mono,Help,START,held,2,6398,97824,B down exactly 4 frames after the press
+LeafGreen,0433,mono,Help,START,held,8,32732,517255,B down exactly 4 frames after the press
+LeafGreen,0433,mono,LR,START,held,6,24953,393356,B down exactly 4 frames after the press
+LeafGreen,0433,stereo,LR,START,held,6,24953,393356,B down exactly 4 frames after the press
+LeafGreen,0557,mono,L=A,START,held,5,19539,307125,B down exactly 4 frames after the press
+LeafGreen,0557,mono,LR,START,held,1,1998,27744,B down exactly 4 frames after the press
+LeafGreen,0557,stereo,L=A,START,held,5,19539,307125,B down exactly 4 frames after the press
+LeafGreen,0557,stereo,LR,A,held,1,3333,49007,B down exactly at frame 1382
+LeafGreen,0557,stereo,LR,A,held,1,3333,49007,B down exactly at frame 1402
+LeafGreen,05D8,stereo,Help,START,held,1,3955,58914,B down exactly at frame 1382
+LeafGreen,05D8,stereo,L=A,START,held,1,3955,58914,B down exactly at frame 1382
+LeafGreen,05D8,stereo,L=A,START,held,1,3955,58914,B down exactly at frame 1402
+LeafGreen,05D9,mono,Help,START,held,1,3955,58914,B down exactly at frame 1400
+LeafGreen,05D9,mono,L=A,START,held,1,3955,58914,B down exactly at frame 1400
+LeafGreen,05D9,mono,L=A,START,held,1,3955,58914,B held from just before the title screen
+LeafGreen,05D9,mono,LR,START,held,1,3955,58914,B down exactly at frame 1464
+LeafGreen,05D9,mono,LR,START,held,1,3955,58914,B down exactly at frame 1469
+LeafGreen,063B,stereo,L=A,START,held,4,16869,264599,B down exactly 4 frames after the press
+LeafGreen,063B,stereo,L=A,START,held,1,3193,46777,B down exactly at frame 1463
+LeafGreen,063B,stereo,L=A,START,held,1,3193,46777,B down exactly at frame 1469
+LeafGreen,063B,stereo,LR,START,held,4,16869,264599,B down exactly 4 frames after the press
+LeafGreen,0861,mono,L=A,A,held,1,1624,21787,B down exactly at frame 1463
+LeafGreen,0861,mono,L=A,A,held,1,1624,21787,B down exactly at frame 1464
+LeafGreen,0861,mono,L=A,A,held,1,1624,21787,B down exactly at frame 1469
+LeafGreen,0861,stereo,LR,A,held,1,2516,35994,B down exactly 4 frames after the press
+LeafGreen,0861,stereo,LR,START,held,1,2516,35994,B down exactly 4 frames after the press
+LeafGreen,08C4,mono,LR,START,held,2,7642,117638,B down exactly 4 frames after the press
+LeafGreen,08C4,stereo,L=A,START,held,6,25543,402753,B down exactly 4 frames after the press
+LeafGreen,0930,mono,L=A,START,held,4,16596,260251,B down exactly 4 frames after the press
+LeafGreen,0930,mono,L=A,START,held,8,34305,542308,B down exactly 4 frames after the press
+LeafGreen,0930,stereo,L=A,START,held,8,34305,542308,B down exactly 4 frames after the press
+LeafGreen,0930,stereo,L=A,START,held,2,8205,126605,B down exactly at frame 5787
+LeafGreen,098D,mono,Help,START,held,1,3277,48115,B down exactly 4 frames after the press
+LeafGreen,098D,mono,LR,START,held,1,3948,58802,B down exactly at frame 1382
+LeafGreen,098D,mono,LR,START,held,1,1760,23953,B down exactly at frame 1400
+LeafGreen,098D,stereo,Help,START,held,1,3277,48115,B down exactly 4 frames after the press
+LeafGreen,098D,stereo,L=A,A,held,1,2624,37715,B down exactly 4 frames after the press
+LeafGreen,0A05,stereo,Help,START,held,2,7104,109069,B down exactly 4 frames after the press
+LeafGreen,0A61,mono,Help,START,held,3,10295,159893,B down exactly at frame 10115
+LeafGreen,0A61,mono,L=A,START,held,3,10449,162346,B down exactly at frame 10109
+LeafGreen,0A61,mono,L=A,START,held,3,10449,162346,B down exactly at frame 10110
+LeafGreen,0A61,mono,LR,START,held,4,15037,235421,B down exactly 4 frames after the press
+LeafGreen,0A61,stereo,L=A,START,held,3,10449,162346,B down exactly at frame 10115
+LeafGreen,0AE2,mono,Help,A,held,1,3934,58579,B down exactly at frame 1463
+LeafGreen,0AE2,mono,Help,A,held,1,3934,58579,B down exactly at frame 1469
+LeafGreen,0AE2,mono,L=A,START,held,2,5996,91422,B down exactly at frame 5786
+LeafGreen,0AE2,stereo,L=A,START,held,3,11235,174865,B down exactly at frame 10110
+LeafGreen,0AE2,stereo,LR,A,held,1,2019,28079,B held from just before the title screen
+LeafGreen,0C3E,mono,L=A,A,held,1,2219,31264,B down exactly 4 frames after the press
+LeafGreen,0C3E,mono,L=A,START,held,5,20818,327497,B down exactly 4 frames after the press
+LeafGreen,0C3E,stereo,L=A,A,held,1,2219,31264,B down exactly 4 frames after the press
+LeafGreen,0D19,mono,L=A,START,held,6,24886,392289,B down exactly 4 frames after the press
+LeafGreen,0D19,stereo,L=A,START,held,3,10578,164401,B down exactly 4 frames after the press
+LeafGreen,0D19,stereo,L=A,START,held,6,24299,382940,B down exactly 4 frames after the press
+LeafGreen,0D19,stereo,LR,START,held,9,36912,583831,B down exactly 4 frames after the press
+LeafGreen,0F6E,mono,Help,START,held,1,3008,43831,B down exactly 4 frames after the press
+LeafGreen,0F6E,mono,Help,START,held,3,12682,197912,B down exactly at frame 10109
+LeafGreen,0F6E,mono,L=A,START,held,1,3634,53801,B down exactly at frame 1382
+LeafGreen,0F6E,mono,L=A,START,held,1,3634,53801,B down exactly at frame 1402
+LeafGreen,0F6E,stereo,Help,START,held,1,3008,43831,B down exactly 4 frames after the press
+LeafGreen,104C,mono,LR,START,held,1,2763,39928,B down exactly 4 frames after the press
+LeafGreen,104C,mono,LR,START,held,4,15562,243782,B down exactly 4 frames after the press
+LeafGreen,104C,stereo,L=A,START,held,7,30027,474171,B down exactly 4 frames after the press
+LeafGreen,104C,stereo,LR,START,held,4,15562,243782,B down exactly 4 frames after the press
+LeafGreen,104C,stereo,LR,START,held,5,20238,318259,B down exactly 4 frames after the press
+LeafGreen,1057,mono,LR,A,held,1,2666,38384,B down exactly at frame 1400
+LeafGreen,1057,mono,LR,START,held,1,2666,38384,B held from just before the title screen
+LeafGreen,1057,stereo,Help,START,held,1,2403,34195,B down exactly at frame 1402
+LeafGreen,1057,stereo,L=A,START,held,1,2403,34195,B down exactly at frame 1463
+LeafGreen,1057,stereo,LR,A,held,1,1712,23189,B down exactly at frame 1464
+LeafGreen,1166,mono,Help,START,held,4,16216,254199,B down exactly 4 frames after the press
+LeafGreen,1166,mono,L=A,START,held,4,16995,266606,B down exactly 4 frames after the press
+LeafGreen,1166,mono,L=A,START,held,7,28054,442747,B down exactly 4 frames after the press
+LeafGreen,1166,mono,L=A,START,held,7,28199,445056,B down exactly 4 frames after the press
+LeafGreen,1166,stereo,L=A,START,held,4,16995,266606,B down exactly 4 frames after the press
+LeafGreen,136B,mono,L=A,START,held,5,19843,311967,B down exactly 4 frames after the press
+LeafGreen,136B,stereo,Help,START,held,3,10529,163620,B down exactly 4 frames after the press
+LeafGreen,136B,stereo,L=A,START,held,5,19843,311967,B down exactly 4 frames after the press
+LeafGreen,1512,mono,Help,A,held,1,3204,46952,B down exactly at frame 1382
+LeafGreen,1524,mono,Help,START,held,1,3882,57751,B down exactly at frame 1382
+LeafGreen,1524,mono,LR,START,held,3,12427,193850,B down exactly 4 frames after the press
+LeafGreen,1524,stereo,LR,START,held,7,28734,453577,B down exactly 4 frames after the press
+LeafGreen,169A,stereo,L=A,START,held,9,38698,612277,B down exactly 4 frames after the press
+LeafGreen,16A2,mono,LR,START,held,6,23649,372587,B down exactly 4 frames after the press
+LeafGreen,1BC4,mono,LR,START,held,1,2415,34386,B down exactly at frame 1382
+LeafGreen,1BC4,mono,LR,START,held,1,2415,34386,B down exactly at frame 1402
+LeafGreen,1BC4,stereo,Help,START,held,1,3847,57194,B down exactly at frame 1463
+LeafGreen,1BC4,stereo,LR,START,held,1,2415,34386,B down exactly at frame 1382
+LeafGreen,1BC4,stereo,LR,START,held,1,2415,34386,B down exactly at frame 1402
+LeafGreen,1C42,mono,LR,A,held,1,2013,27983,B down exactly at frame 1382
+LeafGreen,1C42,mono,LR,A,held,1,2013,27983,B down exactly at frame 1402
+LeafGreen,1DB2,mono,Help,START,held,1,1579,21071,B down exactly at frame 1463
+LeafGreen,1DB2,mono,Help,START,held,1,1579,21071,B down exactly at frame 1464
+LeafGreen,1DB2,mono,LR,START,held,3,11798,183832,B down exactly 4 frames after the press
+LeafGreen,1DB2,stereo,Help,START,held,1,1579,21071,B down exactly at frame 1464
+LeafGreen,1DB2,stereo,Help,START,held,1,1579,21071,B down exactly at frame 1469
+LeafGreen,20C1,stereo,LR,START,held,6,24771,390457,B down exactly 4 frames after the press
+LeafGreen,20CB,mono,Help,A,held,1,2582,37046,B down exactly at frame 1402
+LeafGreen,20CB,mono,Help,START,held,4,17009,266829,B down exactly 4 frames after the press
+LeafGreen,20CB,stereo,Help,A,held,1,2582,37046,B down exactly at frame 1402
+LeafGreen,20CB,stereo,Help,START,held,4,17009,266829,B down exactly 4 frames after the press
+LeafGreen,20CB,stereo,LR,START,held,3,10407,161677,B down exactly 4 frames after the press
+LeafGreen,21EF,mono,Help,START,held,9,38006,601256,B down exactly 4 frames after the press
+LeafGreen,21EF,mono,L=A,A,held,1,3788,56254,B down exactly 4 frames after the press
+LeafGreen,21EF,mono,L=A,START,held,7,28780,454310,B down exactly 4 frames after the press
+LeafGreen,21EF,stereo,Help,START,held,2,7950,122544,B down exactly 4 frames after the press
+LeafGreen,21EF,stereo,LR,START,held,3,12333,192353,B down exactly at frame 10115
+LeafGreen,2265,mono,Help,START,held,4,15419,241505,B down exactly 4 frames after the press
+LeafGreen,2265,mono,L=A,START,held,9,38688,612118,B down exactly 4 frames after the press
+LeafGreen,2265,stereo,L=A,START,held,5,20441,321492,B down exactly 4 frames after the press
+LeafGreen,2265,stereo,LR,START,held,2,6266,95722,B down exactly 4 frames after the press
+LeafGreen,2265,stereo,LR,START,held,8,33100,523116,B down exactly 4 frames after the press
+LeafGreen,247D,stereo,L=A,START,held,1,1981,27473,B down exactly at frame 1464
+LeafGreen,247D,stereo,LR,START,held,8,33393,527783,B down exactly 4 frames after the press
+LeafGreen,27B1,mono,Help,START,held,1,1845,25307,B down exactly at frame 1382
+LeafGreen,27B1,mono,Help,START,held,1,1932,26693,B down exactly at frame 1400
+LeafGreen,27B1,mono,LR,START,held,1,1932,26693,B down exactly at frame 1463
+LeafGreen,27B1,stereo,Help,A,held,1,2363,33558,B down exactly at frame 1402
+LeafGreen,27B1,stereo,L=A,START,held,1,3977,59264,B down exactly at frame 1382
+LeafGreen,2921,mono,LR,START,held,6,24502,386173,B down exactly 4 frames after the press
+LeafGreen,2921,stereo,Help,A,held,1,3641,53913,B down exactly 4 frames after the press
+LeafGreen,2921,stereo,LR,START,held,6,24502,386173,B down exactly 4 frames after the press
+LeafGreen,2955,mono,Help,START,held,4,16558,259646,B down exactly 4 frames after the press
+LeafGreen,2955,stereo,L=A,START,held,5,21350,335970,B down exactly 4 frames after the press
+LeafGreen,2964,mono,LR,START,held,3,11536,179659,B down exactly at frame 10110
+LeafGreen,2964,mono,LR,START,held,3,11536,179659,B down exactly at frame 10115
+LeafGreen,2964,stereo,LR,START,held,7,27934,440835,B down exactly 4 frames after the press
+LeafGreen,2964,stereo,LR,START,held,3,11536,179659,B down exactly at frame 10110
+LeafGreen,297A,mono,L=A,START,held,2,7426,114198,B down exactly at frame 5786
+LeafGreen,2985,mono,L=A,START,held,1,2426,34561,B down exactly at frame 1463
+LeafGreen,2985,mono,LR,START,held,1,2426,34561,B down exactly at frame 1463
+LeafGreen,2985,mono,LR,START,held,1,2426,34561,B down exactly at frame 1469
+LeafGreen,2985,stereo,L=A,START,held,1,2426,34561,B down exactly at frame 1463
+LeafGreen,2985,stereo,LR,START,held,1,2426,34561,B down exactly at frame 1463
+LeafGreen,2ADC,mono,Help,START,held,7,27822,439052,B down exactly 4 frames after the press
+LeafGreen,2ADC,mono,Help,START,held,8,32727,517175,B down exactly 4 frames after the press
+LeafGreen,2ADC,stereo,Help,START,held,9,36724,580837,B down exactly 4 frames after the press
+LeafGreen,2ADC,stereo,L=A,START,held,5,20762,326605,B down exactly 4 frames after the press
+LeafGreen,2ADC,stereo,LR,START,held,3,11571,180216,B down exactly 4 frames after the press
+LeafGreen,2D01,mono,Help,A,held,1,2970,43225,B held from just before the title screen
+LeafGreen,2D01,mono,Help,START,held,3,10484,162903,B down exactly at frame 10110
+LeafGreen,2D30,stereo,L=A,START,held,1,1621,21739,B down exactly at frame 1463
+LeafGreen,2D30,stereo,L=A,START,held,1,1621,21739,B down exactly at frame 1469
+LeafGreen,2D30,stereo,LR,A,held,1,1621,21739,B down exactly at frame 1463
+LeafGreen,2D30,stereo,LR,A,held,1,1621,21739,B down exactly at frame 1464
+LeafGreen,2D30,stereo,LR,A,held,1,1621,21739,B down exactly at frame 1469
+LeafGreen,2D60,stereo,Help,START,held,3,10215,158619,B down exactly at frame 10110
+LeafGreen,2D60,stereo,Help,START,held,3,10215,158619,B down exactly at frame 10115
+LeafGreen,2D60,stereo,L=A,START,held,3,12113,188849,B down exactly at frame 10110
+LeafGreen,2D60,stereo,L=A,START,held,2,7143,109690,B down exactly at frame 5786
+LeafGreen,2D60,stereo,L=A,START,held,2,7143,109690,B down exactly at frame 5792
+LeafGreen,2DF0,mono,Help,A,held,1,3355,49357,B down exactly 4 frames after the press
+LeafGreen,2DF0,mono,L=A,START,held,5,21336,335747,B down exactly 4 frames after the press
+LeafGreen,2DF0,mono,LR,START,held,4,16209,254087,B down exactly 4 frames after the press
+LeafGreen,2DF0,stereo,Help,START,held,3,10183,158109,B down exactly at frame 10109
+LeafGreen,2DF0,stereo,LR,START,held,4,16209,254087,B down exactly 4 frames after the press
+LeafGreen,2E06,mono,Help,START,held,1,3089,45121,B down exactly at frame 1402
+LeafGreen,2E06,mono,LR,START,held,9,37256,589310,B down exactly 4 frames after the press
+LeafGreen,2E06,stereo,Help,START,held,1,3089,45121,B down exactly at frame 1382
+LeafGreen,2E06,stereo,L=A,START,held,2,7108,109133,B down exactly at frame 5792
+LeafGreen,2E14,stereo,Help,START,held,2,7108,109133,B down exactly at frame 5792
+LeafGreen,2E2F,mono,L=A,A,held,1,2285,32315,B down exactly 4 frames after the press
+LeafGreen,2E2F,mono,L=A,START,held,6,25341,399536,B down exactly 4 frames after the press
+LeafGreen,2E2F,mono,LR,START,held,1,3089,45121,B down exactly 4 frames after the press
+LeafGreen,2E2F,stereo,LR,START,held,7,29692,468836,B down exactly 4 frames after the press
+LeafGreen,2E2F,stereo,LR,START,held,1,3519,51970,B down exactly at frame 1463
+LeafGreen,2EEE,mono,Help,START,held,1,3054,44563,B down exactly at frame 1464
+LeafGreen,2EEE,mono,Help,START,held,1,3054,44563,B down exactly at frame 1469
+LeafGreen,2EF4,mono,Help,START,held,8,33082,522829,B down exactly 4 frames after the press
+LeafGreen,2EF4,mono,Help,START,held,2,5801,88316,B down exactly at frame 5787
+LeafGreen,2EF4,mono,L=A,START,held,1,3236,47462,B down exactly at frame 1400
+LeafGreen,2EF4,mono,L=A,START,held,1,3236,47462,B held from just before the title screen
+LeafGreen,2EF4,stereo,LR,START,held,1,3054,44563,B down exactly 4 frames after the press
+LeafGreen,32C2,mono,LR,START,held,4,15796,247509,B down exactly 4 frames after the press
+LeafGreen,32C2,stereo,L=A,START,held,2,6199,94655,B down exactly 4 frames after the press
+LeafGreen,32C2,stereo,LR,START,held,9,37720,596700,B down exactly 4 frames after the press
+LeafGreen,33D2,mono,Help,START,held,3,12679,197864,B down exactly 4 frames after the press
+LeafGreen,33D2,mono,Help,START,held,4,15978,250408,B down exactly 4 frames after the press
+LeafGreen,33D2,mono,L=A,START,held,3,12050,187846,B down exactly at frame 10110
+LeafGreen,33D2,stereo,Help,START,held,3,12679,197864,B down exactly 4 frames after the press
+LeafGreen,33D2,stereo,LR,START,held,3,11204,174371,B down exactly 4 frames after the press
+LeafGreen,3403,stereo,L=A,A,held,1,3407,50186,B down exactly at frame 1464
+LeafGreen,3403,stereo,LR,A,held,1,3407,50186,B down exactly at frame 1464
+LeafGreen,340D,mono,L=A,A,held,1,3463,51078,B down exactly 4 frames after the press
+LeafGreen,340D,mono,LR,START,held,1,3146,46029,B down exactly at frame 1382
+LeafGreen,340D,mono,LR,START,held,1,3146,46029,B down exactly at frame 1402
+LeafGreen,340D,stereo,LR,START,held,1,3146,46029,B down exactly at frame 1382
+LeafGreen,340D,stereo,LR,START,held,1,3146,46029,B down exactly at frame 1402
+LeafGreen,3A2F,stereo,Help,A,held,1,3313,48689,B down exactly at frame 1382
+LeafGreen,3A2F,stereo,Help,START,held,1,3313,48689,B down exactly at frame 1402
+LeafGreen,3A36,mono,Help,START,held,1,2792,40390,B down exactly at frame 1402
+LeafGreen,3A36,mono,LR,START,held,4,17013,266893,B down exactly 4 frames after the press
+LeafGreen,3A36,stereo,LR,START,held,4,17013,266893,B down exactly 4 frames after the press
+LeafGreen,3D2E,mono,LR,START,held,8,32247,509530,B down exactly 4 frames after the press
+LeafGreen,3D2F,mono,LR,A,held,1,3526,52081,B down exactly at frame 1400
+LeafGreen,3D2F,stereo,LR,START,held,2,6605,101121,B down exactly 4 frames after the press
+LeafGreen,3F64,stereo,Help,START,held,2,7122,109356,B down exactly at frame 5787
+LeafGreen,4041,mono,Help,A,held,1,1730,23476,B down exactly at frame 1402
+LeafGreen,4041,mono,Help,START,held,6,24988,393913,B down exactly 4 frames after the press
+LeafGreen,4041,mono,Help,START,held,2,5976,91103,B down exactly at frame 5786
+LeafGreen,4041,mono,Help,START,held,2,5976,91103,B down exactly at frame 5792
+LeafGreen,4083,mono,Help,START,held,2,7465,114819,B down exactly 4 frames after the press
+LeafGreen,4083,mono,LR,START,held,6,25411,400651,B down exactly 4 frames after the press
+LeafGreen,4083,stereo,Help,START,held,1,3914,58261,B down exactly at frame 1402
+LeafGreen,4083,stereo,L=A,A,held,1,3914,58261,B down exactly at frame 1382
+LeafGreen,4083,stereo,L=A,A,held,1,3914,58261,B down exactly at frame 1402
+LeafGreen,408C,mono,Help,A,held,1,3229,47351,B down exactly at frame 1400
+LeafGreen,408C,mono,L=A,START,held,6,25411,400651,B down exactly 4 frames after the press
+LeafGreen,408C,mono,L=A,START,held,1,3229,47351,B down exactly at frame 1469
+LeafGreen,408C,stereo,L=A,START,held,4,16593,260204,B down exactly 4 frames after the press
+LeafGreen,408C,stereo,L=A,START,held,6,25411,400651,B down exactly 4 frames after the press
+LeafGreen,417B,mono,LR,A,held,1,3338,49087,B down exactly 4 frames after the press
+LeafGreen,417B,mono,LR,START,held,8,32355,511250,B down exactly 4 frames after the press
+LeafGreen,417B,mono,LR,START,held,9,37486,592973,B down exactly 4 frames after the press
+LeafGreen,417B,stereo,Help,START,held,3,11313,176107,B down exactly at frame 10109
+LeafGreen,417B,stereo,LR,A,held,1,3338,49087,B down exactly 4 frames after the press
+LeafGreen,41D7,mono,Help,A,held,1,2890,41951,B down exactly at frame 1402
+LeafGreen,41D7,mono,L=A,A,held,1,2890,41951,B down exactly at frame 1382
+LeafGreen,41D7,mono,L=A,A,held,1,2890,41951,B down exactly at frame 1402
+LeafGreen,41D7,stereo,LR,START,held,1,2890,41951,B down exactly at frame 1382
+LeafGreen,41D7,stereo,LR,START,held,1,2890,41951,B down exactly at frame 1402
+LeafGreen,41D8,mono,Help,START,held,1,2890,41951,B down exactly at frame 1382
+LeafGreen,41D8,stereo,Help,START,held,1,2890,41951,B down exactly at frame 1382
+LeafGreen,41D8,stereo,L=A,START,held,8,32638,515758,B down exactly 4 frames after the press
+LeafGreen,41D8,stereo,L=A,START,held,9,36371,575214,B down exactly 4 frames after the press
+LeafGreen,45C5,mono,L=A,START,held,4,16712,262099,B down exactly 4 frames after the press
+LeafGreen,45C5,mono,LR,START,held,1,3222,47239,B down exactly at frame 1400
+LeafGreen,45C5,stereo,Help,START,held,3,11376,177111,B down exactly 4 frames after the press
+LeafGreen,45C5,stereo,Help,START,held,5,19697,309642,B down exactly 4 frames after the press
+LeafGreen,45C5,stereo,L=A,START,held,1,1569,20911,B down exactly at frame 1464
+LeafGreen,45F7,mono,Help,START,held,1,3299,48466,B down exactly at frame 1463
+LeafGreen,45F7,mono,Help,START,held,1,3299,48466,B down exactly at frame 1464
+LeafGreen,45F7,mono,Help,START,held,1,3299,48466,B down exactly at frame 1469
+LeafGreen,45F7,stereo,Help,START,held,1,3299,48466,B down exactly at frame 1463
+LeafGreen,45F7,stereo,Help,START,held,1,3299,48466,B down exactly at frame 1469
+LeafGreen,4638,mono,Help,A,held,1,1971,27314,B down exactly at frame 1463
+LeafGreen,4638,mono,L=A,START,held,2,6068,92568,B down exactly at frame 5786
+LeafGreen,4638,stereo,Help,A,held,1,1971,27314,B down exactly at frame 1464
+LeafGreen,4638,stereo,Help,START,held,6,23462,369608,B down exactly 4 frames after the press
+LeafGreen,4638,stereo,LR,A,held,1,3467,51141,B held from just before the title screen
+LeafGreen,4644,mono,Help,START,held,6,25544,402769,B down exactly 4 frames after the press
+LeafGreen,4644,mono,L=A,A,held,1,3467,51141,B down exactly 4 frames after the press
+LeafGreen,4644,mono,L=A,START,held,2,6068,92568,B down exactly 4 frames after the press
+LeafGreen,4644,stereo,Help,START,held,1,3467,51141,B down exactly 4 frames after the press
+LeafGreen,4644,stereo,L=A,A,held,1,3467,51141,B down exactly 4 frames after the press
+LeafGreen,46B5,mono,L=A,START,held,4,15819,247876,B down exactly 4 frames after the press
+LeafGreen,46B5,mono,L=A,START,held,8,34197,540588,B down exactly 4 frames after the press
+LeafGreen,46B5,stereo,L=A,START,held,4,15819,247876,B down exactly 4 frames after the press
+LeafGreen,46E0,mono,L=A,A,held,1,4005,59710,B down exactly at frame 1400
+LeafGreen,46E0,mono,L=A,A,held,1,4005,59710,B held from just before the title screen
+LeafGreen,46E0,stereo,L=A,A,held,1,4005,59710,B down exactly at frame 1400
+LeafGreen,46E0,stereo,L=A,A,held,1,4005,59710,B held from just before the title screen
+LeafGreen,46E0,stereo,LR,START,held,8,33917,536129,B down exactly 4 frames after the press
+LeafGreen,4724,mono,Help,A,held,1,2450,34943,B down exactly 4 frames after the press
+LeafGreen,4724,mono,Help,A,held,1,2671,38463,B down exactly at frame 1402
+LeafGreen,4724,mono,Help,START,held,1,2671,38463,B down exactly at frame 1402
+LeafGreen,4724,mono,L=A,START,held,1,2671,38463,B down exactly at frame 1464
+LeafGreen,4724,stereo,Help,A,held,1,2450,34943,B down exactly 4 frames after the press
+LeafGreen,48A7,mono,L=A,START,held,4,15926,249580,B down exactly 4 frames after the press
+LeafGreen,48A7,stereo,L=A,START,held,3,11456,178385,B down exactly 4 frames after the press
+LeafGreen,49EB,stereo,Help,START,held,3,11809,184007,B down exactly 4 frames after the press
+LeafGreen,49EB,stereo,Help,START,held,1,3998,59599,B down exactly at frame 1469
+LeafGreen,49EB,stereo,LR,START,held,8,33694,532577,B down exactly 4 frames after the press
+LeafGreen,4C75,mono,LR,A,held,1,2712,39116,B down exactly 4 frames after the press
+LeafGreen,4C75,mono,LR,A,held,1,3212,47080,B down exactly 4 frames after the press
+LeafGreen,4C75,mono,LR,A,held,1,3404,50138,B down exactly 4 frames after the press
+LeafGreen,4C75,stereo,Help,START,held,1,3045,44420,B down exactly 4 frames after the press
+LeafGreen,4C75,stereo,L=A,START,held,3,10772,167491,B down exactly 4 frames after the press
+LeafGreen,4C8C,mono,Help,START,held,1,3316,48736,B down exactly at frame 1382
+LeafGreen,4C8C,mono,LR,A,held,1,2642,38001,B down exactly at frame 1382
+LeafGreen,4C8C,mono,LR,A,held,1,2642,38001,B down exactly at frame 1402
+LeafGreen,4C8C,stereo,LR,START,held,1,2642,38001,B down exactly at frame 1469
+LeafGreen,4CCA,mono,L=A,A,held,1,3316,48736,B down exactly 4 frames after the press
+LeafGreen,4CCA,mono,L=A,START,held,3,10233,158906,B down exactly at frame 10109
+LeafGreen,4CCA,stereo,Help,START,held,6,23552,371042,B down exactly 4 frames after the press
+LeafGreen,4CCA,stereo,L=A,A,held,1,3142,45965,B down exactly at frame 1464
+LeafGreen,4CCA,stereo,L=A,START,held,7,28934,456763,B down exactly 4 frames after the press
+LeafGreen,4CCB,mono,L=A,A,held,1,1898,26151,B down exactly at frame 1382
+LeafGreen,4CCB,mono,L=A,A,held,1,1898,26151,B down exactly at frame 1402
+LeafGreen,4CCB,stereo,LR,START,held,3,12270,191350,B down exactly 4 frames after the press
+LeafGreen,4D9C,mono,LR,START,held,1,2422,34497,B down exactly at frame 1382
+LeafGreen,4D9C,mono,LR,START,held,1,2422,34497,B down exactly at frame 1402
+LeafGreen,4D9C,stereo,Help,START,held,3,11988,186858,B down exactly 4 frames after the press
+LeafGreen,4D9C,stereo,L=A,START,held,7,28958,457145,B down exactly 4 frames after the press
+LeafGreen,4DA6,mono,L=A,A,held,1,2195,30882,B down exactly 4 frames after the press
+LeafGreen,4DA6,mono,LR,START,held,1,3353,49326,B down exactly at frame 1400
+LeafGreen,4F02,mono,Help,START,held,2,7416,114038,B down exactly 4 frames after the press
+LeafGreen,4F02,mono,L=A,START,held,1,3334,49023,B down exactly at frame 1464
+LeafGreen,4F02,stereo,Help,A,held,1,3638,53865,B down exactly at frame 1463
+LeafGreen,4F02,stereo,Help,START,held,2,7989,123165,B down exactly 4 frames after the press
+LeafGreen,4F02,stereo,Help,START,held,5,19994,314372,B down exactly 4 frames after the press
+LeafGreen,522E,mono,Help,START,held,5,20417,321110,B down exactly 4 frames after the press
+LeafGreen,522E,mono,L=A,START,held,2,7119,109308,B down exactly at frame 5787
+LeafGreen,522E,stereo,LR,START,held,2,6088,92887,B down exactly 4 frames after the press
+LeafGreen,5590,stereo,Help,A,held,1,1517,20083,B down exactly at frame 1463
+LeafGreen,5590,stereo,Help,A,held,1,1517,20083,B down exactly at frame 1464
+LeafGreen,5590,stereo,Help,A,held,1,1517,20083,B down exactly at frame 1469
+LeafGreen,5590,stereo,Help,START,held,1,2974,43289,B down exactly 4 frames after the press
+LeafGreen,5590,stereo,L=A,START,held,2,7486,115153,B down exactly at frame 5786
+LeafGreen,55B7,mono,L=A,START,held,6,23601,371822,B down exactly 4 frames after the press
+LeafGreen,55B7,stereo,Help,START,held,9,38409,607674,B down exactly 4 frames after the press
+LeafGreen,55BB,mono,Help,START,held,2,7217,110869,B down exactly at frame 5786
+LeafGreen,55BB,mono,Help,START,held,2,7217,110869,B down exactly at frame 5787
+LeafGreen,55BB,stereo,Help,START,held,4,15905,249246,B down exactly 4 frames after the press
+LeafGreen,55BB,stereo,LR,START,held,8,32429,512429,B down exactly 4 frames after the press
+LeafGreen,57A9,stereo,L=A,A,held,1,3383,49803,B down exactly at frame 1463
+LeafGreen,57AA,mono,LR,A,held,1,1808,24718,B down exactly 4 frames after the press
+LeafGreen,57AA,mono,LR,START,held,1,2531,36233,B down exactly 4 frames after the press
+LeafGreen,57AA,stereo,Help,START,held,1,3187,46682,B down exactly 4 frames after the press
+LeafGreen,57AA,stereo,LR,A,held,1,1808,24718,B down exactly 4 frames after the press
+LeafGreen,57AA,stereo,LR,START,held,1,2531,36233,B down exactly 4 frames after the press
+LeafGreen,5875,mono,LR,START,held,2,5854,89160,B down exactly at frame 5787
+LeafGreen,5875,mono,LR,START,held,2,5854,89160,B down exactly at frame 5792
+LeafGreen,5875,stereo,Help,START,held,7,28445,448974,B down exactly 4 frames after the press
+LeafGreen,5875,stereo,LR,START,held,6,24328,383401,B down exactly 4 frames after the press
+LeafGreen,5875,stereo,LR,START,held,9,37224,588800,B down exactly 4 frames after the press
+LeafGreen,58D4,mono,Help,START,held,1,2789,40343,B down exactly 4 frames after the press
+LeafGreen,58D4,mono,LR,START,held,2,7947,122496,B down exactly 4 frames after the press
+LeafGreen,58D4,mono,LR,START,held,8,33495,529407,B down exactly 4 frames after the press
+LeafGreen,58D4,stereo,Help,START,held,1,2373,33717,B down exactly 4 frames after the press
+LeafGreen,58D4,stereo,Help,START,held,1,2789,40343,B down exactly 4 frames after the press
+LeafGreen,5907,mono,Help,START,held,8,34331,542723,B down exactly 4 frames after the press
+LeafGreen,5907,stereo,Help,START,held,8,34331,542723,B down exactly 4 frames after the press
+LeafGreen,5907,stereo,L=A,START,held,2,5861,89271,B down exactly at frame 5786
+LeafGreen,5907,stereo,L=A,START,held,2,5861,89271,B down exactly at frame 5787
+LeafGreen,5926,stereo,L=A,START,held,1,3009,43847,B down exactly at frame 1382
+LeafGreen,5926,stereo,L=A,START,held,1,3009,43847,B down exactly at frame 1402
+LeafGreen,5926,stereo,LR,START,held,8,33205,524788,B down exactly 4 frames after the press
+LeafGreen,5963,mono,L=A,START,held,2,5882,89606,B down exactly at frame 5787
+LeafGreen,5A04,mono,Help,A,held,1,3799,56429,B down exactly at frame 1402
+LeafGreen,5A04,mono,Help,START,held,2,6683,102364,B down exactly at frame 5792
+LeafGreen,5A04,mono,L=A,START,held,1,3799,56429,B down exactly at frame 1464
+LeafGreen,5A04,stereo,Help,START,held,1,3470,51189,B down exactly 4 frames after the press
+LeafGreen,5A04,stereo,Help,START,held,2,6683,102364,B down exactly at frame 5786
+LeafGreen,5B41,stereo,Help,A,held,1,3673,54422,B down exactly at frame 1382
+LeafGreen,5B41,stereo,Help,START,held,1,3673,54422,B down exactly at frame 1382
+LeafGreen,5B41,stereo,L=A,A,held,1,3673,54422,B down exactly at frame 1382
+LeafGreen,5B41,stereo,L=A,A,held,1,3673,54422,B down exactly at frame 1402
+LeafGreen,5C3B,mono,LR,START,held,6,25561,403040,B down exactly 4 frames after the press
+LeafGreen,5C3B,stereo,Help,START,held,2,7245,111315,B down exactly 4 frames after the press
+LeafGreen,5C3B,stereo,Help,START,held,1,2901,42126,B down exactly at frame 1402
+LeafGreen,5C3B,stereo,LR,START,held,1,3128,45742,B down exactly 4 frames after the press
+LeafGreen,5D1D,mono,Help,A,held,1,3320,48800,B down exactly at frame 1402
+LeafGreen,5D1D,stereo,LR,START,held,1,3320,48800,B down exactly at frame 1382
+LeafGreen,5D1D,stereo,LR,START,held,1,3320,48800,B down exactly at frame 1402
+LeafGreen,5E12,mono,LR,START,held,1,3890,57879,B down exactly at frame 1382
+LeafGreen,5E12,mono,LR,START,held,1,3890,57879,B down exactly at frame 1402
+LeafGreen,5E12,stereo,Help,START,held,9,37273,589581,B down exactly 4 frames after the press
+LeafGreen,5EFF,mono,L=A,START,held,1,3254,47749,B down exactly at frame 1400
+LeafGreen,5EFF,mono,L=A,START,held,1,3254,47749,B held from just before the title screen
+LeafGreen,5EFF,mono,LR,START,held,3,12400,193420,B down exactly 4 frames after the press
+LeafGreen,5EFF,stereo,Help,START,held,1,2646,38065,B down exactly at frame 1469
+LeafGreen,5EFF,stereo,LR,START,held,5,20518,322718,B down exactly 4 frames after the press
+LeafGreen,6100,mono,Help,START,held,1,2904,42174,B down exactly at frame 1402
+LeafGreen,6100,mono,LR,START,held,7,28749,453816,B down exactly 4 frames after the press
+LeafGreen,6100,stereo,LR,START,held,7,28749,453816,B down exactly 4 frames after the press
+LeafGreen,610D,mono,Help,A,held,1,2803,40566,B held from just before the title screen
+LeafGreen,610D,mono,Help,START,held,1,2010,27935,B down exactly at frame 1463
+LeafGreen,610D,mono,LR,A,held,1,2803,40566,B held from just before the title screen
+LeafGreen,610D,stereo,L=A,START,held,1,2803,40566,B down exactly at frame 1382
+LeafGreen,610D,stereo,L=A,START,held,1,2803,40566,B down exactly at frame 1402
+LeafGreen,6174,mono,Help,START,held,4,15895,249086,B down exactly 4 frames after the press
+LeafGreen,6174,mono,LR,START,held,2,6553,100293,B down exactly at frame 5786
+LeafGreen,625B,mono,L=A,START,held,1,2167,30436,B down exactly at frame 1464
+LeafGreen,625B,mono,L=A,START,held,1,2167,30436,B down exactly at frame 1469
+LeafGreen,625B,stereo,Help,A,held,1,3429,50536,B down exactly 4 frames after the press
+LeafGreen,6451,stereo,L=A,START,held,5,19135,300691,B down exactly 4 frames after the press
+LeafGreen,6451,stereo,L=A,START,held,1,1559,20752,B down exactly at frame 1464
+LeafGreen,6451,stereo,L=A,START,held,1,1559,20752,B down exactly at frame 1469
+LeafGreen,6451,stereo,L=A,START,held,2,7039,108034,B down exactly at frame 5787
+LeafGreen,6451,stereo,L=A,START,held,2,7039,108034,B down exactly at frame 5792
+LeafGreen,64DE,mono,L=A,START,held,9,38591,610573,B down exactly 4 frames after the press
+LeafGreen,64DE,stereo,L=A,START,held,9,38591,610573,B down exactly 4 frames after the press
+LeafGreen,64DE,stereo,LR,START,held,3,10579,164417,B down exactly 4 frames after the press
+LeafGreen,6531,mono,L=A,START,held,3,12442,194089,B down exactly at frame 10109
+LeafGreen,6531,mono,L=A,START,held,3,12442,194089,B down exactly at frame 10115
+LeafGreen,6531,mono,LR,START,held,7,28819,454931,B down exactly 4 frames after the press
+LeafGreen,6531,stereo,L=A,START,held,3,12442,194089,B down exactly at frame 10109
+LeafGreen,6531,stereo,L=A,START,held,3,12442,194089,B down exactly at frame 10115
+LeafGreen,6567,mono,LR,START,held,1,2880,41792,B down exactly at frame 1469
+LeafGreen,6567,stereo,LR,A,held,1,2880,41792,B down exactly at frame 1382
+LeafGreen,6567,stereo,LR,A,held,1,2880,41792,B down exactly at frame 1402
+LeafGreen,6567,stereo,LR,START,held,1,2880,41792,B down exactly at frame 1469
+LeafGreen,659B,mono,Help,START,held,3,11114,172938,B down exactly at frame 10109
+LeafGreen,659B,mono,Help,START,held,3,11114,172938,B down exactly at frame 10115
+LeafGreen,659B,mono,LR,START,held,7,29158,460330,B down exactly 4 frames after the press
+LeafGreen,659B,stereo,Help,START,held,3,11114,172938,B down exactly at frame 10115
+LeafGreen,65C6,mono,Help,START,held,1,3342,49150,B down exactly at frame 1382
+LeafGreen,65C6,mono,LR,START,held,1,4023,59997,B down exactly at frame 1400
+LeafGreen,65C6,stereo,L=A,START,held,1,3516,51922,B down exactly at frame 1463
+LeafGreen,65C6,stereo,L=A,START,held,1,3516,51922,B down exactly at frame 1464
+LeafGreen,65C6,stereo,LR,START,held,1,4023,59997,B down exactly at frame 1400
+LeafGreen,67D5,mono,LR,START,held,2,8276,127736,B down exactly 4 frames after the press
+LeafGreen,67D5,mono,LR,START,held,8,34215,540875,B down exactly 4 frames after the press
+LeafGreen,6870,mono,LR,START,held,2,6376,97474,B down exactly at frame 5792
+LeafGreen,6870,stereo,Help,START,held,3,10852,168765,B down exactly at frame 10110
+LeafGreen,6870,stereo,Help,START,held,3,10852,168765,B down exactly at frame 10115
+LeafGreen,6A78,mono,L=A,A,held,1,1968,27266,B down exactly at frame 1463
+LeafGreen,6A78,mono,L=A,A,held,1,1968,27266,B down exactly at frame 1469
+LeafGreen,6A78,mono,LR,A,held,1,1968,27266,B down exactly at frame 1469
+LeafGreen,6A78,stereo,L=A,A,held,1,1968,27266,B down exactly at frame 1463
+LeafGreen,6A78,stereo,L=A,A,held,1,1968,27266,B down exactly at frame 1464
+LeafGreen,6B5B,mono,Help,A,held,1,2842,41187,B held from just before the title screen
+LeafGreen,6B5B,mono,L=A,START,held,1,2850,41314,B down exactly at frame 1400
+LeafGreen,6B5B,mono,L=A,START,held,1,2850,41314,B held from just before the title screen
+LeafGreen,6B5B,mono,LR,START,held,1,2850,41314,B down exactly at frame 1463
+LeafGreen,6B5B,stereo,LR,START,held,1,2850,41314,B down exactly at frame 1469
+LeafGreen,6C16,mono,L=A,START,held,5,19177,301360,B down exactly 4 frames after the press
+LeafGreen,6C16,mono,L=A,START,held,6,25027,394535,B down exactly 4 frames after the press
+LeafGreen,6C16,mono,L=A,START,held,3,11467,178560,B down exactly at frame 10110
+LeafGreen,6C16,stereo,Help,START,held,1,2412,34338,B down exactly 4 frames after the press
+LeafGreen,6C16,stereo,L=A,START,held,5,19177,301360,B down exactly 4 frames after the press
+LeafGreen,6CCF,mono,L=A,START,held,1,2437,34736,B down exactly at frame 1382
+LeafGreen,6CCF,mono,L=A,START,held,1,2437,34736,B down exactly at frame 1402
+LeafGreen,6CCF,mono,LR,A,held,1,2430,34625,B down exactly 4 frames after the press
+LeafGreen,6CCF,stereo,L=A,START,held,1,2437,34736,B down exactly at frame 1382
+LeafGreen,6CCF,stereo,LR,A,held,1,2430,34625,B down exactly 4 frames after the press
+LeafGreen,6D0B,mono,LR,A,held,1,1828,25036,B down exactly 4 frames after the press
+LeafGreen,6D0B,stereo,Help,START,held,2,7679,118227,B down exactly at frame 5786
+LeafGreen,6D0B,stereo,Help,START,held,2,7679,118227,B down exactly at frame 5792
+LeafGreen,6D0B,stereo,LR,A,held,1,1828,25036,B down exactly 4 frames after the press
+LeafGreen,713E,mono,Help,START,held,2,7816,120409,B down exactly at frame 5786
+LeafGreen,713E,stereo,L=A,START,held,2,7816,120409,B down exactly 4 frames after the press
+LeafGreen,71C1,mono,L=A,A,held,1,3964,59057,B down exactly at frame 1464
+LeafGreen,71C1,mono,L=A,A,held,1,3964,59057,B down exactly at frame 1469
+LeafGreen,71C1,stereo,L=A,A,held,1,2321,32889,B down exactly at frame 1463
+LeafGreen,71C1,stereo,L=A,START,held,1,2597,37285,B down exactly 4 frames after the press
+LeafGreen,71C1,stereo,L=A,START,held,1,3964,59057,B down exactly at frame 1463
+LeafGreen,7282,mono,L=A,START,held,1,2681,38622,B down exactly at frame 1382
+LeafGreen,7282,mono,L=A,START,held,1,2681,38622,B down exactly at frame 1402
+LeafGreen,7282,mono,LR,A,held,1,2681,38622,B down exactly at frame 1382
+LeafGreen,7282,mono,LR,A,held,1,2681,38622,B down exactly at frame 1402
+LeafGreen,73B8,mono,L=A,START,held,5,19673,309260,B down exactly 4 frames after the press
+LeafGreen,73B8,mono,L=A,START,held,9,36725,580853,B down exactly 4 frames after the press
+LeafGreen,73B8,mono,LR,A,held,1,3897,57990,B down exactly 4 frames after the press
+LeafGreen,73B8,mono,LR,A,held,1,3628,53706,B down exactly at frame 1400
+LeafGreen,73B8,mono,LR,START,held,1,3897,57990,B down exactly 4 frames after the press
+LeafGreen,73E4,mono,Help,A,held,1,2384,33892,B down exactly at frame 1400
+LeafGreen,73E4,mono,LR,START,held,1,4100,61223,B down exactly at frame 1382
+LeafGreen,73E4,mono,LR,START,held,1,4100,61223,B down exactly at frame 1402
+LeafGreen,73E4,stereo,Help,A,held,1,2384,33892,B down exactly at frame 1400
+LeafGreen,73E4,stereo,LR,A,held,1,2384,33892,B down exactly at frame 1463
+LeafGreen,73F4,mono,Help,A,held,1,2384,33892,B down exactly at frame 1463
+LeafGreen,73F4,mono,L=A,A,held,1,3331,48975,B down exactly at frame 1463
+LeafGreen,73F4,mono,L=A,A,held,1,3331,48975,B down exactly at frame 1464
+LeafGreen,73F4,stereo,LR,A,held,1,3464,51094,B down exactly at frame 1382
+LeafGreen,73F4,stereo,LR,A,held,1,3464,51094,B down exactly at frame 1402
+LeafGreen,7418,stereo,Help,A,held,1,2604,37396,B held from just before the title screen
+LeafGreen,7418,stereo,Help,START,held,1,2604,37396,B down exactly at frame 1400
+LeafGreen,7418,stereo,L=A,A,held,1,4100,61223,B down exactly at frame 1382
+LeafGreen,7418,stereo,L=A,START,held,1,4100,61223,B down exactly at frame 1382
+LeafGreen,7418,stereo,L=A,START,held,1,4100,61223,B down exactly at frame 1402
+LeafGreen,7498,mono,Help,START,held,1,3415,50313,B down exactly at frame 1402
+LeafGreen,7498,mono,L=A,START,held,2,6529,99911,B down exactly 4 frames after the press
+LeafGreen,7498,stereo,LR,START,held,2,6529,99911,B down exactly at frame 5786
+LeafGreen,7498,stereo,LR,START,held,2,6529,99911,B down exactly at frame 5792
+LeafGreen,77F1,mono,LR,A,held,1,2839,41139,B down exactly at frame 1463
+LeafGreen,77F1,mono,LR,START,held,4,14990,234672,B down exactly 4 frames after the press
+LeafGreen,77F1,stereo,L=A,START,held,1,3048,44468,B down exactly at frame 1382
+LeafGreen,77F1,stereo,L=A,START,held,1,3048,44468,B down exactly at frame 1402
+LeafGreen,77F1,stereo,LR,START,held,4,14990,234672,B down exactly 4 frames after the press
+LeafGreen,7994,stereo,Help,A,held,1,2933,42636,B down exactly at frame 1463
+LeafGreen,7994,stereo,Help,A,held,1,2933,42636,B down exactly at frame 1469
+LeafGreen,7994,stereo,L=A,START,held,6,24014,378400,B down exactly 4 frames after the press
+LeafGreen,7994,stereo,LR,START,held,2,5802,88332,B down exactly at frame 5787
+LeafGreen,7B38,stereo,Help,START,held,1,2936,42684,B down exactly 4 frames after the press
+LeafGreen,7B38,stereo,Help,START,held,1,2297,32506,B down exactly at frame 1463
+LeafGreen,7B38,stereo,Help,START,held,1,2297,32506,B down exactly at frame 1464
+LeafGreen,7B38,stereo,Help,START,held,1,2297,32506,B down exactly at frame 1469
+LeafGreen,7B38,stereo,L=A,START,held,1,2297,32506,B down exactly 4 frames after the press
+LeafGreen,7C63,mono,L=A,A,held,1,2370,33669,B down exactly at frame 1469
+LeafGreen,7C63,mono,L=A,START,held,2,8231,127019,B down exactly 4 frames after the press
+LeafGreen,7C63,mono,LR,START,held,4,16070,251874,B down exactly 4 frames after the press
+LeafGreen,7C63,stereo,LR,START,held,9,36683,580184,B down exactly 4 frames after the press
+LeafGreen,7CDA,mono,L=A,START,held,2,6176,94288,B down exactly 4 frames after the press
+LeafGreen,7CDA,mono,LR,START,held,2,6176,94288,B down exactly 4 frames after the press
+LeafGreen,7CDA,mono,LR,START,held,2,6410,98015,B down exactly 4 frames after the press
+LeafGreen,7CDA,stereo,L=A,START,held,5,20526,322846,B down exactly 4 frames after the press
+LeafGreen,7CDA,stereo,LR,START,held,3,11090,172555,B down exactly at frame 10110
+LeafGreen,7D57,mono,Help,A,held,1,3957,58946,B down exactly at frame 1402
+LeafGreen,7D57,mono,LR,START,held,1,3373,49644,B held from just before the title screen
+LeafGreen,7D57,stereo,LR,A,held,1,1748,23762,B down exactly at frame 1382
+LeafGreen,7D57,stereo,LR,A,held,1,1748,23762,B down exactly at frame 1402
+LeafGreen,7D57,stereo,LR,START,held,1,3556,52559,B down exactly at frame 1400
+LeafGreen,7DCA,mono,Help,START,held,7,29672,468517,B down exactly 4 frames after the press
+LeafGreen,7DCA,mono,LR,A,held,1,3796,56381,B held from just before the title screen
+LeafGreen,7DCA,stereo,Help,START,held,2,5907,90004,B down exactly at frame 5792
+LeafGreen,7DCA,stereo,LR,A,held,1,3796,56381,B held from just before the title screen
+LeafGreen,7DEE,stereo,Help,A,held,1,1755,23874,B down exactly at frame 1382
+LeafGreen,7EBA,mono,L=A,START,held,8,32892,519803,B down exactly 4 frames after the press
+LeafGreen,7EBA,stereo,L=A,A,held,1,1790,24431,B down exactly 4 frames after the press
+LeafGreen,7EBA,stereo,L=A,START,held,8,32892,519803,B down exactly 4 frames after the press
+LeafGreen,7F03,stereo,Help,START,held,3,10842,168605,B down exactly 4 frames after the press
+LeafGreen,7F03,stereo,L=A,START,held,3,10740,166981,B down exactly 4 frames after the press
+LeafGreen,7F03,stereo,L=A,START,held,3,11023,171488,B down exactly at frame 10115
+LeafGreen,7F57,stereo,Help,START,held,5,21253,334425,B down exactly 4 frames after the press
+LeafGreen,7F58,stereo,L=A,START,held,7,29651,468183,B down exactly 4 frames after the press
+LeafGreen,8058,mono,L=A,START,held,3,10335,160530,B down exactly at frame 10115
+LeafGreen,8058,stereo,Help,START,held,1,1727,23428,B held from just before the title screen
+LeafGreen,83E1,mono,Help,A,held,1,3317,48752,B down exactly 4 frames after the press
+LeafGreen,83E1,stereo,Help,START,held,7,28725,453434,B down exactly 4 frames after the press
+LeafGreen,849C,mono,LR,START,held,7,28607,451555,B down exactly 4 frames after the press
+LeafGreen,849C,stereo,Help,START,held,2,7715,118801,B down exactly 4 frames after the press
+LeafGreen,849C,stereo,Help,START,held,6,23647,372555,B down exactly 4 frames after the press
+LeafGreen,849C,stereo,L=A,START,held,3,12299,191812,B down exactly at frame 10109
+LeafGreen,8656,mono,L=A,START,held,2,6599,101026,B down exactly 4 frames after the press
+LeafGreen,871C,mono,Help,A,held,1,2164,30388,B down exactly 4 frames after the press
+LeafGreen,871C,mono,Help,START,held,1,2259,31901,B down exactly at frame 1382
+LeafGreen,871C,mono,L=A,START,held,1,2259,31901,B down exactly at frame 1382
+LeafGreen,871C,mono,L=A,START,held,1,2259,31901,B down exactly at frame 1402
+LeafGreen,871C,stereo,Help,START,held,1,2164,30388,B down exactly at frame 1402
+LeafGreen,89B1,mono,Help,START,held,1,1535,20370,B down exactly at frame 1463
+LeafGreen,89B1,mono,Help,START,held,1,1535,20370,B down exactly at frame 1464
+LeafGreen,89B1,mono,L=A,A,held,1,2017,28047,B down exactly at frame 1400
+LeafGreen,89B1,stereo,Help,START,held,1,2017,28047,B held from just before the title screen
+LeafGreen,89B1,stereo,LR,START,held,1,2017,28047,B held from just before the title screen
+LeafGreen,89E2,stereo,Help,START,held,6,24210,381522,B down exactly 4 frames after the press
+LeafGreen,89E2,stereo,Help,START,held,1,3845,57162,B down exactly at frame 1463
+LeafGreen,89E2,stereo,Help,START,held,1,3845,57162,B down exactly at frame 1464
+LeafGreen,89E2,stereo,LR,A,held,1,1937,26773,B down exactly at frame 1382
+LeafGreen,89E2,stereo,LR,A,held,1,1937,26773,B down exactly at frame 1402
+LeafGreen,8A16,mono,Help,START,held,8,32685,516506,B down exactly 4 frames after the press
+LeafGreen,8A16,mono,LR,START,held,3,10576,164369,B down exactly 4 frames after the press
+LeafGreen,8A16,stereo,Help,START,held,4,16189,253769,B down exactly 4 frames after the press
+LeafGreen,8A16,stereo,Help,START,held,8,32685,516506,B down exactly 4 frames after the press
+LeafGreen,8A4F,stereo,Help,START,held,7,30081,475031,B down exactly 4 frames after the press
+LeafGreen,8A4F,stereo,L=A,START,held,5,20292,319119,B down exactly 4 frames after the press
+LeafGreen,8B0D,mono,Help,START,held,7,28569,450949,B down exactly 4 frames after the press
+LeafGreen,8B0D,mono,L=A,START,held,2,6519,99752,B down exactly at frame 5786
+LeafGreen,8B0D,mono,LR,START,held,1,2884,41856,B down exactly 4 frames after the press
+LeafGreen,8B0D,stereo,LR,START,held,3,11118,173001,B down exactly at frame 10109
+LeafGreen,8B0D,stereo,LR,START,held,3,11118,173001,B down exactly at frame 10115
+LeafGreen,8CD9,mono,Help,START,held,3,10262,159368,B down exactly at frame 10109
+LeafGreen,8CD9,mono,Help,START,held,3,10262,159368,B down exactly at frame 10115
+LeafGreen,8CD9,stereo,Help,START,held,3,10262,159368,B down exactly at frame 10109
+LeafGreen,8CD9,stereo,Help,START,held,3,10262,159368,B down exactly at frame 10115
+LeafGreen,8CD9,stereo,L=A,START,held,4,15473,242365,B down exactly 4 frames after the press
+LeafGreen,8F1A,mono,Help,START,held,6,25447,401224,B down exactly 4 frames after the press
+LeafGreen,8F1A,stereo,Help,A,held,1,2300,32554,B down exactly 4 frames after the press
+LeafGreen,8F1A,stereo,L=A,START,held,4,16413,257337,B down exactly 4 frames after the press
+LeafGreen,8F1A,stereo,LR,A,held,1,3447,50823,B down exactly at frame 1400
+LeafGreen,8F1A,stereo,LR,START,held,3,10929,169991,B down exactly at frame 10109
+LeafGreen,917D,mono,LR,START,held,8,33856,535157,B down exactly 4 frames after the press
+LeafGreen,917D,stereo,L=A,START,held,5,19590,307938,B down exactly 4 frames after the press
+LeafGreen,95B4,mono,LR,START,held,9,37812,598166,B down exactly 4 frames after the press
+LeafGreen,95B4,stereo,Help,START,held,6,24846,391652,B down exactly 4 frames after the press
+LeafGreen,95B4,stereo,L=A,START,held,1,3992,59503,B down exactly at frame 1382
+LeafGreen,95B4,stereo,L=A,START,held,1,3992,59503,B down exactly at frame 1402
+LeafGreen,95D3,mono,LR,START,held,1,4112,61414,B down exactly at frame 1382
+LeafGreen,95D3,mono,LR,START,held,1,4112,61414,B down exactly at frame 1402
+LeafGreen,95D3,stereo,Help,A,held,1,1899,26167,B down exactly 4 frames after the press
+LeafGreen,95D3,stereo,Help,START,held,3,11649,181459,B down exactly 4 frames after the press
+LeafGreen,95D3,stereo,LR,START,held,3,10220,158699,B down exactly at frame 10110
+LeafGreen,95E3,mono,L=A,A,held,1,4112,61414,B down exactly at frame 1469
+LeafGreen,95E3,mono,LR,A,held,1,1731,23491,B down exactly 4 frames after the press
+LeafGreen,95E3,mono,LR,A,held,1,3136,45869,B down exactly 4 frames after the press
+LeafGreen,95E3,mono,LR,START,held,6,24832,391429,B down exactly 4 frames after the press
+LeafGreen,95E3,stereo,L=A,START,held,3,12156,189534,B down exactly 4 frames after the press
+LeafGreen,96C3,mono,L=A,START,held,1,2685,38686,B down exactly at frame 1382
+LeafGreen,96C3,mono,L=A,START,held,1,2685,38686,B down exactly at frame 1402
+LeafGreen,9846,mono,Help,START,held,2,6866,105278,B down exactly 4 frames after the press
+LeafGreen,9846,mono,L=A,START,held,5,21061,331367,B down exactly 4 frames after the press
+LeafGreen,9846,stereo,L=A,START,held,2,6866,105278,B down exactly at frame 5786
+LeafGreen,9846,stereo,LR,START,held,6,25063,395108,B down exactly 4 frames after the press
+LeafGreen,9878,mono,L=A,START,held,2,8389,129536,B down exactly at frame 5786
+LeafGreen,9878,mono,LR,A,held,1,2409,34290,B down exactly at frame 1382
+LeafGreen,9878,mono,LR,A,held,1,2409,34290,B down exactly at frame 1402
+LeafGreen,9878,stereo,LR,START,held,3,10580,164432,B down exactly 4 frames after the press
+LeafGreen,9AF9,stereo,LR,START,held,3,11506,179181,B down exactly 4 frames after the press
+LeafGreen,9AF9,stereo,LR,START,held,5,20107,316172,B down exactly 4 frames after the press
+LeafGreen,9AF9,stereo,LR,START,held,9,36554,578129,B down exactly 4 frames after the press
+LeafGreen,9B52,mono,L=A,START,held,1,1941,26836,B down exactly at frame 1382
+LeafGreen,9B52,mono,L=A,START,held,1,1941,26836,B down exactly at frame 1402
+LeafGreen,9B52,stereo,Help,START,held,4,15658,245311,B down exactly 4 frames after the press
+LeafGreen,9B52,stereo,Help,START,held,6,23455,369497,B down exactly 4 frames after the press
+LeafGreen,9B52,stereo,Help,START,held,2,7082,108719,B down exactly at frame 5792
+LeafGreen,9B58,mono,L=A,START,held,3,12090,188483,B down exactly 4 frames after the press
+LeafGreen,9B58,mono,L=A,START,held,1,3632,53769,B down exactly at frame 1469
+LeafGreen,9B58,stereo,LR,START,held,2,7082,108719,B down exactly 4 frames after the press
+LeafGreen,9B61,mono,Help,A,held,1,1941,26836,B down exactly at frame 1402
+LeafGreen,9B61,mono,Help,START,held,1,2346,33287,B down exactly at frame 1402
+LeafGreen,9B61,mono,L=A,START,held,6,24472,385695,B down exactly 4 frames after the press
+LeafGreen,9B61,stereo,Help,START,held,3,11626,181092,B down exactly 4 frames after the press
+LeafGreen,9B61,stereo,LR,START,held,6,25084,395443,B down exactly 4 frames after the press
+LeafGreen,9B87,mono,Help,A,held,1,2692,38798,B down exactly at frame 1402
+LeafGreen,9B87,mono,Help,START,held,1,2699,38909,B held from just before the title screen
+LeafGreen,9B87,stereo,Help,START,held,1,2346,33287,B down exactly at frame 1382
+LeafGreen,9B87,stereo,LR,START,held,1,2346,33287,B down exactly at frame 1382
+LeafGreen,9B87,stereo,LR,START,held,1,2346,33287,B down exactly at frame 1402
+LeafGreen,9C4C,mono,Help,START,held,2,6215,94910,B down exactly at frame 5792
+LeafGreen,9C4C,mono,LR,START,held,9,37169,587924,B down exactly 4 frames after the press
+LeafGreen,9E16,mono,L=A,START,held,4,16032,251268,B down exactly 4 frames after the press
+LeafGreen,9E16,mono,L=A,START,held,3,12520,195331,B down exactly at frame 10109
+LeafGreen,9E16,mono,LR,START,held,5,19203,301774,B down exactly 4 frames after the press
+LeafGreen,9E16,stereo,L=A,START,held,3,12551,195825,B down exactly at frame 10110
+LeafGreen,9E16,stereo,L=A,START,held,3,12520,195331,B down exactly at frame 10115
+LeafGreen,9E47,mono,Help,START,held,1,2070,28891,B down exactly at frame 1400
+LeafGreen,9E47,mono,L=A,START,held,1,2070,28891,B down exactly at frame 1464
+LeafGreen,9E47,mono,L=A,START,held,1,2070,28891,B down exactly at frame 1469
+LeafGreen,9E47,mono,LR,START,held,1,2070,28891,B down exactly at frame 1464
+LeafGreen,9E47,mono,LR,START,held,1,2070,28891,B down exactly at frame 1469
+LeafGreen,9E6F,mono,L=A,START,held,2,6103,93126,B down exactly at frame 5792
+LeafGreen,9E6F,stereo,L=A,START,held,3,10629,165213,B down exactly at frame 10115
+LeafGreen,9E6F,stereo,L=A,START,held,2,6103,93126,B down exactly at frame 5792
+LeafGreen,9EB6,mono,Help,START,held,1,3360,49437,B held from just before the title screen
+LeafGreen,9EB6,mono,LR,START,held,1,3262,47876,B down exactly at frame 1400
+LeafGreen,9EB6,stereo,L=A,A,held,1,2556,36632,B down exactly at frame 1382
+LeafGreen,9EB6,stereo,L=A,A,held,1,2556,36632,B down exactly at frame 1402
+LeafGreen,9EB6,stereo,LR,START,held,1,3262,47876,B down exactly at frame 1400
+LeafGreen,9FAF,mono,LR,A,held,1,2626,37746,B down exactly at frame 1464
+LeafGreen,9FAF,stereo,LR,A,held,1,2626,37746,B down exactly at frame 1469
+LeafGreen,A06F,mono,Help,START,held,2,7854,121015,B down exactly at frame 5792
+LeafGreen,A06F,mono,L=A,START,held,2,7854,121015,B down exactly 4 frames after the press
+LeafGreen,A06F,mono,L=A,START,held,5,19514,306727,B down exactly 4 frames after the press
+LeafGreen,A06F,stereo,L=A,START,held,1,1724,23380,B down exactly 4 frames after the press
+LeafGreen,A06F,stereo,L=A,START,held,3,11943,186141,B down exactly at frame 10115
+LeafGreen,A225,mono,Help,A,held,1,1752,23826,B down exactly at frame 1402
+LeafGreen,A225,mono,Help,START,held,1,1752,23826,B down exactly at frame 1402
+LeafGreen,A225,stereo,L=A,START,held,6,24032,378687,B down exactly 4 frames after the press
+LeafGreen,A2A0,mono,Help,START,held,1,1794,24495,B down exactly at frame 1382
+LeafGreen,A2A0,mono,L=A,START,held,1,1794,24495,B down exactly at frame 1382
+LeafGreen,A2A0,mono,L=A,START,held,1,1794,24495,B down exactly at frame 1402
+LeafGreen,A2A0,mono,LR,START,held,1,1794,24495,B down exactly at frame 1382
+LeafGreen,A2A0,mono,LR,START,held,1,1794,24495,B down exactly at frame 1402
+LeafGreen,A2FA,mono,LR,A,held,1,1759,23937,B down exactly at frame 1463
+LeafGreen,A2FA,mono,LR,A,held,1,1759,23937,B down exactly at frame 1464
+LeafGreen,A2FA,mono,LR,A,held,1,1759,23937,B down exactly at frame 1469
+LeafGreen,A2FA,mono,LR,A,held,1,1759,23937,B held from just before the title screen
+LeafGreen,A2FA,stereo,L=A,A,held,1,3115,45535,B down exactly 4 frames after the press
+LeafGreen,A30B,mono,Help,START,held,1,3115,45535,B down exactly 4 frames after the press
+LeafGreen,A30B,stereo,Help,START,held,5,21138,332593,B down exactly 4 frames after the press
+LeafGreen,A30B,stereo,L=A,START,held,1,1759,23937,B down exactly at frame 1382
+LeafGreen,A30B,stereo,L=A,START,held,1,1759,23937,B down exactly at frame 1402
+LeafGreen,A312,mono,Help,A,held,1,1759,23937,B down exactly 4 frames after the press
+LeafGreen,A312,mono,Help,START,held,8,33626,531494,B down exactly 4 frames after the press
+LeafGreen,A312,mono,Help,START,held,9,38266,605397,B down exactly 4 frames after the press
+LeafGreen,A312,mono,L=A,START,held,6,24179,381028,B down exactly 4 frames after the press
+LeafGreen,A312,stereo,L=A,START,held,1,4059,60570,B down exactly at frame 1464
+LeafGreen,A339,mono,Help,A,held,1,1637,21994,B down exactly at frame 1463
+LeafGreen,A339,mono,L=A,A,held,1,1637,21994,B down exactly at frame 1463
+LeafGreen,A339,mono,L=A,A,held,1,1637,21994,B down exactly at frame 1464
+LeafGreen,A339,mono,L=A,START,held,1,3087,45089,B down exactly at frame 1400
+LeafGreen,A339,mono,L=A,START,held,1,3087,45089,B held from just before the title screen
+LeafGreen,A349,mono,Help,START,held,1,2507,35851,B held from just before the title screen
+LeafGreen,A349,mono,L=A,START,held,1,3094,45200,B down exactly at frame 1382
+LeafGreen,A349,mono,L=A,START,held,1,3094,45200,B down exactly at frame 1402
+LeafGreen,A349,stereo,L=A,START,held,1,3094,45200,B down exactly at frame 1382
+LeafGreen,A349,stereo,L=A,START,held,1,3094,45200,B down exactly at frame 1402
+LeafGreen,A38C,mono,Help,START,held,3,12593,196494,B down exactly at frame 10109
+LeafGreen,A38C,mono,Help,START,held,3,12593,196494,B down exactly at frame 10115
+LeafGreen,A38C,mono,L=A,START,held,3,12593,196494,B down exactly 4 frames after the press
+LeafGreen,A38C,mono,LR,START,held,4,15354,240470,B down exactly 4 frames after the press
+LeafGreen,A38C,stereo,Help,START,held,1,3087,45089,B down exactly 4 frames after the press
+LeafGreen,A4B4,mono,L=A,START,held,5,19433,305437,B down exactly 4 frames after the press
+LeafGreen,A4B4,stereo,Help,START,held,7,29012,458005,B down exactly 4 frames after the press
+LeafGreen,A4B4,stereo,L=A,START,held,5,19433,305437,B down exactly 4 frames after the press
+LeafGreen,A4B8,mono,Help,START,held,6,23871,376123,B down exactly 4 frames after the press
+LeafGreen,A4B8,mono,LR,START,held,1,2755,39801,B down exactly at frame 1382
+LeafGreen,A4B8,mono,LR,START,held,1,2755,39801,B down exactly at frame 1402
+LeafGreen,A4B8,stereo,Help,START,held,6,23871,376123,B down exactly 4 frames after the press
+LeafGreen,A4B8,stereo,L=A,START,held,4,15935,249723,B down exactly 4 frames after the press
+LeafGreen,A540,mono,Help,START,held,9,37522,593547,B down exactly 4 frames after the press
+LeafGreen,A540,mono,LR,START,held,6,23826,375406,B down exactly 4 frames after the press
+LeafGreen,A540,mono,LR,START,held,2,7246,111331,B down exactly at frame 5786
+LeafGreen,A540,stereo,LR,START,held,5,19908,313003,B down exactly 4 frames after the press
+LeafGreen,A6F2,mono,LR,A,held,1,3814,56668,B down exactly 4 frames after the press
+LeafGreen,A6F2,mono,LR,START,held,2,7155,109881,B down exactly 4 frames after the press
+LeafGreen,A6F2,stereo,Help,A,held,1,2706,39021,B down exactly at frame 1382
+LeafGreen,A6F2,stereo,Help,START,held,1,2706,39021,B down exactly at frame 1402
+LeafGreen,A6F2,stereo,LR,A,held,1,3814,56668,B down exactly 4 frames after the press
+LeafGreen,A71F,stereo,Help,START,held,8,32863,519341,B down exactly 4 frames after the press
+LeafGreen,A73D,mono,Help,START,held,1,3524,52049,B down exactly at frame 1402
+LeafGreen,A73D,mono,LR,A,held,1,1675,22600,B down exactly at frame 1469
+LeafGreen,A73D,mono,LR,START,held,1,3524,52049,B down exactly at frame 1400
+LeafGreen,A73D,stereo,Help,START,held,1,2518,36026,B down exactly at frame 1463
+LeafGreen,A73D,stereo,Help,START,held,1,2518,36026,B down exactly at frame 1469
+LeafGreen,A7C0,mono,Help,START,held,2,6547,100198,B down exactly at frame 5786
+LeafGreen,A7C0,stereo,LR,START,held,6,23557,371121,B down exactly 4 frames after the press
+LeafGreen,A7EE,mono,L=A,START,held,9,37634,595331,B down exactly 4 frames after the press
+LeafGreen,A7EE,mono,L=A,START,held,9,37942,600236,B down exactly 4 frames after the press
+LeafGreen,A7EE,stereo,L=A,START,held,9,37634,595331,B down exactly 4 frames after the press
+LeafGreen,A81A,mono,Help,START,held,3,11695,182191,B down exactly at frame 10115
+LeafGreen,A81A,stereo,Help,START,held,3,11695,182191,B down exactly at frame 10115
+LeafGreen,A88C,mono,L=A,START,held,7,29358,463516,B down exactly 4 frames after the press
+LeafGreen,A88C,mono,LR,START,held,8,32846,519070,B down exactly 4 frames after the press
+LeafGreen,A88C,stereo,Help,START,held,3,10238,158985,B down exactly at frame 10109
+LeafGreen,ABCC,mono,Help,START,held,4,17078,267928,B down exactly 4 frames after the press
+LeafGreen,ABCC,mono,Help,START,held,8,34230,541114,B down exactly 4 frames after the press
+LeafGreen,AD79,mono,L=A,A,held,1,1857,25498,B down exactly at frame 1382
+LeafGreen,AD79,mono,L=A,A,held,1,1857,25498,B down exactly at frame 1402
+LeafGreen,AD79,stereo,Help,START,held,1,1857,25498,B down exactly at frame 1402
+LeafGreen,AD79,stereo,L=A,A,held,1,1857,25498,B down exactly at frame 1382
+LeafGreen,AD79,stereo,L=A,A,held,1,1857,25498,B down exactly at frame 1402
+LeafGreen,AEA8,stereo,Help,A,held,1,1588,21214,B down exactly at frame 1469
+LeafGreen,AF01,mono,Help,START,held,1,2944,42811,B down exactly 4 frames after the press
+LeafGreen,AF01,mono,Help,START,held,9,36376,575294,B down exactly 4 frames after the press
+LeafGreen,AF01,mono,LR,START,held,8,33377,527528,B down exactly 4 frames after the press
+LeafGreen,AF01,stereo,Help,START,held,1,2944,42811,B down exactly 4 frames after the press
+LeafGreen,AF01,stereo,Help,START,held,1,1511,19987,B down exactly at frame 1464
+LeafGreen,AF07,mono,Help,A,held,1,1511,19987,B down exactly at frame 1464
+LeafGreen,AF07,mono,Help,START,held,1,3220,47207,B down exactly at frame 1463
+LeafGreen,AF07,mono,L=A,START,held,1,3220,47207,B down exactly at frame 1464
+LeafGreen,AF07,mono,L=A,START,held,1,3220,47207,B down exactly at frame 1469
+LeafGreen,AF07,stereo,Help,A,held,1,1511,19987,B down exactly at frame 1463
+LeafGreen,AF55,mono,L=A,START,held,4,16619,260618,B down exactly 4 frames after the press
+LeafGreen,AF55,mono,L=A,START,held,5,19856,312174,B down exactly 4 frames after the press
+LeafGreen,AF55,stereo,LR,A,held,1,3343,49166,B held from just before the title screen
+LeafGreen,AFCE,mono,L=A,START,held,6,25004,394168,B down exactly 4 frames after the press
+LeafGreen,AFCE,stereo,Help,START,held,3,11632,181188,B down exactly 4 frames after the press
+LeafGreen,AFF5,mono,L=A,START,held,6,23497,370166,B down exactly 4 frames after the press
+LeafGreen,AFF5,mono,LR,START,held,3,12694,198103,B down exactly 4 frames after the press
+LeafGreen,AFF5,mono,LR,START,held,4,17116,268534,B down exactly 4 frames after the press
+LeafGreen,AFF5,stereo,LR,START,held,4,17116,268534,B down exactly 4 frames after the press
+LeafGreen,B08E,mono,Help,A,held,1,1553,20656,B down exactly at frame 1463
+LeafGreen,B08E,mono,Help,START,held,3,10881,169227,B down exactly at frame 10109
+LeafGreen,B08E,mono,Help,START,held,1,1934,26725,B down exactly at frame 1382
+LeafGreen,B08E,mono,L=A,START,held,5,19115,300372,B down exactly 4 frames after the press
+LeafGreen,B08E,stereo,Help,START,held,1,3378,49724,B down exactly at frame 1400
+LeafGreen,B0FE,mono,L=A,START,held,9,38515,609363,B down exactly 4 frames after the press
+LeafGreen,B733,mono,Help,A,held,1,2958,43034,B down exactly 4 frames after the press
+LeafGreen,B733,stereo,Help,START,held,7,29795,470476,B down exactly 4 frames after the press
+LeafGreen,BA79,mono,L=A,START,held,4,15533,243321,B down exactly 4 frames after the press
+LeafGreen,BA79,stereo,L=A,A,held,1,2640,37969,B down exactly 4 frames after the press
+LeafGreen,BA79,stereo,L=A,START,held,1,2640,37969,B down exactly 4 frames after the press
+LeafGreen,BA79,stereo,LR,A,held,1,2294,32459,B down exactly at frame 1382
+LeafGreen,BA79,stereo,LR,A,held,1,2294,32459,B down exactly at frame 1402
+LeafGreen,BACE,mono,Help,START,held,3,10182,158093,B down exactly at frame 10115
+LeafGreen,BACE,mono,L=A,START,held,8,33756,533564,B down exactly 4 frames after the press
+LeafGreen,BACE,stereo,LR,A,held,1,3311,48657,B held from just before the title screen
+LeafGreen,BBDA,stereo,Help,START,held,7,27691,436965,B down exactly 4 frames after the press
+LeafGreen,BBDA,stereo,L=A,START,held,3,10675,165946,B down exactly 4 frames after the press
+LeafGreen,C5F6,mono,Help,START,held,9,38620,611035,B down exactly 4 frames after the press
+LeafGreen,C5F6,mono,L=A,START,held,7,29708,469090,B down exactly 4 frames after the press
+LeafGreen,C5F6,stereo,Help,START,held,9,38620,611035,B down exactly 4 frames after the press
+LeafGreen,C5F6,stereo,L=A,START,held,2,7498,115344,B down exactly 4 frames after the press
+LeafGreen,C5FD,mono,Help,START,held,7,29708,469090,B down exactly 4 frames after the press
+LeafGreen,C5FD,mono,LR,A,held,1,3465,51109,B down exactly 4 frames after the press
+LeafGreen,C5FD,stereo,L=A,A,held,1,2511,35915,B down exactly at frame 1464
+LeafGreen,C5FD,stereo,LR,START,held,1,2511,35915,B held from just before the title screen
+LeafGreen,C6AF,mono,Help,START,held,2,7837,120744,B down exactly at frame 5786
+LeafGreen,C6AF,stereo,Help,A,held,1,3762,55840,B down exactly at frame 1402
+LeafGreen,C6AF,stereo,Help,START,held,1,3762,55840,B down exactly at frame 1402
+LeafGreen,C6AF,stereo,L=A,A,held,1,3762,55840,B down exactly at frame 1382
+LeafGreen,C6AF,stereo,L=A,A,held,1,3762,55840,B down exactly at frame 1402
+LeafGreen,C6E8,mono,Help,A,held,1,4007,59742,B down exactly at frame 1464
+LeafGreen,C76F,mono,L=A,A,held,1,2476,35357,B down exactly at frame 1464
+LeafGreen,C76F,mono,LR,A,held,1,2476,35357,B down exactly at frame 1464
+LeafGreen,C76F,stereo,Help,A,held,1,2476,35357,B down exactly at frame 1400
+LeafGreen,C76F,stereo,L=A,A,held,1,2476,35357,B down exactly at frame 1464
+LeafGreen,C76F,stereo,L=A,A,held,1,2476,35357,B down exactly at frame 1469
+LeafGreen,C770,mono,LR,START,held,3,11447,178241,B down exactly 4 frames after the press
+LeafGreen,C770,mono,LR,START,held,8,32434,512508,B down exactly 4 frames after the press
+LeafGreen,C770,stereo,LR,START,held,8,32434,512508,B down exactly 4 frames after the press
+LeafGreen,C86C,mono,L=A,START,held,5,20671,325155,B down exactly 4 frames after the press
+LeafGreen,C86C,mono,LR,A,held,1,2235,31519,B down exactly at frame 1463
+LeafGreen,C86C,mono,LR,A,held,1,4048,60395,B held from just before the title screen
+LeafGreen,C86C,stereo,L=A,START,held,5,20671,325155,B down exactly 4 frames after the press
+LeafGreen,C9AB,mono,L=A,START,held,1,2515,35979,B down exactly at frame 1464
+LeafGreen,CA14,mono,LR,A,held,1,2103,29416,B down exactly 4 frames after the press
+LeafGreen,CA14,stereo,Help,START,held,2,7764,119581,B down exactly at frame 5786
+LeafGreen,CA14,stereo,Help,START,held,2,7764,119581,B down exactly at frame 5787
+LeafGreen,CA14,stereo,Help,START,held,2,7764,119581,B down exactly at frame 5792
+LeafGreen,CA14,stereo,LR,START,held,1,2103,29416,B down exactly at frame 1400
+LeafGreen,CB84,mono,LR,START,held,7,29257,461907,B down exactly 4 frames after the press
+LeafGreen,CB84,mono,LR,START,held,1,2721,39260,B down exactly at frame 1469
+LeafGreen,CB84,stereo,Help,START,held,4,16005,250838,B down exactly 4 frames after the press
+LeafGreen,CB84,stereo,LR,START,held,1,2721,39260,B down exactly at frame 1464
+LeafGreen,CB8A,mono,Help,A,held,1,2721,39260,B held from just before the title screen
+LeafGreen,CB8A,mono,L=A,START,held,1,2721,39260,B down exactly 4 frames after the press
+LeafGreen,CB8A,mono,LR,A,held,1,2721,39260,B down exactly at frame 1463
+LeafGreen,CB8A,mono,LR,A,held,1,2721,39260,B held from just before the title screen
+LeafGreen,CB8A,stereo,LR,A,held,1,2721,39260,B held from just before the title screen
+LeafGreen,CDC0,mono,Help,START,held,1,2001,27792,B down exactly at frame 1464
+LeafGreen,CDC0,mono,Help,START,held,1,2001,27792,B down exactly at frame 1469
+LeafGreen,CDC0,stereo,Help,START,held,1,2001,27792,B down exactly at frame 1463
+LeafGreen,CDC0,stereo,Help,START,held,1,2001,27792,B down exactly at frame 1464
+LeafGreen,CDC0,stereo,Help,START,held,1,2001,27792,B down exactly at frame 1469
+LeafGreen,CEDA,mono,L=A,START,held,4,14785,231407,B down exactly 4 frames after the press
+LeafGreen,CEDA,mono,L=A,START,held,3,12007,187161,B down exactly at frame 10115
+LeafGreen,CEDA,stereo,Help,A,held,1,3077,44930,B down exactly at frame 1402
+LeafGreen,CEDA,stereo,Help,START,held,2,6149,93858,B down exactly at frame 5786
+LeafGreen,CEDA,stereo,L=A,START,held,4,14785,231407,B down exactly 4 frames after the press
+LeafGreen,CFB5,mono,LR,START,held,3,11266,175359,B down exactly 4 frames after the press
+LeafGreen,CFB5,mono,LR,START,held,3,11909,185600,B down exactly 4 frames after the press
+LeafGreen,CFB5,stereo,LR,START,held,3,11266,175359,B down exactly 4 frames after the press
+LeafGreen,CFB5,stereo,LR,START,held,3,11909,185600,B down exactly 4 frames after the press
+LeafGreen,D21F,mono,Help,START,held,1,3175,46491,B down exactly at frame 1400
+LeafGreen,D21F,mono,L=A,START,held,1,3175,46491,B down exactly at frame 1400
+LeafGreen,D21F,mono,L=A,START,held,1,3175,46491,B held from just before the title screen
+LeafGreen,D21F,mono,LR,START,held,1,3175,46491,B down exactly at frame 1463
+LeafGreen,D21F,stereo,LR,A,held,1,2952,42939,B down exactly 4 frames after the press
+LeafGreen,D323,mono,Help,START,held,4,16480,258404,B down exactly 4 frames after the press
+LeafGreen,D323,mono,Help,START,held,6,24378,384198,B down exactly 4 frames after the press
+LeafGreen,D323,mono,L=A,A,held,1,3217,47160,B down exactly 4 frames after the press
+LeafGreen,D323,mono,LR,START,held,1,3217,47160,B down exactly 4 frames after the press
+LeafGreen,D39E,mono,Help,START,held,2,6747,103383,B down exactly 4 frames after the press
+LeafGreen,D39E,stereo,Help,START,held,2,6747,103383,B down exactly 4 frames after the press
+LeafGreen,D39E,stereo,Help,START,held,1,4143,61908,B down exactly at frame 1402
+LeafGreen,D39E,stereo,L=A,A,held,1,4143,61908,B down exactly at frame 1382
+LeafGreen,D39E,stereo,L=A,A,held,1,4143,61908,B down exactly at frame 1402
+LeafGreen,D583,mono,Help,START,held,1,2141,30022,B down exactly at frame 1382
+LeafGreen,D583,mono,L=A,START,held,1,2141,30022,B down exactly at frame 1382
+LeafGreen,D583,mono,L=A,START,held,1,2141,30022,B down exactly at frame 1402
+LeafGreen,D583,stereo,L=A,START,held,1,2141,30022,B down exactly at frame 1382
+LeafGreen,D583,stereo,L=A,START,held,1,2141,30022,B down exactly at frame 1402
+LeafGreen,D5A4,stereo,Help,A,held,1,2853,41362,B down exactly at frame 1382
+LeafGreen,D5A4,stereo,Help,START,held,1,2853,41362,B down exactly at frame 1402
+LeafGreen,D5A4,stereo,L=A,A,held,1,2853,41362,B down exactly at frame 1382
+LeafGreen,D5A4,stereo,L=A,A,held,1,2853,41362,B down exactly at frame 1402
+LeafGreen,D5A4,stereo,L=A,START,held,1,2141,30022,B down exactly at frame 1464
+LeafGreen,D631,mono,Help,START,held,1,2616,37587,B held from just before the title screen
+LeafGreen,D631,mono,LR,START,held,5,20230,318131,B down exactly 4 frames after the press
+LeafGreen,D64F,stereo,Help,START,held,4,16840,264138,B down exactly 4 frames after the press
+LeafGreen,D64F,stereo,LR,START,held,3,12363,192831,B down exactly at frame 10115
+LeafGreen,D750,mono,Help,START,held,1,2829,40980,B down exactly at frame 1382
+LeafGreen,D750,mono,Help,START,held,1,3867,57512,B held from just before the title screen
+LeafGreen,D750,mono,LR,A,held,1,2581,37030,B down exactly at frame 1469
+LeafGreen,D750,mono,LR,START,held,1,3867,57512,B held from just before the title screen
+LeafGreen,D750,stereo,Help,START,held,1,2829,40980,B down exactly at frame 1382
+LeafGreen,D7AA,stereo,LR,START,held,3,12244,190936,B down exactly 4 frames after the press
+LeafGreen,D7AA,stereo,LR,START,held,6,24770,390441,B down exactly 4 frames after the press
+LeafGreen,D7AB,stereo,L=A,START,held,3,12244,190936,B down exactly 4 frames after the press
+LeafGreen,D7AB,stereo,L=A,START,held,6,23464,369640,B down exactly 4 frames after the press
+LeafGreen,D7AB,stereo,L=A,START,held,6,24770,390441,B down exactly 4 frames after the press
+LeafGreen,D7AB,stereo,LR,START,held,2,5943,90577,B down exactly at frame 5787
+LeafGreen,D7AB,stereo,LR,START,held,2,5943,90577,B down exactly at frame 5792
+LeafGreen,D827,mono,Help,A,held,1,1840,25228,B down exactly at frame 1382
+LeafGreen,D827,mono,Help,START,held,2,6359,97203,B down exactly 4 frames after the press
+LeafGreen,D827,mono,Help,START,held,1,2892,41983,B down exactly at frame 1382
+LeafGreen,D827,mono,L=A,A,held,1,1840,25228,B down exactly at frame 1382
+LeafGreen,D827,mono,L=A,A,held,1,1840,25228,B down exactly at frame 1402
+LeafGreen,D919,mono,Help,START,held,1,3172,46443,B down exactly at frame 1400
+LeafGreen,D919,mono,L=A,START,held,9,38092,602625,B down exactly 4 frames after the press
+LeafGreen,DA50,mono,Help,START,held,1,2533,36265,B held from just before the title screen
+LeafGreen,DA50,mono,L=A,A,held,1,2533,36265,B down exactly at frame 1463
+LeafGreen,DA50,stereo,Help,START,held,1,2533,36265,B held from just before the title screen
+LeafGreen,DA50,stereo,L=A,A,held,1,2533,36265,B down exactly at frame 1463
+LeafGreen,DA50,stereo,L=A,START,held,1,3084,45041,B down exactly at frame 1382
+LeafGreen,DB15,mono,Help,START,held,3,11458,178417,B down exactly at frame 10109
+LeafGreen,DB15,mono,Help,START,held,3,11458,178417,B down exactly at frame 10115
+LeafGreen,DB15,mono,L=A,START,held,3,11458,178417,B down exactly 4 frames after the press
+LeafGreen,DB15,stereo,Help,START,held,3,11458,178417,B down exactly at frame 10110
+LeafGreen,DB15,stereo,Help,START,held,3,11458,178417,B down exactly at frame 10115
+LeafGreen,DD43,mono,Help,START,held,6,25214,397513,B down exactly 4 frames after the press
+LeafGreen,DD43,stereo,Help,START,held,6,25176,396908,B down exactly 4 frames after the press
+LeafGreen,DD43,stereo,Help,START,held,1,2016,28031,B down exactly at frame 1469
+LeafGreen,DD99,stereo,LR,A,held,1,3025,44101,B held from just before the title screen
+LeafGreen,DDC3,mono,Help,A,held,1,2983,43433,B held from just before the title screen
+LeafGreen,DDC3,mono,L=A,A,held,1,2983,43433,B down exactly at frame 1400
+LeafGreen,DDC3,mono,L=A,A,held,1,2983,43433,B held from just before the title screen
+LeafGreen,DDC3,mono,LR,A,held,1,2983,43433,B down exactly at frame 1464
+LeafGreen,DDC3,mono,LR,A,held,1,2983,43433,B held from just before the title screen
+LeafGreen,DE80,mono,Help,A,held,1,3186,46666,B held from just before the title screen
+LeafGreen,DE80,stereo,L=A,START,held,9,38096,602689,B down exactly 4 frames after the press
+LeafGreen,DE80,stereo,LR,START,held,1,3951,58850,B down exactly at frame 1382
+LeafGreen,DE80,stereo,LR,START,held,1,3951,58850,B down exactly at frame 1402
+LeafGreen,DE8C,mono,Help,A,held,1,3186,46666,B down exactly at frame 1463
+LeafGreen,E1A8,mono,Help,START,held,4,15394,241107,B down exactly 4 frames after the press
+LeafGreen,E1A8,mono,Help,START,held,9,37841,598627,B down exactly 4 frames after the press
+LeafGreen,E1A8,stereo,Help,A,held,1,3280,48163,B down exactly at frame 1464
+LeafGreen,E1A8,stereo,Help,A,held,1,3280,48163,B down exactly at frame 1469
+LeafGreen,E1A8,stereo,Help,START,held,9,37841,598627,B down exactly 4 frames after the press
+LeafGreen,E784,mono,Help,START,held,3,10550,163955,B down exactly at frame 10110
+LeafGreen,E78A,mono,Help,START,held,8,33067,522590,B down exactly 4 frames after the press
+LeafGreen,E78A,mono,LR,START,held,3,10550,163955,B down exactly 4 frames after the press
+LeafGreen,E8A9,mono,L=A,START,held,4,15152,237252,B down exactly 4 frames after the press
+LeafGreen,E9F0,mono,Help,A,held,1,3623,53626,B down exactly at frame 1464
+LeafGreen,E9F0,mono,L=A,A,held,1,2071,28907,B down exactly 4 frames after the press
+LeafGreen,EB42,mono,LR,START,held,1,4091,61080,B down exactly at frame 1382
+LeafGreen,EB42,mono,LR,START,held,1,4091,61080,B down exactly at frame 1402
+LeafGreen,EB7E,mono,Help,START,held,1,2081,29066,B down exactly 4 frames after the press
+LeafGreen,EB7E,stereo,Help,A,held,1,2508,35867,B down exactly at frame 1464
+LeafGreen,EB7E,stereo,Help,A,held,1,2508,35867,B held from just before the title screen
+LeafGreen,EB7E,stereo,L=A,START,held,1,4091,61080,B down exactly at frame 1382
+LeafGreen,EB7E,stereo,L=A,START,held,1,4091,61080,B down exactly at frame 1402
+LeafGreen,EDF3,mono,Help,A,held,1,1739,23619,B down exactly 4 frames after the press
+LeafGreen,EDF3,stereo,Help,A,held,1,1739,23619,B down exactly 4 frames after the press
+LeafGreen,EDF3,stereo,L=A,START,held,3,10753,167188,B down exactly 4 frames after the press
+LeafGreen,EDF9,mono,L=A,START,held,2,7897,121699,B down exactly at frame 5786
+LeafGreen,EDF9,stereo,L=A,START,held,2,7897,121699,B down exactly at frame 5787
+LeafGreen,EDF9,stereo,L=A,START,held,2,7897,121699,B down exactly at frame 5792
+LeafGreen,EDF9,stereo,LR,START,held,6,24026,378591,B down exactly 4 frames after the press
+LeafGreen,EE0E,stereo,Help,START,held,3,11053,171966,B down exactly 4 frames after the press
+LeafGreen,EE0E,stereo,LR,START,held,2,6461,98828,B down exactly at frame 5787
+LeafGreen,EEF7,mono,LR,START,held,1,2309,32697,B down exactly 4 frames after the press
+LeafGreen,EEF7,mono,LR,START,held,1,3151,46108,B down exactly at frame 1400
+LeafGreen,EEF7,stereo,LR,START,held,6,23715,373638,B down exactly 4 frames after the press
+LeafGreen,EEF7,stereo,LR,START,held,1,3151,46108,B held from just before the title screen
+LeafGreen,F010,mono,Help,START,held,1,2725,39323,B down exactly at frame 1464
+LeafGreen,F010,mono,Help,START,held,1,2725,39323,B down exactly at frame 1469
+LeafGreen,F010,mono,Help,START,held,1,2725,39323,B held from just before the title screen
+LeafGreen,F010,stereo,Help,START,held,1,2725,39323,B down exactly at frame 1464
+LeafGreen,F010,stereo,Help,START,held,1,2725,39323,B held from just before the title screen
+LeafGreen,F03B,mono,Help,A,held,1,2777,40151,B down exactly at frame 1402
+LeafGreen,F03B,mono,Help,START,held,1,2777,40151,B down exactly at frame 1402
+LeafGreen,F03B,stereo,Help,A,held,1,2777,40151,B down exactly at frame 1382
+LeafGreen,F03B,stereo,LR,A,held,1,2777,40151,B down exactly at frame 1382
+LeafGreen,F03B,stereo,LR,A,held,1,2777,40151,B down exactly at frame 1402
+LeafGreen,F0B0,mono,Help,START,held,4,15453,242046,B down exactly 4 frames after the press
+LeafGreen,F0B0,mono,L=A,START,held,6,25242,397959,B down exactly 4 frames after the press
+LeafGreen,F0B0,stereo,Help,START,held,3,10934,170071,B down exactly at frame 10109
+LeafGreen,F0B0,stereo,Help,START,held,3,10934,170071,B down exactly at frame 10115
+LeafGreen,F0B0,stereo,LR,START,held,9,37824,598357,B down exactly 4 frames after the press
+LeafGreen,F0BE,mono,Help,START,held,2,6293,96152,B down exactly 4 frames after the press
+LeafGreen,F0BE,mono,Help,START,held,6,25242,397959,B down exactly 4 frames after the press
+LeafGreen,F0BE,mono,Help,START,held,1,2791,40374,B down exactly at frame 1382
+LeafGreen,F0BE,mono,L=A,START,held,1,2791,40374,B down exactly at frame 1382
+LeafGreen,F0BE,mono,L=A,START,held,1,2791,40374,B down exactly at frame 1402
+LeafGreen,F57C,stereo,Help,A,held,1,2770,40040,B held from just before the title screen
+LeafGreen,F57C,stereo,Help,START,held,1,2770,40040,B held from just before the title screen
+LeafGreen,F57C,stereo,L=A,A,held,1,2770,40040,B down exactly at frame 1400
+LeafGreen,F57C,stereo,L=A,A,held,1,2770,40040,B held from just before the title screen
+LeafGreen,F57C,stereo,LR,START,held,1,2770,40040,B held from just before the title screen
+LeafGreen,F5DE,mono,Help,A,held,1,2128,29815,B down exactly 4 frames after the press
+LeafGreen,F700,mono,L=A,START,held,8,33577,530713,B down exactly 4 frames after the press
+LeafGreen,F700,mono,L=A,START,held,1,2686,38702,B down exactly at frame 1464
+LeafGreen,F700,stereo,L=A,START,held,2,8177,126159,B down exactly 4 frames after the press
+LeafGreen,F700,stereo,LR,START,held,1,3888,57847,B down exactly at frame 1382
+LeafGreen,F700,stereo,LR,START,held,1,3888,57847,B down exactly at frame 1402
+LeafGreen,F70E,mono,Help,START,held,1,2686,38702,B down exactly at frame 1464
+LeafGreen,F70E,mono,Help,START,held,1,2686,38702,B down exactly at frame 1469
+LeafGreen,F70E,mono,L=A,START,held,2,6922,106170,B down exactly at frame 5792
+LeafGreen,F70E,stereo,LR,START,held,1,2326,32968,B down exactly at frame 1382
+LeafGreen,F70E,stereo,LR,START,held,1,2326,32968,B down exactly at frame 1402
+LeafGreen,F8E6,mono,L=A,START,held,6,25641,404314,B down exactly 4 frames after the press
+LeafGreen,F8E6,mono,L=A,START,held,9,36845,582764,B down exactly 4 frames after the press
+LeafGreen,F8E6,mono,L=A,START,held,1,2882,41824,B down exactly at frame 1469
+LeafGreen,F8E6,stereo,L=A,START,held,6,25641,404314,B down exactly 4 frames after the press
+LeafGreen,F928,mono,LR,START,held,2,7656,117861,B down exactly 4 frames after the press
+LeafGreen,F928,mono,LR,START,held,2,8163,125936,B down exactly 4 frames after the press
+LeafGreen,F928,stereo,LR,START,held,6,23848,375756,B down exactly 4 frames after the press
+LeafGreen,F929,mono,L=A,START,held,2,8163,125936,B down exactly 4 frames after the press
+LeafGreen,F929,stereo,L=A,START,held,2,8163,125936,B down exactly 4 frames after the press
+LeafGreen,F92D,mono,L=A,START,held,3,10375,161167,B down exactly at frame 10109
+LeafGreen,F92D,mono,L=A,START,held,3,10375,161167,B down exactly at frame 10110
+LeafGreen,F92D,mono,L=A,START,held,2,7006,107508,B down exactly at frame 5787
+LeafGreen,F92D,mono,LR,A,held,1,4004,59694,B held from just before the title screen
+LeafGreen,F92D,stereo,LR,A,held,1,4004,59694,B held from just before the title screen
+LeafGreen,FAA3,mono,LR,A,held,1,3899,58022,B down exactly at frame 1382
+LeafGreen,FAA3,mono,LR,A,held,1,3899,58022,B down exactly at frame 1402
+LeafGreen,FAA3,mono,LR,START,held,1,3609,53403,B down exactly 4 frames after the press
+LeafGreen,FAA3,stereo,LR,A,held,1,3899,58022,B down exactly at frame 1382
+LeafGreen,FAA3,stereo,LR,A,held,1,3899,58022,B down exactly at frame 1402
+LeafGreen,FAC3,mono,Help,A,held,1,3871,57576,B down exactly at frame 1402
+LeafGreen,FAC3,mono,Help,A,held,1,3899,58022,B down exactly at frame 1463
+LeafGreen,FAC3,stereo,Help,A,held,1,3609,53403,B down exactly at frame 1463
+LeafGreen,FAC3,stereo,Help,START,held,1,3609,53403,B down exactly at frame 1464
+LeafGreen,FAC3,stereo,L=A,A,held,1,3899,58022,B down exactly at frame 1469
+LeafGreen,FCB4,mono,LR,A,held,1,3312,48673,B down exactly at frame 1400
+LeafGreen,FCB4,stereo,Help,A,held,1,3864,57464,B down exactly at frame 1402
+LeafGreen,FCE8,mono,L=A,START,held,1,1970,27298,B down exactly at frame 1464
+LeafGreen,FCE8,stereo,Help,START,held,1,3452,50902,B down exactly at frame 1463
+LeafGreen,FCE8,stereo,Help,START,held,1,3452,50902,B down exactly at frame 1469
+LeafGreen,FCE8,stereo,L=A,START,held,1,1970,27298,B down exactly at frame 1463
+LeafGreen,FCE8,stereo,LR,A,held,1,3452,50902,B down exactly at frame 1400
+LeafGreen,FD38,mono,L=A,START,held,5,20381,320536,B down exactly 4 frames after the press
+LeafGreen,FD38,stereo,L=A,START,held,5,20381,320536,B down exactly 4 frames after the press
+LeafGreen,FD38,stereo,LR,START,held,5,20381,320536,B down exactly 4 frames after the press
+LeafGreen,FEF0,mono,L=A,A,held,1,2896,42047,B down exactly 4 frames after the press
+LeafGreen,FEF0,mono,LR,A,held,1,2896,42047,B down exactly 4 frames after the press
+LeafGreen,FEF0,mono,LR,A,held,1,1984,27521,B down exactly at frame 1463
+LeafGreen,FEF0,stereo,LR,A,held,1,1984,27521,B down exactly at frame 1463
+LeafGreen,FEF0,stereo,LR,A,held,1,1984,27521,B down exactly at frame 1464
